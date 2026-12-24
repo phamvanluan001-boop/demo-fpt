@@ -1,0 +1,124 @@
+/* Pill tabs; scoped to the tab element's own navigation. */
+
+.tabbed-content > .nav {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 6px 2px 14px;
+  margin: 0;
+  border: 0;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: 2px;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tabbed-content > .nav::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.tabbed-content > .nav > li > a::before,
+.tabbed-content > .nav > li > a::after {
+  display: none;
+}
+
+.tabbed-content > .nav > li {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0;
+  scroll-snap-align: start;
+}
+
+/* Override Flatsome's important edge resets; auto margins collapse on overflow. */
+.tabbed-content > .nav.nav-center > li:first-child,
+.tabbed-content > .nav.nav-right > li:first-child {
+  margin-inline-start: auto !important;
+}
+
+.tabbed-content > .nav.nav-center > li:last-child {
+  margin-inline-end: auto !important;
+}
+
+.tabbed-content > .nav > li > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 40px;
+  margin: 0;
+  padding: 8px 16px;
+  background: #fff;
+  color: #59616d;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  box-shadow: none;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  text-decoration: none;
+  line-height: 1.3;
+  white-space: nowrap;
+  transform: none;
+  transition: background-color .15s, border-color .15s, color .15s;
+}
+
+.tabbed-content > .nav > li > a:hover {
+  background: #f7f8f9;
+  color: #343a40;
+  border-color: #d1d5da;
+  box-shadow: none;
+}
+
+.tabbed-content > .nav > li.active > a,
+.tabbed-content > .nav > li.current > a {
+  background: #f1f7ff;
+  color: #2864b4;
+  border-color: #2864b4;
+  box-shadow: none;
+}
+
+.tabbed-content > .nav > li.active > a:hover,
+.tabbed-content > .nav > li.current > a:hover {
+  background: #eaf3ff;
+  border-color: #2864b4;
+}
+
+.tabbed-content > .nav > li > a:active {
+  transform: none;
+  box-shadow: none;
+}
+
+.tabbed-content > .nav > li > a:focus-visible {
+  outline: 2px solid #626b75;
+  outline-offset: -3px;
+  box-shadow: none;
+}
+
+@media (max-width: 600px) {
+  .tabbed-content > .nav {
+    gap: 8px;
+  }
+
+  .tabbed-content > .nav > li > a {
+    min-height: 38px;
+    padding: 8px 15px;
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tabbed-content > .nav > li > a { transition: none; }
+}
+
+/* Allows combined CSS to be recognized without loading it twice. */
+:root{--ftm-loaded-ftm-ui-tabs:1}

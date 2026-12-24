@@ -1,0 +1,35 @@
+﻿Tiêu đề: FPT Sale 25.12: mua camera tặng Cover, Charm đến hết 26/12
+Chuyên mục: Khuyến mại
+Ngày: 21/12/2026
+Tác giả:
+Mở đầu: Từ 24 đến hết 26/12/2026, gian hàng FPT trên Shopee và TikTok Shop tặng phụ kiện khi mua camera, thêm voucher cho đơn từ hai camera trở lên.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Mua camera tặng phụ kiện
+Mỗi camera đủ điều kiện được tặng một bộ gồm 1 Cover và 3 Charm. Mua hai camera nhận hai bộ, mua năm camera nhận năm bộ.
+
+Để nhận quà, bạn cần:
+1. Chọn đúng phân loại giao hàng khi mua camera.
+2. Đặt bộ phụ kiện trong cùng một đơn với camera.
+
+Đơn chỉ mua phụ kiện, hoặc chọn hình thức lắp đặt ngoài chương trình, sẽ không được tặng.
+
+## Mua từ hai camera có thêm voucher
+- Combo 2 camera: 50.000đ.
+- Combo 3 camera: 75.000đ.
+- Combo 4 camera: 85.000đ.
+- Combo 5 camera: 100.000đ.
+
+## Xem livestream có thêm quà
+Khách chốt đơn từ 800.000đ trong phiên livestream của FPT có cơ hội nhận một quạt cầm tay Jisulife. Số lượng và cách nhận theo thông báo của từng phiên.
+
+## Nên mua mấy camera?
+Đừng mua theo voucher. Hãy đếm những nơi thật sự cần quan sát: cửa chính, cổng, phòng khách. Bài [lắp camera ở đâu](tin-vi-tri-lap-camera-gia-dinh.html) có gợi ý từng vị trí.
+
+Sau ngày 26/12, bạn vẫn có thể xem [giá camera trên trang](./#ftm-group-43).
+
+**Nguồn:** [FPT Sale 25.12](https://fpt.vn/tin-tuc/fpt-sale-25-12-cam-xinh-rang-ngoi-qua-trao-tan-noi-16284.html), fpt.vn, đăng ngày 21/12/2026. Ảnh: fpt.vn.

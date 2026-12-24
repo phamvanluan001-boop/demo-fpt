@@ -1,0 +1,40 @@
+﻿Tiêu đề: Cách xuống dòng trong Zalo trên điện thoại và máy tính
+Chuyên mục: Đời sống
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Trên máy tính, bấm Shift + Enter. Trên iPhone, bấm phím Nhập. Trên Android, nếu Enter gửi luôn tin nhắn, bạn tắt một tùy chọn trong phần cài đặt.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Trên Android
+1. Mở Zalo, chọn "Cá nhân" ở góc dưới.
+2. Bấm biểu tượng bánh răng, chọn "Tin nhắn".
+3. Tắt "Đổi phím Enter thành Gửi".
+4. Quay lại cuộc trò chuyện, bấm Enter để xuống dòng.
+
+Từ lúc này, bạn gửi tin bằng nút gửi cạnh khung nhập. Tên mục có thể khác một chút tùy phiên bản.
+
+## Trên iPhone
+Bấm phím "Nhập" ở góc dưới bên phải bàn phím. Nếu bạn dùng bàn phím tải thêm, phím này có thể mang tên khác.
+
+## Trên máy tính
+- Zalo PC, Windows: Shift + Enter.
+- Zalo PC, máy Mac: Shift + Return.
+- Zalo trên trình duyệt: Shift + Enter hoặc Shift + Return.
+
+## Vẫn không xuống dòng được?
+1. Cập nhật Zalo rồi mở lại.
+2. Thử phím Shift trong ứng dụng khác xem có hỏng không.
+3. Đổi về bàn phím mặc định của điện thoại.
+4. Soạn trong Ghi chú rồi dán sang Zalo.
+
+## Viết tin dài cho dễ đọc
+- Mỗi đoạn một ý.
+- Để trống một dòng giữa các phần.
+- Đánh số khi có nhiều việc cần làm.
+- Đưa giờ và địa điểm lên đầu nếu là tin hẹn họp.
+
+**Nguồn:** [Cách xuống dòng trong Zalo](https://fpt.vn/tin-tuc/cach-xuong-dong-trong-zalo-16338.html), fpt.vn, đăng ngày 24/12/2026. Ảnh: fpt.vn.

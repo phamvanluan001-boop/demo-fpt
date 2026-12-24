@@ -1,0 +1,30 @@
+﻿Tiêu đề: FPT tại Vietnam Gameverse 2026: WiFi 7 và khu chơi cho game thủ
+Chuyên mục: Game
+Ngày: 09/05/2026
+Tác giả:
+Mở đầu: Trong hai ngày 08 và 09/05/2026 tại TP.HCM, FPT cung cấp hạ tầng mạng cho Vietnam Gameverse và mở khu trải nghiệm game, livestream.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Mạng cho cả sự kiện
+FPT dùng WiFi 7 phủ khu triển lãm, khu thi đấu và khu check-in. Theo FPT, hệ thống phục vụ hàng chục nghìn lượt truy cập trong hai ngày.
+
+Sự kiện đông người là bài thử khó cho WiFi, vì rất nhiều máy cùng gửi và nhận dữ liệu một lúc. Đây cũng là điểm chuẩn WiFi 7 được thiết kế để làm tốt hơn. Bạn đọc thêm trong bài [WiFi 7 khác gì WiFi 6](tin-wifi-7-khac-wifi-6-co-nen-lap-speedx1.html).
+
+## Khách tham quan làm gì?
+- Tải ứng dụng FanGTV để quay thưởng, nhận quà từ FPT và Logitech.
+- Chụp ảnh ở khu LPL và chơi thử tại khu gaming.
+- Xem livestream trên FPT Play, FanGTV và thử tốc độ WiFi 7.
+
+## Hai hoạt động nổi bật
+Tối 08/05, khách cùng xem trận BLG gặp JDG, có trò chơi và câu đố nhận quà. Ngày 09/05, streamer Bomman livestream cả ngày trên FanGTV trong hoạt động Creator Hunt.
+
+## Giới thiệu F-Game
+FPT cũng giới thiệu gói Internet F-Game có Ultra Fast, tính năng dùng AI và dữ liệu lớn để tối ưu đường truyền khi chơi game.
+
+Bạn chơi game tại nhà? Xem [nên chọn F-Game, Meta hay SpeedX](tin-goi-mang-fpt-choi-game.html).
+
+**Nguồn:** [FPT khuấy động Vietnam Gameverse 2026](https://fpt.vn/tin-tuc/fpt-khuay-dong-vietnam-gameverse-2026-voi-khong-gian-trai-nghiem-an-tuong-cho-game-thu-14392.html), fpt.vn, đăng ngày 09/05/2026. Ảnh: fpt.vn.

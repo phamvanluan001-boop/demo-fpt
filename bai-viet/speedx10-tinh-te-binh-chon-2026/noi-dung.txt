@@ -1,0 +1,33 @@
+﻿Tiêu đề: SpeedX10 được Tinh Tế bình chọn là gói Internet tiên phong công nghệ 2026
+Chuyên mục: Tin FPT
+Ngày: 15/12/2026
+Tác giả:
+Mở đầu: SpeedX10 có tốc độ tới 10Gbps, dùng cáp quang XGS-PON và WiFi 7. Gói này dành cho nhà có nhu cầu rất cao, còn đa số gia đình dùng gói 1Gbps là đủ.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Gói này có gì?
+- Băng thông tới 10Gbps trên hạ tầng XGS-PON.
+- Bộ Internet Hub và Mesh chuẩn WiFi 7, ba băng tần.
+- Kênh rộng tới 320MHz, cho phép thiết bị dùng nhiều băng tần cùng lúc.
+
+## 10Gbps dùng để làm gì?
+Tải một file 100GB ở 10Gbps mất khoảng 80 giây trên lý thuyết, còn ở 1Gbps mất hơn 13 phút. Muốn đạt tới mức đó, máy tính, dây mạng và ổ cứng của bạn cũng phải theo kịp.
+
+Gói hợp với:
+- Nhóm dựng phim, xử lý file rất lớn.
+- Nhà nhiều tầng, rất nhiều thiết bị.
+- Người dùng ổ lưu trữ mạng hoặc livestream chất lượng cao.
+
+## Gia đình bình thường có cần không?
+Thường là chưa. Điện thoại hiện nay không dùng hết 10Gbps. Với giá Toàn quốc 350.000đ/tháng, [SpeedX1](./#wifi7) đã có WiFi 7 và 1Gbps hai chiều. Trên trang, SpeedX10 đi kèm truyền hình trong Combo SpeedX10 V.VIP, giá 1.684.000đ/tháng.
+
+## Các ghi nhận khác
+Trong năm 2026, WiFi 7 của FPT còn có tên tại Sao Khuê, giải Chuyển đổi số Việt Nam và Top 10 Tech & Map.
+
+Muốn hiểu thêm về chuẩn mới, đọc bài [WiFi 7 khác gì WiFi 6](tin-wifi-7-khac-wifi-6-co-nen-lap-speedx1.html).
+
+**Nguồn:** [FPT SpeedX10 được Tinh tế bình chọn](https://fpt.vn/tin-tuc/fpt-speedx10-duoc-tinh-te-binh-chon-la-goc-cuoc-internet-tien-phong-cong-nghe-nam-2026-16204.html), fpt.vn, đăng ngày 15/12/2026. Ảnh: fpt.vn.

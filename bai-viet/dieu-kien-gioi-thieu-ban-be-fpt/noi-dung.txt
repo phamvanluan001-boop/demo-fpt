@@ -1,0 +1,36 @@
+﻿Tiêu đề: Giới thiệu bạn bè lắp mạng FPT: điều kiện để không mất ưu đãi
+Chuyên mục: Khuyến mại
+Ngày: 20/11/2026
+Tác giả:
+Mở đầu: Có mã giới thiệu chưa chắc được thưởng. Người giới thiệu phải dùng tiếp dịch vụ 12 tháng, còn người lắp mới phải kích hoạt và trả đủ phí ban đầu.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+Chương trình áp dụng toàn quốc từ 01/07/2026 đến hết 31/12/2026.
+
+## Người giới thiệu cần đủ ba điều kiện
+- Là chủ hợp đồng cá nhân hoặc hộ gia đình đang dùng Internet FPT, có thể kèm truyền hình hoặc camera.
+- Người được giới thiệu đã lắp đặt và kích hoạt dịch vụ.
+- Cam kết dùng dịch vụ FPT thêm 12 tháng.
+
+Bạn có 12 tháng để dùng khoản ưu đãi, tính từ ngày có lượt giới thiệu thành công. Nếu hủy hoặc tạm dừng hợp đồng trong thời gian đó, phần chưa dùng sẽ mất.
+
+## Người lắp mới cần đủ bốn điều kiện
+- Chưa dùng Internet hoặc combo thuộc chương trình.
+- Đăng ký mới có mã giới thiệu.
+- Đã lắp đặt xong và hợp đồng đang hoạt động.
+- Đã trả đủ các khoản phí ban đầu.
+
+## Camera là thiết bị cho mượn
+Đây là điểm dễ bỏ sót. FPT thu lại camera khi bạn hủy dịch vụ. Nếu làm mất hoặc hỏng không sửa được, bạn phải bồi thường.
+
+## Mã trông như thế nào?
+Mỗi hợp đồng đủ điều kiện có một mã riêng bắt đầu bằng FTEL. Một mã dùng được nhiều lần. Bạn lấy mã trong ứng dụng Hi FPT.
+
+## Không cộng với khuyến mại khác
+Nếu đang nhắm tới ưu đãi combo, hãy so sánh hai bên trước khi ký. Bài [hai bên nhận được gì](tin-lap-mang-fpt-qua-ma-gioi-thieu.html) có gợi ý chọn. Cần hỏi thêm về mã, bạn gọi tổng đài 1900 6600.
+
+**Nguồn:** [Điều kiện nhận ưu đãi FPT khi đăng ký Internet qua bạn bè](https://fpt.vn/tin-tuc/dieu-kien-nhan-uu-dai-fpt-gioi-thieu-ban-be-15908.html), fpt.vn, đăng ngày 20/11/2026. Ảnh: fpt.vn.

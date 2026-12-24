@@ -1,0 +1,33 @@
+﻿Tiêu đề: 700 FGold đổi một tháng Ultra Fast: ai nên dùng?
+Chuyên mục: Khách hàng thân thiết
+Ngày: 27/03/2026
+Tác giả:
+Mở đầu: Khách đang dùng Internet FPT có thể đổi 700 FGold lấy một tháng Ultra Fast, dịch vụ tối ưu đường truyền khi chơi game. Gói F-Game và Lux đã có tính năng tương tự nên không cần đổi.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Ultra Fast làm gì?
+FPT giới thiệu dịch vụ này dùng AI để chọn đường đi tới máy chủ game, hỗ trợ hơn 30 tựa game. Theo công bố của FPT, độ trễ giảm đến 16ms và tỷ lệ rớt gói giảm hơn 4 lần. Mức cải thiện thật còn tùy game, máy chủ và WiFi nhà bạn.
+
+## Ai nên đổi?
+- Bạn dùng gói thường như Giga, Sky hay Meta và chơi game online.
+- Bạn muốn thử trước khi quyết định đổi sang [Internet F-Game](./#game).
+
+Hợp đồng đang dùng F-Game, Lux 500, Lux 800 hoặc đã thuê Ultra Fast thì không áp dụng.
+
+## Cách kích hoạt
+1. Mở Hi FPT, vào Ưu đãi, tìm quà Ultra Fast và bấm "Đổi quà".
+2. Bấm "Sử dụng" để lấy mã.
+3. Vào Tiện ích, chọn Mua gói Ultra Fast, rồi "Kích hoạt dịch vụ".
+4. Chọn hợp đồng, nhập mã và bấm "Tiếp tục".
+5. Khi có thông báo thành công, chọn "Khởi động ngay".
+
+## Thử thế nào cho công bằng?
+Ghi lại ping của vài trận trước khi kích hoạt. Sau đó chơi cùng game, cùng khung giờ, cùng cách nối mạng rồi so sánh. Cắm dây mạng sẽ cho kết quả rõ hơn dùng WiFi.
+
+Bài gốc đăng từ tháng 3/2026 và không ghi ngày kết thúc. Hãy kiểm tra quà còn trong ứng dụng không.
+
+**Nguồn:** [700 FGold, nâng cấp trải nghiệm chơi game với Ultra Fast](https://fpt.vn/tin-tuc/chi-700-fgold-nang-cap-trai-nghiem-choi-game-voi-ultra-fast-14132.html), fpt.vn, đăng ngày 27/03/2026. Ảnh: fpt.vn.

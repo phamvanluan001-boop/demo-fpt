@@ -1,0 +1,30 @@
+﻿CÁCH VIẾT BÀI MỚI
+
+1. Bấm đúp tao-bai-viet.cmd (ở thư mục gốc của website), gõ tiêu đề, nhấn Enter.
+   Thư mục của bài và file noi-dung.txt tự mở ra.
+
+2. Dán nội dung vào noi-dung.txt, dưới dấu ---, rồi lưu lại.
+   Chép ảnh vào cùng thư mục. Ảnh chính đặt tên anh-chinh.jpg (hoặc .png, .webp).
+   Muốn chèn ảnh vào giữa bài: ghi tên ảnh trên một dòng riêng, ví dụ
+       anh-2.jpg
+       anh-3.jpg | Chú thích dưới ảnh
+
+3. Bấm đúp tao-bai-viet.cmd lần nữa, để trống tiêu đề, nhấn Enter.
+   Trang bài viết được tạo. Trang chủ, trang Tin tức và mục "Bài viết liên quan" tự cập nhật.
+
+4. Tải lên GitHub thư mục bai-viet và các file mà công cụ liệt kê.
+
+
+SỬA BÀI CŨ
+Sửa noi-dung.txt hoặc thay ảnh trong thư mục của bài, rồi làm bước 3 và 4.
+Đừng sửa thẳng các file tin-*.html, vì lần chạy sau sẽ ghi đè.
+
+XÓA BÀI
+Xóa thư mục của bài và file tin-(tên thư mục).html, rồi làm bước 3 và 4.
+
+LƯU Ý
+- Bài có ngày mới nhất đứng đầu. Trang chủ hiện 4 bài đầu.
+- Bài ghi "Trạng thái: nháp" không hiện ở đâu trên website, chỉ xem được khi mở thẳng file tin-*.html.
+- Bài chưa có nội dung vẫn hiện trên website, nhưng Google chưa đưa vào kết quả tìm kiếm.
+- Nên dùng ảnh ngang, rộng khoảng 1200px, nhẹ hơn 700 KB.
+- Mọi thứ trong thư mục bai-viet đều công khai khi tải lên GitHub, kể cả noi-dung.txt.

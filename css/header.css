@@ -1,0 +1,208 @@
+/* Thanh header: logo, ô chọn vị trí, nút đăng ký. Kiểu dùng chung cho mọi màn hình. */
+/* Ô chọn vị trí */
+#masthead .ftm-location {
+  width: auto;
+  max-width: 180px;
+}
+
+#masthead .ftm-location .ftm-location-trigger {
+  height: 38px;
+  min-height: 38px;
+  padding: 0 27px 0 30px;
+  border: 0;
+  border-radius: 10px;
+  background: #edf2ff;
+  color: #14275c;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 38px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#masthead .ftm-location .ftm-location-trigger:active {
+  background: #dfe8ff;
+}
+
+#masthead .ftm-location::before {
+  left: 9px;
+  width: 16px;
+  height: 16px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f4fd8' stroke-width='2.2' stroke-linejoin='round'%3E%3Cpath d='M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z'/%3E%3Ccircle cx='12' cy='10' r='2.6'/%3E%3C/svg%3E");
+}
+
+#masthead .ftm-location::after {
+  content: "";
+  position: absolute;
+  top: 14px;
+  right: 11px;
+  width: 7px;
+  height: 7px;
+  border: solid #1f4fd8;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+/* Nút đăng ký, cùng màu nút trên thẻ gói cước và popup */
+#masthead .header-dang-ky {
+  display: block;
+  height: 38px;
+  min-height: 38px;
+  margin: 0;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 10px;
+  background: #f4831f;
+  box-shadow: none;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 38px;
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#masthead .header-dang-ky:active {
+  background: #e07212;
+}
+
+#masthead .header-dang-ky:focus-visible {
+  outline: 3px solid #1f4fd8;
+  outline-offset: 2px;
+}
+
+/* Máy tính: hai nút nằm sát nhau bên phải, lớn hơn trên điện thoại một chút */
+@media (min-width: 850px) {
+  #masthead .header-nav-main {
+    gap: 12px;
+  }
+
+  #masthead .header-nav-main > li {
+    margin: 0;
+    padding: 0;
+  }
+
+  #masthead .ftm-location {
+    max-width: 220px;
+  }
+
+  #masthead .ftm-location .ftm-location-trigger,
+  #masthead .header-dang-ky {
+    height: 42px;
+    min-height: 42px;
+    font-size: 15px;
+    line-height: 42px;
+  }
+
+  #masthead .ftm-location::after {
+    top: 16px;
+  }
+
+  #masthead .header-dang-ky {
+    padding: 0 20px;
+  }
+
+  #masthead .ftm-location .ftm-location-trigger:hover {
+    background: #dfe8ff;
+  }
+
+  #masthead .header-dang-ky:hover {
+    background: #e07212;
+  }
+}
+/* Điện thoại và máy tính bảng dọc */
+@media (max-width: 849px) {
+  #masthead .header-inner {
+    gap: 8px;
+  }
+
+  #masthead #logo {
+    flex: none;
+    width: 109px;
+    margin-right: 0;
+  }
+
+  #masthead .flex-left {
+    flex: 1 1 0%;
+    min-width: 0;
+  }
+
+  #masthead .flex-right {
+    flex: none;
+  }
+
+  #masthead .mobile-nav {
+    justify-content: flex-end;
+    width: 100%;
+    margin: 0;
+  }
+
+  #masthead .mobile-nav > li {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* Điện thoại rộng 375–399px: thu logo và khoảng đệm để ô vị trí không chạm nút đăng ký */
+@media (max-width: 399px) {
+  #masthead #logo {
+    width: 94px;
+  }
+
+  #masthead .ftm-location {
+    max-width: 100%;
+  }
+
+  #masthead .ftm-location .ftm-location-trigger {
+    padding: 0 22px 0 26px;
+  }
+
+  #masthead .ftm-location::before {
+    left: 7px;
+  }
+
+  #masthead .ftm-location::after {
+    right: 9px;
+  }
+
+  #masthead .header-dang-ky {
+    padding: 0 11px;
+  }
+}
+
+/* Điện thoại nhỏ: thu gọn để cả ba phần vẫn nằm trên một hàng */
+@media (max-width: 374px) {
+  #masthead .header-inner {
+    gap: 6px;
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  #masthead #logo {
+    width: 88px;
+  }
+
+  #masthead .ftm-location .ftm-location-trigger {
+    padding: 0 8px 0 25px;
+    font-size: 12px;
+  }
+
+  #masthead .ftm-location::before {
+    left: 7px;
+    width: 14px;
+  }
+
+  #masthead .ftm-location::after {
+    content: none;
+  }
+
+  #masthead .header-dang-ky {
+    padding: 0 10px;
+    font-size: 13px;
+  }
+}

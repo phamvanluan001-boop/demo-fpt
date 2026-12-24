@@ -1,0 +1,31 @@
+﻿Tiêu đề: FPT Telecom mang gì tới Internet Day 2026?
+Chuyên mục: Tin FPT
+Ngày: 03/12/2026
+Tác giả:
+Mở đầu: Tại sự kiện ngày 03/12/2026 ở Hà Nội, FPT Telecom giới thiệu WiFi 7, camera có AI và FPT Play. Đáng chú ý, camera Play 4 và IQ4S đã có chứng nhận an ninh mạng của Bộ Công an.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+Internet Day do Hiệp hội Internet Việt Nam khởi xướng từ năm 2012. Chủ đề năm nay là "Từ Internet An toàn đến Tương lai số đáng tin cậy".
+
+## Camera đạt chuẩn an ninh mạng
+Play 4 và IQ4S được chứng nhận theo QCVN 11:2026/BCA, quy chuẩn về an ninh mạng cơ bản cho camera giám sát. Chứng nhận cấp ngày 08/07/2026.
+
+FPT cho biết dữ liệu được mã hóa và lưu tại trung tâm dữ liệu đặt ở Việt Nam. Đây là điểm nên hỏi khi mua camera của bất kỳ hãng nào.
+
+## AI chạy trên camera
+FPT Camera Brain xử lý hơn 20 bài toán ngay trên thiết bị, như phát hiện xâm nhập, đếm người và nhận diện biển số. Chi tiết có trong bài [FPT Camera Brain](tin-fpt-camera-brain-ai-awards-2026.html).
+
+## WiFi 7 và XGS-PON
+Các gói SpeedX có tốc độ tới 10Gbps, phục vụ gần 100 thiết bị cùng lúc. Khách tham quan tìm hiểu cách dùng cho livestream, video 4K, 8K và nhà thông minh.
+
+## FPT Play
+Nền tảng có hơn 35 triệu người dùng theo công bố của FPT. Năm 2026, FPT Play bổ sung tìm kiếm và gợi ý nội dung bằng AI.
+
+## Chứng nhận không thay cho mật khẩu mạnh
+Camera đạt chuẩn vẫn có thể bị người lạ xem nếu bạn dùng mật khẩu dễ đoán. Hãy làm theo danh sách trong bài [camera bị hack](tin-camera-bi-hack-dau-hieu-va-cach-xu-ly.html).
+
+**Nguồn:** [FPT Telecom lan tỏa trải nghiệm số tại Internet Day 2026](https://fpt.vn/tin-tuc/fpt-telecom-lan-toa-trai-nghiem-so-tai-internet-day-2026-16087.html), fpt.vn, đăng ngày 03/12/2026. Ảnh: fpt.vn.

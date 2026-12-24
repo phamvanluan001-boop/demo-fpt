@@ -1,0 +1,529 @@
+/* Thẻ sản phẩm (gói cước và camera).
+   Ghi đè kiểu thẻ có sẵn trong main.css, nên bộ chọn dài hơn bình thường. */
+.ftm-group:has(> .ftm-carousel) {
+  --the-chu: #14275c;
+  --the-chu-phu: #4a5876;
+  --the-xanh: #1f4fd8;
+  --the-cam: #f4831f;
+  --the-cam-dam: #e07212;
+  --the-vien: #dde3ef;
+  --the-rong: 328px; /* bề rộng thẻ trên máy tính bảng và máy tính */
+
+  position: relative;
+}
+
+/* ---------- Hàng thẻ lướt ngang ---------- */
+.ftm-group > .ftm-grid.ftm-carousel {
+  gap: 14px;
+  padding: 4px 2px;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 2px;
+  scrollbar-width: none;
+}
+
+.ftm-group > .ftm-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.ftm-group > .ftm-scroll-tools {
+  display: none;
+}
+
+.ftm-group > .ftm-grid > .ftm-card.ftm-layout-banner {
+  zoom: 1;
+  flex: 0 0 var(--the-rong);
+  gap: 12px;
+  width: var(--the-rong);
+  max-width: none;
+  padding: 16px;
+  border: 1px solid var(--the-vien);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: none;
+  color: var(--the-chu);
+  text-align: left;
+  transition: border-color .15s;
+}
+
+.ftm-group > .ftm-grid > .ftm-card.ftm-layout-banner:hover {
+  border-color: #b9c4dc;
+  box-shadow: none;
+  transform: none;
+}
+
+/* ---------- Ảnh ---------- */
+.ftm-group > .ftm-grid > .ftm-layout-banner > .ftm-banner:has(img) {
+  margin: -16px -16px 4px;
+  border-radius: 19px 19px 0 0;
+  background: var(--the-vien);
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner > .ftm-banner .ftm-badge {
+  padding: 5px 13px 6px 15px;
+  border-radius: 0 0 12px 0;
+  background: var(--the-chu) !important; /* màu cũ đặt trong thuộc tính style */
+  color: #fff !important;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 18px;
+}
+
+.ftm-grid .ftm-shine::after {
+  display: none;
+}
+
+/* ---------- Tên gói và giá ---------- */
+.ftm-group > .ftm-grid > .ftm-layout-banner > .ftm-card-heading {
+  margin: 0;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-title {
+  margin: 0;
+  color: var(--the-chu);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: -.02em;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-price {
+  flex-wrap: nowrap;
+  align-items: baseline;
+  gap: 7px;
+  margin: 10px 0 0;
+  white-space: nowrap;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-price > strong {
+  background: none;
+  color: var(--the-xanh);
+  font-size: clamp(32px, 12cqi, 41px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -.035em;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-price > [data-ftm-suffix] {
+  color: var(--the-chu-phu);
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-note {
+  align-self: center;
+  margin: -7px 0 -7px -7px;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-note-toggle {
+  width: 32px;
+  height: 32px;
+  padding: 7px;
+  color: var(--the-chu-phu);
+}
+
+/* ---------- Tốc độ ---------- */
+.ftm-group > .ftm-grid > .ftm-layout-banner:not(.ftm-layout-specs) > .ftm-card-bandwidth {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 22cqi;
+  gap: 5px 6px;
+  align-items: center;
+  margin: 0;
+  padding: 13px 12px;
+  border: 1px solid var(--the-vien);
+  border-radius: 16px;
+  background: #f5f7fb;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner:not(.ftm-layout-specs) .ftm-bandwidth-label {
+  color: var(--the-chu-phu);
+  font-size: 13px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner:not(.ftm-layout-specs) .ftm-detail-speed-values {
+  gap: 9px;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner:not(.ftm-layout-specs) .ftm-detail-speed :is(.amount, .sub) {
+  color: var(--the-chu);
+  font-size: clamp(13px, 4.35cqi, 15px);
+  font-weight: 700;
+  line-height: 22px;
+  white-space: nowrap;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-speed-arrow {
+  stroke: var(--the-chu);
+  stroke-width: 1.9;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-speed-track {
+  stroke: #d3d8e3;
+  stroke-width: 10.5;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-speed-arc {
+  stroke: var(--the-xanh);
+  stroke-width: 10.5;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-speed-needle {
+  fill: #8791a8;
+}
+
+/* ---------- Ưu điểm: 3 dòng đầu, xem đủ ở mặt sau thẻ ---------- */
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-highlights-wrap {
+  margin: 0;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-highlights.ftm-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-highlights.ftm-highlights li {
+  gap: 7px;
+  margin: 0;
+  color: var(--the-chu);
+  font-size: 15px;
+  line-height: 22px;
+  text-wrap: pretty;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-highlights.ftm-highlights li:nth-child(n + 4) {
+  display: none;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-highlights.ftm-highlights svg {
+  flex: 0 0 17px;
+  width: 17px;
+  height: 17px;
+  margin-top: 3px;
+  padding: 0;
+  background: none;
+  color: var(--the-xanh);
+  stroke-width: 3;
+}
+
+.ftm-grid .ftm-highlights-track {
+  display: none;
+}
+
+/* ---------- Nút ---------- */
+.ftm-group > .ftm-grid > .ftm-layout-banner > .ftm-actions {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 4px;
+  border: 0;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-button.ftm-button {
+  height: 50px;
+  min-height: 50px;
+  padding: 0 8px;
+  border: 1.5px solid #b9c4dc;
+  border-radius: 12px;
+  background: #fff;
+  color: var(--the-chu);
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color .15s;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-button.ftm-more:hover {
+  background: #edf2ff;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-button.ftm-register {
+  border-color: var(--the-cam);
+  background: var(--the-cam);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-button.ftm-register:hover {
+  border-color: var(--the-cam-dam);
+  background: var(--the-cam-dam);
+}
+
+.ftm-group > .ftm-grid > .ftm-layout-banner .ftm-button.ftm-button:focus-visible {
+  outline: 3px solid var(--the-xanh);
+  outline-offset: 2px;
+}
+
+/* ---------- Mặt sau thẻ ---------- */
+.ftm-group > .ftm-grid > .ftm-layout-banner > .ftm-quick {
+  padding: 18px 16px 16px;
+  background: #fff;
+  color: var(--the-chu);
+}
+
+.ftm-layout-banner > .ftm-quick header h3 {
+  color: var(--the-chu);
+  font-size: 20px;
+  line-height: 26px;
+}
+
+.ftm-layout-banner > .ftm-quick .ftm-quick-close {
+  padding: 4px 0;
+  color: var(--the-xanh);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ftm-layout-banner > .ftm-quick .ftm-quick-close:focus-visible {
+  border-radius: 6px;
+  outline: 3px solid var(--the-xanh);
+  outline-offset: 2px;
+}
+
+.ftm-layout-banner > .ftm-quick .ftm-quick-body {
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.ftm-layout-banner > .ftm-quick .ftm-quick-body > strong {
+  color: var(--the-xanh);
+  font-size: 24px;
+  line-height: 32px;
+}
+
+.ftm-layout-banner > .ftm-quick .ftm-quick-actions {
+  border: 0;
+}
+
+/* ---------- Nút mũi tên: chỉ cho máy dùng chuột, khi còn thẻ để lướt ---------- */
+.the-mui-ten {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .ftm-group > .the-mui-ten:not([hidden]) {
+    position: absolute;
+    top: 98px;
+    z-index: 11;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    border: 1.5px solid #b9c4dc;
+    border-radius: 50%;
+    background: #fff;
+    color: var(--the-chu);
+    cursor: pointer;
+  }
+
+  .ftm-group > .the-mui-ten:hover {
+    border-color: var(--the-xanh);
+    color: var(--the-xanh);
+  }
+
+  .ftm-group > .the-mui-ten:focus-visible {
+    outline: 3px solid var(--the-xanh);
+    outline-offset: 2px;
+  }
+}
+
+.the-mui-ten svg {
+  width: 22px;
+  height: 22px;
+}
+
+.the-mui-ten--truoc {
+  left: 10px;
+}
+
+.the-mui-ten--sau {
+  right: 10px;
+}
+
+/* ---------- Điện thoại: hàng thẻ tràn ra sát mép khung trắng ---------- */
+@media (max-width: 639px) {
+  .ftm-group > .ftm-grid.ftm-carousel {
+    max-width: none;
+    margin-inline: -13px;
+    padding-inline: 13px;
+    scroll-padding-inline: 13px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-card.ftm-layout-banner {
+    flex: 0 0 clamp(262px, 88%, 340px);
+    width: clamp(262px, 88%, 340px);
+  }
+}
+
+@media (max-width: 400px) {
+  .ftm-group > .ftm-grid > .ftm-layout-banner > .ftm-banner .ftm-badge {
+    padding: 3px 11px 4px 13px;
+    font-size: 12px;
+    line-height: 16px;
+  }
+}
+
+@container ftm-card (max-width: 270px) {
+  .ftm-group > .ftm-grid > .ftm-layout-banner .ftm-price > strong {
+    font-size: 30px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner:not(.ftm-layout-specs) .ftm-detail-speed-values {
+    gap: 6px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner:not(.ftm-layout-specs) .ftm-bandwidth-label {
+    font-size: 12px;
+  }
+}
+
+/* Máy rất nhỏ (rộng khoảng 320px) */
+@container ftm-card (max-width: 240px) {
+  .ftm-group > .ftm-grid > .ftm-layout-banner .ftm-price > strong {
+    font-size: 28px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner:not(.ftm-layout-specs) > .ftm-card-bandwidth {
+    grid-template-columns: minmax(0, 1fr) 40px;
+    padding-inline: 10px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner:not(.ftm-layout-specs) .ftm-detail-speed :is(.amount, .sub) {
+    font-size: 12.5px;
+  }
+}
+
+/* ---------- Máy tính: luôn đúng 4 thẻ một hàng ---------- */
+@media (min-width: 1180px) {
+  .ftm-group:has(> .ftm-carousel) {
+    width: min(100% - 40px, var(--hang-the, 1120px));
+    margin-inline: auto;
+  }
+
+  .ftm-group > .ftm-grid.ftm-carousel {
+    max-width: none;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-card.ftm-layout-banner {
+    flex-basis: calc((100% - 42px) / 4);
+    width: calc((100% - 42px) / 4);
+  }
+
+  .ftm-group > .the-mui-ten:not([hidden]) {
+    top: 74px;
+  }
+
+  .the-mui-ten--truoc {
+    left: -22px;
+  }
+
+  .the-mui-ten--sau {
+    right: -22px;
+  }
+}
+
+/* Laptop: thu gọn để thấy trọn thẻ trong một màn hình */
+@media (min-width: 1180px) and (max-width: 1599px) {
+  .ftm-group > .ftm-grid > .ftm-card.ftm-layout-banner {
+    gap: 9px;
+    padding: 14px;
+    border-radius: 16px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner > .ftm-banner:has(img) {
+    margin: -14px -14px 2px;
+    border-radius: 15px 15px 0 0;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner > .ftm-banner .ftm-badge {
+    padding: 3px 11px 4px 13px;
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner .ftm-title {
+    font-size: 17px;
+    line-height: 22px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner .ftm-price {
+    margin-top: 4px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner .ftm-price > strong {
+    font-size: 28px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner .ftm-price > [data-ftm-suffix] {
+    font-size: 14px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner:not(.ftm-layout-specs) > .ftm-card-bandwidth {
+    row-gap: 1px;
+    padding: 8px 10px;
+    border-radius: 12px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner .ftm-highlights.ftm-highlights {
+    gap: 3px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner .ftm-highlights.ftm-highlights li {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner .ftm-highlights.ftm-highlights svg {
+    flex-basis: 15px;
+    width: 15px;
+    height: 15px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner .ftm-button.ftm-button {
+    height: 42px;
+    min-height: 42px;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner .ftm-button.ftm-register {
+    font-size: 15px;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-layout-banner > .ftm-quick {
+    padding: 14px;
+  }
+}
+
+/* Màn hình lớn: thẻ giữ cỡ đầy đủ */
+@media (min-width: 1600px) {
+  .ftm-group:has(> .ftm-carousel) {
+    --hang-the: 1358px;
+  }
+
+  .ftm-group > .the-mui-ten:not([hidden]) {
+    top: 98px;
+  }
+}
+
+/* Ảnh camera có tiêu đề sát mép trên: đặt nhãn xuống mép dưới ảnh để không che chữ */
+.ftm-group[data-ftm-group="camera"] > .ftm-grid > .ftm-layout-banner > .ftm-banner:has(img) .ftm-badge {
+  top: auto;
+  bottom: 0;
+  border-radius: 0 12px 0 0;
+}
+
+/* Gói không bán ở khu vực đang chọn */
+.ftm-group [data-ftm-product][hidden] {
+    display: none !important;
+}

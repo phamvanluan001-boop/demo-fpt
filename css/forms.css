@@ -1,0 +1,138 @@
+/* Form "Đăng ký tư vấn" cuối trang: nền xanh, chữ trắng, các ô nhập giữ nền trắng. */
+#dang-ky.ftm-form {
+  border: 0;
+  background: #1d4fd8 url("../assets/images/nen-form-dang-ky.webp") right center / cover no-repeat;
+  color: #fff;
+}
+
+#dang-ky.ftm-form :is(h2, legend, .ftm-form-field > label, .form-consent, .ftm-form-status, .ftm-form-success) {
+  color: #fff;
+}
+
+#dang-ky.ftm-form :is(label, legend) > span[aria-hidden] {
+  color: #ffd84d;
+}
+
+/* Dịch vụ cần tư vấn: ba ô có biểu tượng, bấm cả ô để chọn hoặc bỏ chọn */
+#dang-ky.ftm-form .ftm-form-services {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+#dang-ky.ftm-form .ftm-form-services label {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 86px;
+  margin: 0;
+  padding: 10px 4px;
+  border: 2px solid #fff;
+  border-radius: 14px;
+  background: #fff;
+  color: #14275c;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22px;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color .15s, border-color .15s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#dang-ky.ftm-form .ftm-form-services svg {
+  width: 28px;
+  height: 28px;
+  color: #1f4fd8;
+}
+
+/* Ô tích thật phủ kín và trong suốt, để vẫn dùng được bằng bàn phím */
+#dang-ky.ftm-form .ftm-form-services input[type="checkbox"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+#dang-ky.ftm-form .ftm-form-services label:hover {
+  background: #edf2ff;
+}
+
+#dang-ky.ftm-form .ftm-form-services label:has(input:checked) {
+  border-color: #f4831f;
+  background: #fff3e8;
+}
+
+#dang-ky.ftm-form .ftm-form-services label:has(input:checked)::after {
+  content: "";
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #f4831f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5.8 10.4l2.9 2.8 5.5-6'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+#dang-ky.ftm-form .ftm-form-services label:has(input:focus-visible) {
+  outline: 2px solid #ffd84d;
+  outline-offset: 2px;
+}
+
+@media (max-width: 549px) {
+  #dang-ky.ftm-form .ftm-form-services label { font-size: 15px; }
+
+  #dang-ky.ftm-form .ftm-form-services label:has(input:checked)::after {
+    top: 4px;
+    right: 4px;
+    width: 17px;
+    height: 17px;
+  }
+}
+
+@media (max-width: 374px) {
+  #dang-ky.ftm-form .ftm-form-services { gap: 6px; }
+
+  #dang-ky.ftm-form .ftm-form-services label {
+    padding: 10px 2px;
+    font-size: 12.5px;
+  }
+
+  #dang-ky.ftm-form .ftm-form-services svg {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+/* Ghi chú đồng ý chính sách, nằm dưới nút gửi */
+#dang-ky.ftm-form .form-consent {
+  margin: 14px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+#dang-ky.ftm-form .form-consent a {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+#dang-ky.ftm-form .ftm-form-status.is-error {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #fff;
+  color: #b42318;
+}
+
+#dang-ky.ftm-form :is(input, select, button, a):focus-visible {
+  outline: 2px solid #ffd84d;
+  outline-offset: 2px;
+}

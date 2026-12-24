@@ -1,0 +1,33 @@
+﻿Tiêu đề: FPT Telecom nhận giải tại Vạn Xuân Awards và Vietnam Marketing Awards 2026
+Chuyên mục: Tin FPT
+Ngày: 19/12/2026
+Tác giả:
+Mở đầu: Trong tháng 12/2026, FPT Telecom được vinh danh ở ba hạng mục của hai giải thưởng. Chiến dịch cộng đồng Khu Phố Biết Thương là điểm nhấn.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Ba hạng mục
+**Vạn Xuân Awards 2026, ngày 18/12**: Thương hiệu Công nghệ Sáng tạo.
+
+**Vietnam Marketing Awards 2026, ngày 11/12**, do Hiệp hội Marketing Việt Nam tổ chức:
+- Tiếp thị Kinh doanh Xuất sắc - Bền vững, cho chiến dịch Khu Phố Biết Thương.
+- Lãnh đạo có Phát kiến Tiếp thị Xuất sắc, cho bà Trần Thị Thu Trang, Giám đốc Marketing và Truyền thông FPT Telecom.
+
+Đây là năm thứ hai liên tiếp doanh nghiệp có tên ở cả hai giải. Năm 2025, chiến dịch đoạt giải là Một Sắc Cam - Ngàn Dặm Việt.
+
+## Khu Phố Biết Thương làm được gì?
+Theo FPT Telecom, sau ba tháng chiến dịch có:
+- 150.000 biển nhắc tại 31 trên 34 tỉnh, thành.
+- Hơn 170 lời nhắc do người dân viết.
+- 50 khu phố đạt chuẩn của chiến dịch.
+- Hơn 8 triệu lượt tiếp cận.
+
+Chiến dịch còn kiểm tra WiFi miễn phí cho hộ dân và tặng trạm phát WiFi cho khu phố. Câu chuyện từ người dân có trong bài [Khu Phố Biết Thương](tin-khu-pho-biet-thuong.html).
+
+## Hướng tới 30 năm
+FPT Telecom thành lập ngày 31/01/1997 và sẽ tròn 30 năm vào đầu năm 2027. Nhân dịp này, khách lắp combo có [ưu đãi đến hết 31/01/2027](tin-khuyen-mai-lap-mang-fpt-thang-12.html).
+
+**Nguồn:** [FPT Telecom được vinh danh tại hai giải thưởng Marketing](https://fpt.vn/tin-tuc/fpt-telecom-duoc-vinh-danh-tai-hai-giai-thuong-marketing-uy-tin-nam-2026-16278.html), fpt.vn, đăng ngày 19/12/2026. Ảnh: fpt.vn.

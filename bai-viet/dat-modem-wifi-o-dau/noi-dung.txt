@@ -1,0 +1,52 @@
+﻿Tiêu đề: Đặt modem ở đâu để sóng phủ khắp nhà?
+Chuyên mục: Đời sống
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Đặt modem gần giữa nhà, trên kệ cao và chỗ thoáng. Tránh tủ kín, sau TV, bếp và nền nhà.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+---
+## Ba nguyên tắc dễ nhớ
+- **Gần giữa nhà**: sóng tỏa ra xung quanh, đặt ở góc nhà thì một phần sóng đi ra ngoài đường.
+- **Trên cao**: khoảng ngang ngực trở lên, tránh bị bàn ghế che.
+- **Chỗ thoáng**: xung quanh không có vách kim loại hay đồ đạc lớn.
+
+## Những thứ cản sóng nhiều nhất
+- Sàn và tường bê tông.
+- Tủ kim loại, tủ lạnh, gương lớn.
+- Bể cá và bồn nước.
+
+Lò vi sóng khi đang chạy có thể gây nhiễu băng tần 2.4GHz. Hãy để modem cách xa bếp.
+
+## Đặt theo từng kiểu nhà
+**Phòng trọ, studio**: đặt trên kệ hoặc nóc tủ, đừng giấu trong tủ.
+
+**Căn hộ hai, ba phòng ngủ**: đặt ở phòng khách, phía gần hành lang dẫn vào phòng ngủ. Mở cửa phòng ngủ khi thử sóng để so sánh.
+
+**Nhà hai, ba tầng**: đặt ở tầng giữa nếu dây cáp đi được tới đó. Nếu modem phải ở tầng trệt, hãy đặt gần cầu thang.
+
+**Nhà ống dài**: đặt ở khoảng giữa chiều dài nhà, không đặt sát cửa trước.
+
+## Báo kỹ thuật viên trước khi đi dây
+Dây cáp quang thường vào nhà từ phía trước, nên modem hay bị đặt ngay cạnh cửa. Nếu bạn muốn đặt sâu hơn, hãy nói trước khi kỹ thuật viên cố định dây. Bạn cũng nên hỏi việc đi thêm dây trong nhà có mất phí không.
+
+Cáp quang dễ hỏng khi bị gập mạnh. Đừng tự kéo hoặc bẻ dây để chuyển modem. Muốn dời xa, hãy gọi tổng đài 1900 6600.
+
+## Kiểm tra vị trí mới trong năm phút
+1. Đo tốc độ cạnh modem.
+2. Đo ở từng phòng bằng cùng một điện thoại.
+3. Ghi lại phòng thấp nhất.
+4. Xoay hoặc dời modem một chút, rồi đo lại phòng đó.
+
+So kết quả giữa các vị trí, đừng chỉ nhìn số vạch sóng. Nhiều vạch vẫn có thể chậm khi sóng bị nhiễu.
+
+## Đã đặt đúng mà vẫn yếu?
+Một modem có giới hạn, nhất là khi sóng phải qua hai lớp sàn. Lúc này bạn nên xem [gói F1, F2 có Mesh](tin-goi-wifi-fpt-co-mesh-cho-nha-nhieu-tang.html).
+
+TV và máy tính bàn ít di chuyển thì nên cắm dây mạng. Cách này ổn định hơn và nhường sóng cho điện thoại.
+
+Sắp lắp mạng mới? [Gửi đăng ký](./#dang-ky), ghi số tầng và số phòng để được tư vấn thiết bị.
+
+Ảnh: fpt.vn.

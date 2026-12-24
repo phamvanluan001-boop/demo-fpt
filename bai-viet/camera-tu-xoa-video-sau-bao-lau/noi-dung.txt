@@ -1,0 +1,42 @@
+﻿Tiêu đề: Camera tự xóa video sau bao lâu?
+Chuyên mục: Camera
+Ngày: 11/12/2026
+Tác giả:
+Mở đầu: Camera thường ghi đè video cũ khi thẻ nhớ đầy, hoặc xóa khi gói Cloud hết hạn lưu. Thẻ 64GB ghi liên tục giữ được khoảng ba ngày.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Thẻ nhớ giữ được mấy ngày?
+Ước tính cho một camera ghi cả ngày đêm, tốc độ dữ liệu 2Mbps:
+- 32GB: khoảng 1,5 ngày.
+- 64GB: khoảng 3 ngày.
+- 128GB: khoảng 6 ngày.
+- 256GB: khoảng 12 ngày.
+
+Thực tế có thể ngắn hơn, vì hình càng nét thì video càng nặng.
+
+## Đầu ghi giữ được mấy ngày?
+Với bốn camera cùng ghi ở mức trên, ổ 1TB giữ khoảng 11 ngày rưỡi, ổ 2TB khoảng 23 ngày.
+
+## Lưu trên Cloud thì sao?
+Thời gian lưu theo gói bạn mua, ví dụ 7 ngày. Hãy hỏi gói ghi liên tục hay chỉ ghi khi có chuyển động. Hai kiểu này khác nhau khi bạn cần tìm lại một đoạn cụ thể.
+
+## Muốn giữ lâu hơn
+- Chuyển sang ghi khi có chuyển động, nếu nơi đó không cần ghi liên tục.
+- Dùng thẻ lớn hơn, sau khi kiểm tra mức camera hỗ trợ.
+- Chọn gói Cloud dài ngày hơn.
+
+## Vừa xảy ra sự cố, làm gì trước?
+1. Mở ứng dụng, tải ngay đoạn video cần giữ về điện thoại.
+2. Mở thử file, kiểm tra hình, tiếng và giờ ghi.
+3. Lưu thêm một bản ở nơi khác.
+
+Đừng chờ tới cuối tuần, vì video có thể đã bị ghi đè.
+
+## Video đã mất có lấy lại được không?
+Video mới xóa và chưa bị ghi đè đôi khi khôi phục được. Hãy ngừng ghi vào thẻ và đừng format. Video đã bị ghi đè hoặc hết hạn trên Cloud thường không lấy lại được.
+
+**Nguồn:** [Camera có tự xóa không?](https://fpt.vn/tin-tuc/camera-co-tu-xoa-khong-16181.html), fpt.vn, đăng ngày 11/12/2026. Ảnh: fpt.vn.

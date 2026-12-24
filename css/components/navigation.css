@@ -1,0 +1,107 @@
+/* Hub navigation; scoped styles for existing UX Builder menu markup. */
+.ftm-navigation .fpt-hub-anchor__scroller{justify-content:safe center}
+.ftm-navigation .fpt-hub-anchor__link{flex:0 1 220px}
+.ftm-navigation .fpt-hub-anchor__link:hover,.ftm-navigation .fpt-hub-anchor__link[aria-current="location"]{color:var(--ftm-nav);background:color-mix(in srgb,var(--ftm-nav) 10%,white);border-color:color-mix(in srgb,var(--ftm-nav) 25%,white)}
+.ftm-navigation .fpt-hub-anchor__link[aria-current="location"]:after{background:var(--ftm-nav)}
+.fpt-hub-anchor {
+  --fpt-hub-top: 0px;
+  --fpt-hub-full-height: 50px;
+  --fpt-hub-compact-height: 38px;
+  position: relative;
+  top: 0;
+  z-index: 98;
+  width: 100%;
+  height: var(--fpt-hub-full-height);
+  box-sizing: border-box;
+  border-block: 1px solid #dce8f6;
+  background: rgba(255, 255, 255, .96);
+  color: #253246;
+  backdrop-filter: blur(12px);
+  transition: height .18s ease, box-shadow .18s ease;
+}
+.fpt-hub-anchor.is-pinned { position: fixed; top: var(--fpt-hub-top); left: 0; right: 0; margin: 0; border-top: 0; height: var(--fpt-hub-compact-height); box-shadow: 0 4px 12px #1d529810; }
+.fpt-hub-anchor__holder { height: 50px; width: 100%; overflow-anchor: none; }
+.fpt-hub-anchor__inner { display: flex; align-items: center; gap: 4px; height: 100%; max-width: 1180px; margin: auto; padding: 4px 20px; }
+.fpt-hub-anchor__scroller {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  scroll-padding-inline: 4px;
+  touch-action: pan-x pan-y;
+  -webkit-overflow-scrolling: touch;
+  overflow-anchor: none;
+}
+.fpt-hub-anchor__scroller::-webkit-scrollbar { display: none; }
+.fpt-hub-anchor__scroller.is-draggable { cursor: grab; }
+.fpt-hub-anchor__scroller.is-dragging, .fpt-hub-anchor__scroller.is-dragging * { cursor: grabbing; user-select: none; }
+.fpt-hub-anchor__link {
+  position: relative;
+  display: inline-flex;
+  flex: 1 0 auto;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: #4d5d72;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .15s ease, background .15s ease, border-color .15s ease;
+}
+.fpt-hub-anchor.is-pinned .fpt-hub-anchor__link { min-height: 28px; padding-inline: 10px; border-radius: 5px; font-size: 12px; }
+.fpt-hub-anchor__label--short { display: none; }
+.fpt-hub-anchor__link:hover { color: #1d5298; background: #f1f6fd; }
+.fpt-hub-anchor__link[aria-current="location"] { color: #1d5298; border-color: #c2daf5; background: #eaf3ff; }
+.fpt-hub-anchor__link[aria-current="location"]::after { content: ''; position: absolute; bottom: 3px; width: 14px; height: 2px; border-radius: 2px; background: #2864b4; }
+.fpt-hub-anchor__link:focus-visible, .fpt-hub-anchor__arrow:focus-visible { outline: 3px solid #2864b4; outline-offset: -3px; }
+.fpt-hub-anchor__arrow {
+  position: relative;
+  display: grid;
+  flex: 0 0 20px;
+  place-items: center;
+  width: 20px;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: #1d5298;
+  cursor: pointer;
+}
+.fpt-hub-anchor__arrow::before { content: ''; position: absolute; inset: -4px -3px; }
+.fpt-hub-anchor__arrow svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.fpt-hub-anchor__arrow:hover:not(:disabled) { color: #15365d; }
+.fpt-hub-anchor__arrow:disabled { color: #b5c2d2; cursor: default; }
+.fpt-hub-anchor__arrow[hidden] { display: none; }
+[data-fpt-hub-target] { scroll-margin-top: var(--fpt-hub-scroll-offset, 150px); }
+@media (max-width: 849px) {
+  .fpt-hub-anchor { --fpt-hub-full-height: 46px; --fpt-hub-compact-height: 36px; }
+  .fpt-hub-anchor__holder { height: 46px; }
+  .fpt-hub-anchor__inner { padding: 4px 8px; gap: 2px; }
+  .fpt-hub-anchor__scroller { gap: 3px; }
+  .fpt-hub-anchor__link { flex-grow: 0; min-height: 32px; padding-inline: 9px; font-size: 12px; }
+  .fpt-hub-anchor.is-pinned .fpt-hub-anchor__link { min-height: 26px; padding-inline: 8px; font-size: 11.5px; }
+  .fpt-hub-anchor.is-pinned .fpt-hub-anchor__label--full { display: none; }
+  .fpt-hub-anchor.is-pinned .fpt-hub-anchor__label--short { display: inline; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fpt-hub-anchor, .fpt-hub-anchor__link, .fpt-hub-anchor__holder { transition: none; }
+}
+
+/* Flatsome's global buttons must not inflate the compact chevrons. */
+.fpt-hub-anchor *, .fpt-hub-anchor *::before, .fpt-hub-anchor *::after { box-sizing: border-box; }
+.fpt-hub-anchor .fpt-hub-anchor__arrow { appearance: none; margin: 0; min-width: 0; min-height: 0; box-shadow: none; font: inherit; line-height: 1; letter-spacing: 0; text-transform: none; }
+.fpt-hub-anchor .fpt-hub-anchor__link { margin: 0; }
+
+/* Allows combined CSS to be recognized without loading it twice. */
+:root{--ftm-loaded-ftm-navigation:1}

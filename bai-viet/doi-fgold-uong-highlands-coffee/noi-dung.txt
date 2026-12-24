@@ -1,0 +1,33 @@
+﻿Tiêu đề: Đổi FGold lấy voucher Highlands Coffee, chỉ từ 100 điểm
+Chuyên mục: Khách hàng thân thiết
+Ngày: 19/11/2026
+Tác giả:
+Mở đầu: Khách hàng thân thiết của FPT có bốn loại voucher Highlands Coffee để chọn, mức giảm cao nhất 50.000đ.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Bốn voucher để chọn
+- Mua một Trà hoặc PhinĐi cỡ L, tặng một Phin Đen Đá hoặc Bạc Xỉu cỡ S.
+- Giảm 30.000đ cho hóa đơn từ 129.000đ.
+- Giảm 50.000đ cho hóa đơn từ 199.000đ.
+- Tặng một PhinĐi kem sữa cỡ S cho đơn 89.000đ.
+
+Mức điểm bắt đầu từ 100 FGold. Số điểm của từng voucher hiện trong ứng dụng.
+
+## Chọn loại nào có lợi?
+Với hóa đơn vừa đủ mức tối thiểu, voucher 50.000đ giảm khoảng 25%, voucher 30.000đ giảm khoảng 23%. Đi một mình thì loại mua một tặng một hoặc tặng món dễ dùng hơn. Đi theo nhóm hãy lấy voucher 50.000đ.
+
+## Cách đổi và dùng
+1. Mở Hi FPT, vào mục Ưu đãi và tìm Highlands Coffee.
+2. Chọn voucher, đọc điều kiện rồi đổi.
+3. Đưa mã cho nhân viên trước khi thanh toán tại cửa hàng.
+
+## Lưu ý
+Voucher có số lượng giới hạn và một số cửa hàng không áp dụng. Bài gốc không ghi ngày kết thúc, nên bạn hãy xem hạn trong ứng dụng trước khi đổi điểm.
+
+Chưa có điểm? Đọc bài [cách tích và đổi FGold](tin-fgold-la-gi-cach-tich-va-doi-qua.html).
+
+**Nguồn:** [Highlands Coffee ưu đãi từ 100 FGold](https://fpt.vn/tin-tuc/highlands-coffee-tung-uu-dai-ngap-tran-voi-chi-tu-100-fgold-15904.html), fpt.vn, đăng ngày 19/11/2026. Ảnh: fpt.vn.

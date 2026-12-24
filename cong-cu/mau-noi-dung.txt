@@ -1,0 +1,18 @@
+Tiêu đề: {{TIEU_DE}}
+Chuyên mục:
+Ngày: {{NGAY}}
+Tác giả:
+Mở đầu:
+Trạng thái:
+
+// Chuyên mục là một trong: {{CHUYEN_MUC}}
+// Mở đầu là đoạn in đậm dưới tiêu đề, viết trên một dòng.
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó. Khi ẩn, vẫn xem thử được bằng cách mở thẳng file tin-*.html.
+// Nội dung viết dưới dấu gạch. Các dòng bắt đầu bằng // không hiện trên trang.
+//   Mỗi dòng là một đoạn văn
+//   ## Tiêu đề nhỏ
+//   - Gạch đầu dòng
+//   **chữ in đậm**
+//   [chữ có liên kết](https://fpt.vn)
+//   anh-2.jpg | Chú thích dưới ảnh
+---

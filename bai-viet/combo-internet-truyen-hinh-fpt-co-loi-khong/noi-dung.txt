@@ -1,0 +1,52 @@
+﻿Tiêu đề: Combo Internet và truyền hình có lợi hơn mua lẻ không?
+Chuyên mục: Giải trí
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Thêm truyền hình FPT Play vào gói Internet tốn từ 19.000đ đến 44.000đ mỗi tháng theo giá Toàn quốc. Combo có lợi khi số tiền thêm này thấp hơn khoản bạn đang trả để xem TV.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+---
+## Tiền thêm của từng combo
+Giá Toàn quốc mỗi tháng, Internet riêng so với combo V.VIP:
+- **Giga**: 195.000đ và 220.000đ, thêm 25.000đ.
+- **Sky**: 195.000đ và 239.000đ, thêm 44.000đ.
+- **Meta**: 295.000đ và 339.000đ, thêm 44.000đ.
+- **SpeedX1**: 350.000đ và 369.000đ, thêm 19.000đ.
+
+Giá trên trang ngày 24/12/2026, đã gồm VAT, chưa gồm phí hòa mạng.
+
+## Ở Hà Nội và TP.HCM, combo Sky thêm rất ít
+- Phường của TP.HCM: Sky 265.000đ, Combo Sky V.VIP 269.000đ, thêm 4.000đ.
+- Phường của Hà Nội: Sky 260.000đ, Combo Sky V.VIP 269.000đ, thêm 9.000đ.
+- Xã của Hà Nội: Sky 215.000đ, Combo Sky V.VIP 239.000đ, thêm 24.000đ.
+- Xã của TP.HCM: Sky 205.000đ, Combo Sky V.VIP 239.000đ, thêm 34.000đ.
+
+Với mức thêm 4.000đ hay 9.000đ, bạn nên lấy combo ngay cả khi chỉ xem TV vài lần mỗi tháng.
+
+## Tự tính cho nhà mình
+1. Cộng các khoản đang trả để xem phim, bóng đá và truyền hình.
+2. Gạch những thứ FPT Play không có mà cả nhà vẫn cần. Khoản này bạn vẫn phải trả tiếp.
+3. So phần còn lại với tiền thêm của combo.
+
+Ví dụ nhà ở phường của TP.HCM đang trả 60.000đ mỗi tháng cho một ứng dụng xem phim. Nếu FPT Play thay được ứng dụng đó, combo giúp bớt 56.000đ mỗi tháng.
+
+## Combo có gì để xem?
+Các combo V.VIP trên trang có Ngoại hạng Anh chất lượng 4K, kho phim và kênh truyền hình. Bạn xem Ngoại hạng Anh và FA Cup trên hai thiết bị cùng lúc, nội dung khác trên năm thiết bị.
+
+Muốn xem 4K, TV của bạn phải hỗ trợ 4K. TV đời cũ chỉ xem được theo độ phân giải của màn hình.
+
+## Khi nào không nên lấy combo?
+- Nhà không có TV và ít xem phim.
+- Những gì bạn hay xem không có trên FPT Play. Hãy tìm thử trong ứng dụng trước.
+- Bạn đang có gói FPT Play còn hạn dài. Hãy hỏi cách xử lý thời gian còn lại.
+
+## Hỏi trước khi ký
+- Gói có kèm đầu thu cho TV không, hay phải mua riêng?
+- Sau ưu đãi, giá mỗi tháng là bao nhiêu?
+- Muốn bỏ truyền hình và giữ Internet thì làm thế nào?
+
+Xem [các gói combo](./#combo) theo giá khu vực của bạn, hoặc [gửi đăng ký](./#dang-ky) để được tính giúp.
+
+Ảnh: fpt.vn.

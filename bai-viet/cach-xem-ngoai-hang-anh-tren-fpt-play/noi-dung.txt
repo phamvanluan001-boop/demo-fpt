@@ -1,0 +1,41 @@
+﻿Tiêu đề: Cách xem Ngoại hạng Anh trên TV, điện thoại và máy tính
+Chuyên mục: Thể thao
+Ngày: 17/03/2026
+Tác giả:
+Mở đầu: Bạn cần tài khoản FPT Play có gói xem Ngoại hạng Anh và một thiết bị nối mạng. Làm theo từng bước dưới đây trước giờ bóng lăn khoảng 15 phút.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Trên Smart TV
+1. Kiểm tra TV đã vào mạng.
+2. Mở kho ứng dụng của TV, tìm và cài FPT Play.
+3. Đăng nhập bằng số điện thoại đã đăng ký gói.
+4. Vào mục Thể thao, chọn trận đang phát.
+
+TV đời cũ không cài được ứng dụng thì dùng FPT Play Box.
+
+## Trên điện thoại, máy tính bảng
+1. Tải FPT Play từ App Store hoặc Google Play.
+2. Đăng nhập bằng số điện thoại đã đăng ký.
+3. Bấm "Chọn danh mục", chọn Ngoại hạng Anh.
+
+## Trên máy tính
+1. Mở trang web FPT Play bằng trình duyệt và đăng nhập.
+2. Chọn Ngoại hạng Anh trên thanh phía trên.
+3. Kéo xuống để xem danh sách trận.
+
+## Lỡ trận thì sao?
+Bạn có thể xem lại trận đã phát, tua nhanh hoặc xem đoạn tóm tắt.
+
+## Báo quá số thiết bị?
+Gói V.VIP xem Ngoại hạng Anh trên hai thiết bị cùng lúc, nội dung khác trên năm thiết bị. Nếu bị báo vượt giới hạn, hãy tắt trận đấu ở máy không dùng.
+
+## Hình bị giật?
+Hãy cắm dây mạng cho TV, hoặc chuyển sang WiFi 5GHz nếu TV gần modem. Tạm dừng các máy đang tải file. Nếu cả nhà đều chậm, làm theo [7 việc tự kiểm tra](tin-wifi-fpt-cham-7-viec-tu-kiem-tra.html).
+
+Chưa có gói? Xem [combo Internet và truyền hình](./#combo).
+
+**Nguồn:** [Đăng ký xem Ngoại Hạng Anh bằng FPT Play](https://fpt.vn/tin-tuc/cach-xem-ngoai-hang-anh-bang-fpt-play-tren-moi-thiet-bi-13626.html), fpt.vn, đăng ngày 17/03/2026. Ảnh: fpt.vn.

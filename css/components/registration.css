@@ -1,0 +1,271 @@
+/* Popup đăng ký. Được nạp cùng js/components/registration.js khi khách bấm nút đăng ký. */
+dialog.ftm-registration {
+  --reg-cam: #f4831f;
+  --reg-cam-dam: #e07212;
+  --reg-vien: #d3d6dc;
+
+  position: fixed;
+  inset: 0 0 var(--ftm-view-bottom, 0px);
+  box-sizing: border-box;
+  width: min(560px, calc(100vw - 32px));
+  max-width: none;
+  height: fit-content;
+  max-height: calc(var(--ftm-view-height, 100dvh) - 32px);
+  margin: auto;
+  padding: 36px 42px 32px;
+  border: 0;
+  border-radius: 22px;
+  outline: none;
+  background: #fff;
+  box-shadow: 0 24px 70px rgba(16, 24, 40, .3);
+  color: #333;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: left;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+.ftm-registration *,
+.ftm-registration *::before,
+.ftm-registration *::after {
+  box-sizing: border-box;
+}
+
+.ftm-registration [hidden] {
+  display: none !important;
+}
+
+.ftm-registration::backdrop {
+  background: rgba(0, 0, 0, .55);
+}
+
+.ftm-registration h2 {
+  margin: 0 0 20px;
+  padding: 0 20px;
+  outline: none;
+  color: #0f172a;
+  font-size: 31px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -.01em;
+  text-align: center;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.ftm-registration button.ftm-reg-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  min-width: 0;
+  height: 44px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  box-shadow: none;
+  color: #4b5563;
+  cursor: pointer;
+}
+
+.ftm-registration button.ftm-reg-close:hover {
+  background: #f1f3f6;
+}
+
+.ftm-reg-close svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Giá của gói đang đăng ký */
+.ftm-registration .ftm-reg-quote {
+  margin: -10px 0 18px;
+  color: #4b5563;
+  text-align: center;
+}
+
+.ftm-registration .ftm-reg-quote strong {
+  color: #1f4fd8;
+  font-size: 20px;
+}
+
+/* ---------- Các ô nhập ---------- */
+.ftm-registration form {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+}
+
+.ftm-registration .ftm-reg-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ftm-registration .ftm-reg-field {
+  display: block;
+  min-width: 0;
+  margin: 0;
+  color: #333;
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+.ftm-registration .ftm-reg-field > span:first-child {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.ftm-registration .ftm-reg-field i {
+  margin-left: 2px;
+  color: #e11d48;
+  font-style: normal;
+}
+
+.ftm-registration .ftm-reg-field input,
+.ftm-registration .ftm-reg-field .ftm-address-picker input.ftm-address-input {
+  display: block;
+  width: 100%;
+  height: 50px;
+  min-height: 50px;
+  margin: 0;
+  padding: 0 14px;
+  border: 1px solid var(--reg-vien);
+  border-radius: 9px;
+  background-color: #fff;
+  box-shadow: none;
+  color: #333;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.ftm-registration .ftm-reg-field input::placeholder {
+  color: #737780;
+  opacity: 1;
+}
+
+.ftm-registration .ftm-reg-field input:focus,
+.ftm-registration .ftm-reg-field .ftm-address-picker input.ftm-address-input:focus {
+  border-color: var(--reg-cam);
+  outline: 2px solid var(--reg-cam);
+  outline-offset: -1px;
+}
+
+.ftm-registration input.ftm-reg-honeypot {
+  display: none;
+}
+
+.ftm-registration .ftm-reg-field .ftm-address-picker input.ftm-address-input {
+  padding-right: 40px;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+/* ---------- Nút gửi và ghi chú ---------- */
+.ftm-registration button.ftm-reg-submit {
+  display: block;
+  width: 100%;
+  height: 52px;
+  min-height: 52px;
+  margin: 2px 0 0;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--reg-cam);
+  box-shadow: none;
+  color: #fff;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 0;
+  text-transform: none;
+  cursor: pointer;
+  transition: background-color .15s;
+}
+
+.ftm-registration button.ftm-reg-submit:hover {
+  background: var(--reg-cam-dam);
+}
+
+.ftm-registration button.ftm-reg-submit:disabled {
+  opacity: .65;
+  cursor: default;
+}
+
+.ftm-registration button:focus-visible {
+  outline: 3px solid #1f4fd8;
+  outline-offset: 2px;
+}
+
+.ftm-registration .ftm-reg-status {
+  margin: 0;
+  color: #b42318;
+  font-size: 14px;
+}
+
+.ftm-registration .ftm-reg-consent {
+  margin: 0;
+  color: #6b7280;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.ftm-registration .ftm-reg-consent a {
+  color: inherit;
+  font-weight: 700;
+}
+
+.ftm-registration .ftm-reg-success {
+  margin: 0;
+  padding: 24px 0;
+  outline: none;
+  color: #1f7a3a;
+  font-size: 17px;
+  text-align: center;
+}
+
+@media (max-width: 549px) {
+  dialog.ftm-registration {
+    width: calc(100vw - 24px);
+    max-height: calc(var(--ftm-view-height, 100dvh) - 24px);
+    padding: 28px 20px 22px;
+    border-radius: 18px;
+  }
+
+  .ftm-registration h2 {
+    margin-bottom: 16px;
+    padding: 0 26px;
+    font-size: 23px;
+  }
+
+  .ftm-registration form,
+  .ftm-registration .ftm-reg-row {
+    gap: 12px;
+  }
+
+  .ftm-registration .ftm-reg-row {
+    grid-template-columns: 1fr;
+  }
+
+  .ftm-registration .ftm-reg-field input,
+  .ftm-registration .ftm-reg-field .ftm-address-picker input.ftm-address-input {
+    height: 48px;
+    min-height: 48px;
+  }
+}
+
+/* Báo cho bộ nạp biết tệp này đã có sẵn. */
+:root {
+  --ftm-loaded-ftm-registration: 1;
+}

@@ -1,0 +1,51 @@
+﻿Tiêu đề: Lắp camera ở đâu để thấy đủ mà vẫn tôn trọng riêng tư?
+Chuyên mục: Camera
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Ưu tiên cửa chính, cổng và lối đi chung. Tránh phòng ngủ, phòng tắm và đừng để ống kính hướng vào nhà hàng xóm.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+---
+## Bốn vị trí nên lắp trước
+- **Cửa chính**: gần như ai ra vào cũng đi qua đây.
+- **Cổng và chỗ để xe**: cần camera ngoài trời chống nước.
+- **Phòng khách**: một camera xoay đặt ở góc phòng thấy được cả phòng.
+- **Cầu thang hoặc hành lang**: biết có người lên tầng trên hay không.
+
+Nếu chỉ mua một chiếc, hãy bắt đầu từ cửa chính.
+
+## Gắn cao bao nhiêu?
+Khoảng 2,2 đến 2,8m là mức dễ dùng cho nhà ở. Thấp hơn thì dễ bị với tới, cao quá thì chỉ thấy đỉnh đầu.
+
+Hơi chúi ống kính xuống để thấy mặt người đi vào. Tránh hướng thẳng ra cửa sổ sáng hoặc mặt trời, vì người đứng ngược sáng sẽ bị tối mặt.
+
+## Những nơi không nên lắp
+- Phòng ngủ, phòng tắm, chỗ thay đồ.
+- Phòng riêng của người giúp việc hoặc người thuê trọ.
+- Vị trí nhìn vào cửa sổ, ban công hay sân nhà bên cạnh.
+
+Điều 38 Bộ luật Dân sự 2015 bảo vệ đời sống riêng tư, bí mật cá nhân và bí mật gia đình. Camera quay vào sinh hoạt của nhà khác có thể bị xem là xâm phạm quyền này, tùy góc quay và nội dung ghi được. Khi có tranh chấp, bạn nên hỏi luật sư.
+
+## Camera cổng dính nhà đối diện thì sao?
+1. Xoay hoặc chúi ống kính để phần lớn khung hình là cổng và sân của bạn.
+2. Dùng tính năng che vùng trong ứng dụng, nếu camera có.
+3. Nói trước với hàng xóm và cho họ xem khung hình thật.
+4. Không đăng hình người khác lên mạng.
+
+## Nói với người trong nhà
+Mọi người ở chung nên biết camera đặt ở đâu và ai xem được. Với người giúp việc, hãy nói ngay từ ngày đầu. Nếu có con lớn, hãy thống nhất phòng nào không có camera.
+
+## Giữ hình ảnh an toàn
+- Đổi mật khẩu mặc định và đặt mật khẩu riêng cho tài khoản camera.
+- Bật xác thực hai lớp nếu ứng dụng hỗ trợ.
+- Chỉ chia sẻ quyền xem cho người thật sự cần, và gỡ quyền khi họ chuyển đi.
+- Cập nhật phần mềm camera khi có thông báo.
+
+## Thử trước khi khoan
+Dán tạm camera bằng băng dính, xem khung hình ban ngày và ban đêm rồi mới cố định. Kiểm tra luôn sóng WiFi tại chỗ đó.
+
+Chưa biết chọn loại nào? Đọc bài [so sánh Play 4 và IQ4S](tin-camera-fpt-play-4-hay-iq4s.html), hoặc xem [camera trên trang](./#ftm-group-43).
+
+Ảnh: fpt.vn.

@@ -1,0 +1,36 @@
+﻿Tiêu đề: Lắp mạng FPT qua mã giới thiệu: hai bên nhận được gì?
+Chuyên mục: Khuyến mại
+Ngày: 23/12/2026
+Tác giả:
+Mở đầu: Người lắp mới nhận ưu đãi camera và 12 tháng Cloud. Người giới thiệu được bớt tối đa 300.000đ tiền cước cho mỗi lượt thành công. Chương trình áp dụng đến hết 31/12/2026.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Người lắp mới
+Bạn được ưu đãi phí khởi tạo cho một camera FPT trong nhà hoặc ngoài trời, kèm 12 tháng lưu hình trên Cloud. FPT tính tổng quyền lợi này tới 1 triệu đồng.
+
+So với đăng ký thông thường, bạn không phải trả trước ba tháng để nhận camera. Giá cước, tốc độ và cách lắp đặt vẫn như cũ.
+
+## Người giới thiệu
+Mỗi lượt thành công, bạn được ưu đãi bằng một tháng cước đang dùng, tối đa 300.000đ. Ví dụ cước 250.000đ/tháng thì được 250.000đ. Số lượt giới thiệu không giới hạn.
+
+## Dùng mã hay lấy ưu đãi combo?
+Hai chương trình không áp dụng cùng lúc. Bạn có thể cân nhắc như sau:
+- **Cần camera, muốn trả cước từng tháng**: dùng mã giới thiệu.
+- **Lắp combo truyền hình, muốn giảm tiền mặt**: xem [ưu đãi giảm 30% cước](tin-khuyen-mai-lap-mang-fpt-thang-12.html).
+
+## Cách dùng mã
+1. Người giới thiệu mở Hi FPT, vào mục Giới thiệu bạn bè và lấy mã.
+2. Gửi mã cho người thân qua Zalo, Messenger hoặc tin nhắn.
+3. Người lắp mới báo mã khi đăng ký.
+4. Hai bên được xét quyền lợi sau khi lắp đặt, kích hoạt và thanh toán phí ban đầu.
+
+## Chi phí sau 12 tháng
+Hết 12 tháng, bạn có thể dùng tiếp gói Cloud của chương trình với giá 10.000đ/tháng.
+
+Trước khi giới thiệu, hãy đọc [điều kiện nhận ưu đãi](tin-dieu-kien-gioi-thieu-ban-be-fpt.html).
+
+**Nguồn:** [Lắp mạng FPT mùa lễ hội](https://fpt.vn/tin-tuc/lap-mang-fpt-mua-le-hoi-nhan-quyen-loi-toi-1-trieu-dong-16314.html), fpt.vn, 23/12/2026, và [Đăng ký mạng FPT qua mã giới thiệu](https://fpt.vn/tin-tuc/dang-ky-mang-fpt-qua-ma-gioi-thieu-duoc-uu-dai-gi-16269.html), fpt.vn, 18/12/2026. Ảnh: fpt.vn.

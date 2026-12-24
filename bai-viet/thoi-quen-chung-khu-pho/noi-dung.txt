@@ -1,0 +1,35 @@
+﻿Tiêu đề: Từ lời nhắc nhỏ đến những thói quen chung trong khu phố
+Chuyên mục: Đời sống
+Ngày: 07/10/2026
+Tác giả:
+Mở đầu: Một tấm biển chỉ khiến người ta chú ý. Muốn thành thói quen, lời nhắc cần gần gũi, được lặp lại và có người làm trước.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Bắt đầu từ trước cửa nhà mình
+Chị Thu Hà ở TP.HCM xếp xe gọn trước nhà để mọi người dễ đi lại. Làm mãi rồi thành nếp.
+
+Chị Hoàng Yến ở Hưng Yên để ý câu "Sạch từ cửa nhà, đẹp ra đầu ngõ". Ban đầu chị chỉ dọn phần trước cửa, sau đó quan tâm tới cả con ngõ.
+
+## Vì sao lời nhắc nhẹ lại có tác dụng?
+Chuyên gia truyền thông Dy Khoa nêu ba lý do:
+- Gặp lại nhiều lần thì dễ nhớ.
+- Người thân nhắc lại thì đáng tin hơn.
+- Thấy hàng xóm cùng làm, ta cũng muốn làm theo.
+
+Trẻ em học rất nhanh từ người lớn, nên cách cư xử của cha mẹ quan trọng hơn mọi tấm biển.
+
+## Làm sao để giữ được lâu?
+1. Để người dân tự nghĩ ra câu chữ của khu phố mình.
+2. Khen ngay khi thấy thay đổi tốt.
+3. Đổi câu mới theo thời gian, vì biển để lâu sẽ không ai nhìn nữa.
+
+## Thử ở khu phố của bạn
+Chọn một việc nhỏ và cụ thể, như để xe đúng vạch hay buộc kín túi rác. Viết một câu ngắn, giọng nhẹ nhàng, rồi gửi vào nhóm Zalo của tổ dân phố để mọi người góp ý.
+
+Các câu chuyện này gắn với chiến dịch [Khu Phố Biết Thương](tin-khu-pho-biet-thuong.html) của FPT Telecom.
+
+**Nguồn:** [Từ lời nhắc nhỏ đến những thói quen chung trong khu phố](https://fpt.vn/tin-tuc/tu-loi-nhac-nho-den-nhung-thoi-quen-chung-trong-khu-pho-15457.html), fpt.vn, đăng ngày 07/10/2026, dẫn nguồn Dân trí. Ảnh: fpt.vn.

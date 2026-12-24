@@ -1,0 +1,32 @@
+﻿Tiêu đề: Trả cước FPT bằng ShopeePay: giảm đến 50.000đ đến hết 31/12
+Chuyên mục: Khách hàng thân thiết
+Ngày: 13/11/2026
+Tác giả:
+Mở đầu: Lần đầu trả cước bằng ShopeePay trên Hi FPT, bạn được giảm 50%, tối đa 50.000đ. Chương trình dừng ngày 31/12/2026 hoặc sớm hơn nếu hết ngân sách.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Mức giảm
+- **Chưa từng trả bằng ShopeePay trên Hi FPT**: giảm 50%, tối đa 50.000đ, có 1.500 lượt mỗi tháng.
+- **Đã từng trả**: giảm 30%, tối đa 15.000đ, có 2.400 lượt mỗi tháng.
+
+Mỗi khách dùng một voucher theo nhóm của mình trong suốt chương trình.
+
+## Tính thử
+Hóa đơn 195.000đ, lần đầu dùng ShopeePay: 50% là 97.500đ nhưng mức tối đa là 50.000đ, nên bạn trả 145.000đ. Nếu đã từng dùng, bạn được bớt 15.000đ, còn 180.000đ.
+
+## Cách thanh toán
+1. Mở Hi FPT, chọn hóa đơn cần trả.
+2. Chọn ví ShopeePay.
+3. Liên kết ví nếu bạn chưa làm.
+4. Kiểm tra số tiền trong ShopeePay rồi xác nhận.
+
+## Hi FPT vẫn hiện đủ tiền?
+Điều này bình thường. Khoản giảm được trừ trong ShopeePay, còn Hi FPT vẫn hiển thị nguyên hóa đơn. Bạn mở mục Lịch sử của ShopeePay để xem số tiền thật sự đã trả.
+
+Nếu ShopeePay chưa hiện khoản giảm trước khi xác nhận, có thể lượt trong tháng đã hết. Khi có vướng mắc, bạn có 60 ngày kể từ giao dịch để khiếu nại.
+
+**Nguồn:** [Giảm đến 50.000đ khi thanh toán bằng ShopeePay trên Hi FPT](https://fpt.vn/tin-tuc/giam-den-50000d-khi-thanh-toan-bang-shopeepay-tren-hi-fpt-16104.html), fpt.vn, đăng ngày 13/11/2026. Ảnh: fpt.vn.

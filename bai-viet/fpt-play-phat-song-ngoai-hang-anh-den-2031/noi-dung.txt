@@ -1,0 +1,31 @@
+﻿Tiêu đề: FPT Play phát sóng Ngoại hạng Anh đến hết mùa 2030/31
+Chuyên mục: Thể thao
+Ngày: 31/12/2025
+Tác giả:
+Mở đầu: Từ 01/01/2026, FPT Play phát sóng đủ 10 trận mỗi vòng, 380 trận mỗi mùa của Ngoại hạng Anh tại Việt Nam. Bản quyền kéo dài đến hết mùa 2030/31.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Có bao nhiêu trận?
+FPT Play tiếp sóng gần 200 trận còn lại của mùa 2025/26. Năm mùa tiếp theo, từ 2026/27 đến 2030/31, có tổng cộng 1.900 trận.
+
+## Xem trên thiết bị nào?
+- Smart TV cài ứng dụng FPT Play.
+- TV thường nối với FPT Play Box.
+- Điện thoại, máy tính bảng.
+- Máy tính qua trình duyệt.
+
+Hình ảnh đạt Full HD hoặc 4K, tùy trận và thiết bị. Trận đấu có bình luận tiếng Việt.
+
+## Gói nào xem được?
+Không phải gói FPT Play nào cũng có Ngoại hạng Anh. Bạn cần gói có quyền xem giải này. Các [combo Internet và truyền hình V.VIP](./#combo) trên trang đều có, xem trên hai thiết bị cùng lúc.
+
+## Nhà cần mạng nhanh cỡ nào?
+Các gói Internet trên trang bắt đầu từ 300Mbps, dư cho một TV xem 4K. Nếu hình hay bị khựng, nguyên nhân thường là sóng WiFi yếu ở chỗ đặt TV. Cắm dây mạng cho TV là cách xử lý đơn giản nhất.
+
+Cách mở trận đấu trên từng thiết bị có trong bài [hướng dẫn xem Ngoại hạng Anh](tin-cach-xem-ngoai-hang-anh-tren-fpt-play.html).
+
+**Nguồn:** [FPT Play chính thức phát sóng Ngoại Hạng Anh từ 1/1/2026](https://fpt.vn/tin-tuc/fpt-play-chinh-thuc-phat-song-ngoai-hang-anh-tu-1-1-2026-13622.html), fpt.vn, đăng ngày 31/12/2025. Ảnh: fpt.vn.

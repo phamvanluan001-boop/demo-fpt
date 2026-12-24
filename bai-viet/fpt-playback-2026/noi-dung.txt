@@ -1,0 +1,33 @@
+﻿Tiêu đề: FPT Playback 2026: cơ hội nhận quà lớn khi nhìn lại một năm giải trí cùng FPT Play
+Chuyên mục: Giải trí
+Ngày: 21/12/2026 15:00
+Tác giả:
+Mở đầu: FPT Playback tổng kết thói quen xem của bạn trong 365 ngày qua. Đến hết 07/01/2027, mỗi ngày 300 người hoàn thành sớm nhất nhận một voucher.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## FPT Playback là gì?
+Tính năng ra mắt ngày 15/12/2026 trên website FPT Play và ứng dụng cho điện thoại. FPT Play xem lại những gì bạn đã xem trong một năm rồi tạo ra "gương mặt vạn hoa" của riêng bạn.
+
+Đó là một ảnh đại diện kèm biểu đồ tám trục, mỗi trục là một thể loại. Bạn còn nhận một trong năm "huy hiệu giải trí" ứng với kiểu người xem của mình.
+
+## Hai cách nhận quà
+**Hoàn thành sớm trong ngày.** Từ 15/12/2026 đến hết 07/01/2027, 300 người đầu tiên mỗi ngày nhận một voucher để đổi quà hoặc ưu đãi trên Hi FPT.
+
+**Chia sẻ lên Facebook.** Bạn đăng kết quả kèm cảm nghĩ và ba hashtag #FPTPlay, #FPTPlayback2026, #KhoeGuGiaiTri. Mỗi tuần, người có nhiều lượt thích và tương tác nhất nhận tai nghe Sony WH-CH720N.
+
+Tổng giải thưởng gồm 10.000 voucher và 5 tai nghe. Danh sách trúng thưởng được đăng trên fanpage FPT Play.
+
+## Nên tham gia lúc nào?
+Voucher tính theo thứ tự hoàn thành mỗi ngày, nên vào sớm sẽ có lợi hơn. Nếu hôm nay lỡ, bạn thử lại vào ngày khác trước 07/01/2027.
+
+## Trước khi khoe kết quả
+Kết quả cho thấy bạn hay xem gì. Nếu dùng chung tài khoản với gia đình, hãy xem lại trước khi đăng công khai.
+
+## Ưu đãi khi lắp combo
+Khách đăng ký mới combo Internet và truyền hình V.VIP từ 01/12/2026 đến hết 31/01/2027 được giảm 30% cước ba tháng đầu, hoặc nhận 30.000 FGold. Chi tiết có trong bài [ưu đãi lắp mạng tháng 12](tin-khuyen-mai-lap-mang-fpt-thang-12.html).
+
+**Nguồn:** [FPT Playback 2026](https://fpt.vn/tin-tuc/fpt-playback-2026-co-hoi-nhan-qua-lon-khi-nhin-lai-mot-nam-giai-tri-cung-fpt-play-16287.html), tác giả Khoa Nguyễn, fpt.vn, đăng ngày 21/12/2026. Ảnh: fpt.vn.

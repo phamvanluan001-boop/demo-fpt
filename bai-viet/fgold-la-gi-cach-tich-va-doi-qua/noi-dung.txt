@@ -1,0 +1,33 @@
+﻿Tiêu đề: FGold là gì? Cách tích và đổi quà trên Hi FPT
+Chuyên mục: Khách hàng thân thiết
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: FGold là điểm thưởng dành cho khách hàng thân thiết của FPT Telecom. Bạn dùng điểm đổi voucher mua sắm, ăn uống và dịch vụ FPT ngay trên Hi FPT.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Những cách nhận FGold
+- **Lắp mới combo** Internet và truyền hình V.VIP: chọn 30.000 FGold thay cho giảm 30% cước, áp dụng đến hết 31/01/2027.
+- **Lắp mới gói Internet** đủ điều kiện trong tháng 12/2026: 30.000 FGold.
+- **Tham gia hoạt động trên Hi FPT**, ví dụ [Chuyện nhà mình](tin-kham-pha-chuyen-nha-minh-hi-fpt.html) đang tặng 5.000 FGold cho 1.000 khách đầu tiên.
+
+Một số đợt tặng điểm khác, như trả trước cước hồi tháng 1/2026, đã kết thúc. Hãy xem mục Ưu đãi trong ứng dụng để biết đợt đang mở.
+
+## Đổi quà trong bốn bước
+1. Mở Hi FPT, vào mục Ưu đãi ở trang chủ.
+2. Chọn quà, đọc điều kiện và thời hạn.
+3. Bấm "Đổi quà", rồi "Xác nhận".
+4. Vào "Quà của tôi" để lấy mã khi cần dùng.
+
+## 100 FGold đổi được gì?
+Nhiều voucher đối tác chỉ cần 100 FGold, như [Watsons](tin-doi-fgold-lay-voucher-watsons.html) hay một số ưu đãi [Highlands Coffee](tin-doi-fgold-uong-highlands-coffee.html). Với 700 FGold, bạn đổi được [một tháng Ultra Fast cho game](tin-doi-700-fgold-lay-ultra-fast.html).
+
+## Đừng để điểm hết hạn
+Trong đợt tặng điểm tháng 11/2026, FGold có hạn dùng 12 tháng từ khi nhận. Các đợt khác có thể khác, nên hãy xem hạn trong ứng dụng.
+
+Chỉ đổi quà trong Hi FPT hoặc kênh chính thức của FPT. Đừng đưa mã OTP cho người gọi điện báo bạn "được tặng điểm".
+
+**Nguồn:** [Tích điểm FGold, đổi quà trên Hi FPT](https://fpt.vn/tin-tuc/dac-quyen-fpt-tich-diem-fgold-cuc-de-doi-qua-me-say-ngay-tren-hi-fpt-13764.html), [Một lần đăng ký, nhận 30K FGold](https://fpt.vn/tin-tuc/khao-tiec-sinh-nhat-nhan-30k-fgold-doi-qua-nhu-y-15837.html) và [Khuyến mãi tháng 12](https://fpt.vn/tin-tuc/khuyen-mai-lap-mang-fpt-thang-12-16054.html), fpt.vn. Ảnh: fpt.vn.

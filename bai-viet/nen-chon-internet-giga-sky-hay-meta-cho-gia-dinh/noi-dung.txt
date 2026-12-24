@@ -1,0 +1,54 @@
+﻿Tiêu đề: Nên chọn Internet Giga, Sky hay Meta cho gia đình?
+Chuyên mục: Viễn thông công nghệ
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Ba gói khác nhau ở tốc độ tải xuống, tải lên và giá. Nơi Giga và Sky cùng giá, Sky có lợi hơn vì tải xuống nhanh hơn. Meta hợp với nhà thường xuyên gửi dữ liệu lên mạng.
+Trạng thái:
+
+// Chuyên mục là một trong: Khuyến mại, Viễn thông công nghệ, Giải trí, Camera, Thể thao, Game, Đời sống, Tin FPT, Khách hàng thân thiết
+// Mở đầu là đoạn in đậm dưới tiêu đề, viết trên một dòng.
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó. Khi ẩn, vẫn xem thử được bằng cách mở thẳng file tin-*.html.
+// Nội dung viết dưới dấu gạch. Các dòng bắt đầu bằng // không hiện trên trang.
+//   Mỗi dòng là một đoạn văn
+//   ## Tiêu đề nhỏ
+//   - Gạch đầu dòng
+//   **chữ in đậm**
+//   [chữ có liên kết](https://fpt.vn)
+//   anh-2.jpg | Chú thích dưới ảnh
+---
+## Ba gói khác nhau ở đâu?
+- **Internet Giga**: tải xuống 300Mbps, tải lên 300Mbps, giá 195.000đ/tháng.
+- **Internet Sky**: tải xuống 1Gbps, tải lên 300Mbps, giá 195.000đ/tháng.
+- **Internet Meta**: tải xuống 1Gbps, tải lên 1Gbps, giá 295.000đ/tháng.
+
+Đây là giá Toàn quốc trên website ngày 24/12/2026. Giá đã gồm VAT, chưa gồm phí hòa mạng và thay đổi theo khu vực. Cả ba gói đều được miễn phí modem WiFi 6.
+
+## Giga hay Sky?
+Hai gói có tốc độ tải lên như nhau, nhưng Sky tải xuống nhanh hơn hẳn: 1Gbps so với 300Mbps. Nếu nơi bạn ở bán hai gói cùng giá, hãy chọn Sky.
+
+Ở Hà Nội và TP. Hồ Chí Minh, Sky đắt hơn Giga từ 5.000đ đến 15.000đ mỗi tháng, tùy phường, xã. Nhà ít người, chủ yếu lướt web, học online và xem phim thì Giga vẫn đủ dùng.
+
+## Khi nào nên chọn Meta?
+Meta hơn Sky ở tốc độ tải lên, tức là lúc bạn gửi dữ liệu từ nhà lên mạng. Ví dụ, gửi 10GB video mất khoảng 1 phút 20 giây ở 1Gbps và gần 4 phút 30 giây ở 300Mbps, nếu đường truyền đạt đúng tốc độ của gói.
+
+Meta hợp với nhà có người:
+- Livestream hoặc thường xuyên đăng video.
+- Làm việc từ xa và hay gửi file lớn.
+- Dùng nhiều camera lưu hình lên đám mây.
+
+Nếu cả nhà chủ yếu xem phim, học và lướt web, bạn ít khi dùng hết tốc độ tải lên này. Khi đó chọn Sky sẽ tiết kiệm 100.000đ mỗi tháng theo giá Toàn quốc.
+
+## Nhà có người chơi game hoặc hay xem truyền hình
+Internet F-Game có cùng tốc độ với Sky và thêm tính năng UltraFast Gaming dành cho game thủ, giá 265.000đ/tháng.
+
+Muốn có cả truyền hình FPT Play thì xem [các gói combo](./#combo): Combo Giga V.VIP giá 220.000đ/tháng, Combo Sky V.VIP giá 239.000đ/tháng. Đây cũng là giá Toàn quốc.
+
+## Vì sao WiFi trên điện thoại chậm hơn tốc độ gói?
+Số Mbps trong bảng giá là tốc độ của gói cước. Tốc độ trên điện thoại còn tùy vào máy, khoảng cách tới modem và tường ngăn. Nhà nhiều tầng hoặc nhiều phòng nên hỏi nhân viên về thiết bị mở rộng vùng phủ sóng trước khi chọn gói.
+
+## Trước khi đăng ký
+1. Chọn khu vực của bạn ở đầu trang chủ, rồi xem [giá từng gói](./#net).
+2. Hỏi phí hòa mạng và tổng số tiền phải trả lần đầu.
+3. Hỏi thời hạn hợp đồng và điều kiện của ưu đãi đang áp dụng.
+
+Vẫn chưa biết chọn gói nào? [Gửi đăng ký tư vấn](./#dang-ky) để nhân viên kiểm tra hạ tầng tại địa chỉ của bạn và gợi ý gói phù hợp.

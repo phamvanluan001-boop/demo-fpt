@@ -1,0 +1,54 @@
+﻿Tiêu đề: Xem bóng đá trên TV mượt hơn: cần mạng và thiết bị gì?
+Chuyên mục: Thể thao
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Một trận 4K chỉ cần khoảng 15 đến 20Mbps ổn định. Gói 300Mbps đã dư, nên khi hình giật, hãy xem lại sóng WiFi tới TV trước khi nghĩ đến đổi gói.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Cần tốc độ bao nhiêu?
+FPT Play chưa công bố mức tối thiểu trên những trang chúng tôi đọc được. Bạn có thể tham khảo khuyến nghị của dịch vụ khác:
+- Netflix: từ 15Mbps cho 4K, 5Mbps cho Full HD.
+- Google Chromecast: từ 20Mbps cho 4K.
+
+Hai TV cùng xem 4K, mỗi TV 20Mbps, cần khoảng 40Mbps. Gói Giga 300Mbps vẫn còn dư nhiều cho điện thoại và máy tính.
+
+Con số cần nhìn là tốc độ đo được **ngay tại TV**, không phải tốc độ ghi trên gói.
+
+## Nối TV thế nào cho ổn định?
+1. **Cắm dây mạng** từ modem hoặc Mesh vào TV. Đây là cách ổn định nhất.
+2. **Dùng WiFi 5GHz** nếu TV ở gần và ít tường chắn.
+3. **Dùng WiFi 2,4GHz** khi TV ở xa. Sóng đi xa hơn nhưng chậm và dễ nhiễu hơn.
+
+TV cách modem nhiều bức tường thì nên thêm Mesh. Bài [khi nào cần gói F1, F2 có Mesh](tin-goi-wifi-fpt-co-mesh-cho-nha-nhieu-tang.html) có cách tự kiểm tra.
+
+## TV cần có gì?
+- Smart TV cài được ứng dụng FPT Play. TV không cài được thì cần đầu thu như FPT Play Box.
+- Muốn xem 4K, cả TV lẫn đầu thu đều phải hỗ trợ 4K.
+- Ứng dụng FPT Play và phần mềm TV nên ở bản mới.
+
+Nếu phải mua đầu thu, hãy hỏi rõ loại đó có xuất hình 4K không.
+
+## Chỉnh hình cho bóng đá
+Trong phần cài đặt hình ảnh của TV, thử chế độ Thể thao. Nếu thấy cầu thủ bị viền mờ khi chạy, hãy giảm hoặc tắt tính năng làm mượt chuyển động rồi so lại. Tên mục khác nhau tùy hãng TV.
+
+## 15 phút trước giờ bóng lăn
+1. Khởi động lại TV, mở FPT Play và kiểm tra tài khoản còn đăng nhập.
+2. Mở thử một kênh trong vài phút.
+3. Tạm dừng tải game, cập nhật máy tính và sao lưu ảnh.
+4. Thoát trận đấu trên thiết bị không xem. V.VIP cho xem Ngoại hạng Anh trên 2 thiết bị cùng lúc.
+
+## Đang xem thì giật, làm gì?
+- **Chỉ TV bị giật**: chuyển sang dây mạng hoặc đổi băng tần WiFi.
+- **Cả nhà đều chậm**: khởi động lại modem, rồi làm theo [7 việc tự kiểm tra](tin-wifi-fpt-cham-7-viec-tu-kiem-tra.html).
+- **Mạng vẫn nhanh, chỉ một trận bị lỗi**: thoát ứng dụng rồi mở lại. Có thể lỗi nằm ở phía phát.
+
+Hình trên ứng dụng thường chậm hơn thực tế một chút. Không muốn biết bàn thắng trước, bạn hãy tắt thông báo điểm số trên điện thoại.
+
+## Chưa có gói xem bóng đá?
+Combo Giga V.VIP có Internet 300Mbps và Ngoại hạng Anh, giá Toàn quốc 220.000đ/tháng, chưa gồm phí hòa mạng. Xem [các combo](./#combo), hoặc đọc [cách mở trận đấu trên từng thiết bị](tin-cach-xem-ngoai-hang-anh-tren-fpt-play.html).
+
+**Nguồn:** tốc độ theo [Netflix](https://help.netflix.com/en/node/306) và [Google Chromecast](https://support.google.com/chromecast/answer/7151529); số thiết bị xem theo [Truyền hình FPT Play](https://fpt.vn/truyen-hinh-fpt-play), fpt.vn, xem ngày 24/12/2026. Ảnh: fpt.vn.

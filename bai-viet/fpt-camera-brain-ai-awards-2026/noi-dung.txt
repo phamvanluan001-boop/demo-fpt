@@ -1,0 +1,35 @@
+﻿Tiêu đề: Cùng bình chọn chung kết cho FPT Camera Brain tại AI Awards 2026
+Chuyên mục: Camera
+Ngày: 06/10/2026
+Tác giả:
+Mở đầu: FPT Camera Brain vào vòng chung kết AI Awards 2026 ở hạng mục Giải pháp. Vòng bình chọn đã đóng ngày 19/10/2026, bài này giới thiệu công nghệ đứng sau.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## FPT Camera Brain là gì?
+Đây là phần mềm AI do kỹ sư FPT Telecom phát triển, chạy ngay trên camera FPT. Camera tự phân tích hình ảnh mà không cần gửi mọi khung hình lên máy chủ.
+
+Mô hình nhỏ nhất chỉ 69KB, dùng được trên phần cứng có sẵn của camera.
+
+## Camera nhận ra được gì?
+Theo FPT, nền tảng hỗ trợ hơn 20 nhóm bài toán, trong đó có:
+- Người, khuôn mặt và phương tiện.
+- Khói, lửa.
+- Hành vi bất thường.
+- Tiếng trẻ khóc.
+- Đếm số người ra vào.
+
+Không phải camera nào cũng bật đủ các tính năng này. Hãy hỏi rõ mẫu bạn định mua có những gì.
+
+## Độ chính xác khi đọc biển số
+FPT công bố mức 99,62% ban ngày và 90% ban đêm, theo quy chuẩn QCVN 05:2024/BCA. Chênh lệch này cũng cho thấy ánh sáng ảnh hưởng lớn tới camera. Ở nhà, bạn nên có đèn gần cổng.
+
+## Về giải thưởng
+AI Awards 2026 do Báo VnExpress tổ chức. Vòng chung kết nhận bình chọn từ 05/10 đến 19/10/2026. Phiếu của độc giả chiếm 20% số điểm, ban giám khảo chiếm 80%. Bài gốc đăng trước lễ trao giải nên chưa có kết quả.
+
+Muốn chọn camera cho nhà mình? Đọc bài [Play 4 hay IQ4S](tin-camera-fpt-play-4-hay-iq4s.html).
+
+**Nguồn:** [Cùng bình chọn chung kết cho FPT Camera Brain](https://fpt.vn/tin-tuc/cung-binh-chon-chung-ket-cho-fpt-camera-brain-tai-ai-awards-2026-15449.html), tác giả Mai Anh, fpt.vn, đăng ngày 06/10/2026. Ảnh: fpt.vn.

@@ -1,0 +1,55 @@
+﻿Tiêu đề: Lắp WiFi FPT tại Hà Nội: giá theo phường, xã
+Chuyên mục: Viễn thông công nghệ
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Ở Hà Nội, Internet Giga giá 255.000đ/tháng tại phường và 200.000đ/tháng tại xã. Riêng gói Meta cùng giá ở cả hai nơi, bằng đúng giá gói WiFi 7 SpeedX1.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+---
+## Giá Internet tại phường
+- **Giga**: 300Mbps hai chiều, 255.000đ/tháng.
+- **Sky**: tải xuống 1Gbps, tải lên 300Mbps, 260.000đ/tháng.
+- **F-Game**: tốc độ như Sky, có UltraFast Gaming, 270.000đ/tháng.
+- **Giga F1**: như Giga, thêm một Mesh, 275.000đ/tháng.
+- **Sky F2**: như Sky, thêm hai Mesh, 280.000đ/tháng.
+- **Meta**: 1Gbps hai chiều, 350.000đ/tháng.
+
+## Giá Internet tại xã
+- **Giga**: 200.000đ/tháng.
+- **Sky**: 215.000đ/tháng.
+- **Giga F1**: 220.000đ/tháng.
+- **Sky F1**: 235.000đ/tháng.
+- **F-Game**: 245.000đ/tháng.
+- **Sky F2**: 255.000đ/tháng.
+- **Meta**: 350.000đ/tháng.
+
+Giá theo bảng giá của trang ngày 24/12/2026, đã gồm VAT, chưa gồm phí hòa mạng.
+
+## Định lấy Meta? Hãy xem SpeedX1
+Gói SpeedX1 giá 350.000đ/tháng, bằng gói Meta tại Hà Nội. Hai gói cùng chạy 1Gbps hai chiều, nhưng SpeedX1 dùng modem WiFi 7 và nối được đến 100 thiết bị. Với mức giá này, SpeedX1 có lợi hơn nếu nơi bạn ở lắp được.
+
+## Có nên thêm truyền hình?
+Tại phường, Combo Sky V.VIP giá 269.000đ/tháng, hơn gói Sky 9.000đ. Tại xã, combo này giá 239.000đ/tháng, hơn Sky 24.000đ.
+
+Trường hợp đáng chú ý là Combo Meta V.VIP tại xã: 339.000đ/tháng, thấp hơn gói Meta không có truyền hình 11.000đ.
+
+## Nhà ống nhiều tầng thì sao?
+Nhà ống dài và nhiều tầng thường cần thêm Mesh. Ở phường, Sky F2 có hai Mesh, hơn Sky 20.000đ mỗi tháng. Ở xã, Sky F1 cũng hơn Sky 20.000đ và có một Mesh.
+
+Cách chọn số Mesh có trong bài [khi nào cần gói F1, F2](tin-goi-wifi-fpt-co-mesh-cho-nha-nhieu-tang.html).
+
+## Địa chỉ của tôi là phường hay xã?
+Hãy dựa vào tên đơn vị hành chính sau sáp nhập, không dựa vào tên quận, huyện cũ. Bạn xem tên này trong ứng dụng VNeID ở mục thông tin cư trú, hoặc hỏi UBND nơi ở.
+
+## Xem đúng giá tại nhà bạn
+1. Mở trang chủ và bấm vào ô khu vực ở đầu trang.
+2. Chọn Hà Nội, rồi chọn phường hoặc xã.
+3. Xem lại [các gói Internet](./#net) và [các gói combo](./#combo) theo giá mới.
+
+Tháng đầu còn có phí hòa mạng, bạn xem ở [phần chi phí lắp mạng](./#chi-phi-lap-mang-fpt).
+
+[Gửi địa chỉ của bạn](./#dang-ky) để nhân viên kiểm tra hạ tầng và báo giá chính xác.
+
+Ảnh: fpt.vn.

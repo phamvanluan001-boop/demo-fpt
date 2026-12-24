@@ -1,0 +1,53 @@
+﻿Tiêu đề: Lắp WiFi FPT cần giấy tờ gì? Các bước từ đăng ký đến nghiệm thu
+Chuyên mục: Viễn thông công nghệ
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Khách cá nhân thường chỉ cần ảnh chụp CCCD của người đứng tên. Nơi đã có cáp FPT thường có mạng trong 12 đến 24 giờ kể từ khi đăng ký, và bạn trả tiền sau khi nghiệm thu.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+---
+## Giấy tờ theo từng trường hợp
+- **Cá nhân, gia đình**: ảnh chụp CCCD của người đứng tên hợp đồng.
+- **Người thuê nhà, thuê trọ**: CCCD. Có nơi cần thêm hợp đồng thuê hoặc xác nhận của chủ nhà.
+- **Người nước ngoài**: hộ chiếu và giấy tạm trú hoặc thường trú.
+- **Doanh nghiệp**: giấy phép kinh doanh, CCCD của người đại diện, con dấu hoặc chữ ký số.
+
+Nên chọn người ở lâu dài đứng tên hợp đồng. Sau này chuyển địa điểm sẽ cần CCCD của chính người đó.
+
+## Năm bước từ đăng ký đến khi có mạng
+1. **Gửi địa chỉ lắp đặt.** Bạn điền form trên trang hoặc gọi 0398 828 960. Ở bước này bạn chưa phải trả tiền.
+2. **Kiểm tra hạ tầng.** Nhân viên xem nơi bạn ở đã có cáp FPT chưa, rồi báo giá và ưu đãi của khu vực.
+3. **Ký hợp đồng.** Bạn ký điện tử trên điện thoại hoặc ký giấy tại nhà.
+4. **Lắp đặt.** Kỹ thuật viên kéo cáp, đặt modem và cài WiFi.
+5. **Nghiệm thu và thanh toán.** Bạn thử mạng xong rồi mới trả tiền.
+
+Khu vực xa hoặc lúc cao điểm có thể lâu hơn 24 giờ. Nhân viên sẽ báo lịch hẹn cụ thể.
+
+## Đọc gì trước khi ký?
+Bạn nên hỏi rõ và đối chiếu với hợp đồng:
+- Tên gói, tốc độ tải xuống, tải lên và giá mỗi tháng tại địa chỉ của bạn.
+- Phí hòa mạng và tổng số tiền phải trả lần đầu.
+- Thời hạn sử dụng và khoản phải trả nếu ngừng sớm.
+- Thiết bị được giao: modem, có kèm Mesh hay không.
+- Ưu đãi được nhận và điều kiện đi kèm.
+
+## Chuẩn bị nhà trước giờ hẹn
+Chọn sẵn chỗ đặt modem gần giữa nhà, trên kệ cao và có ổ điện. Nếu ở chung cư hoặc nhà trọ, hãy hỏi trước ban quản lý hay chủ nhà về chỗ được khoan và đường đi dây.
+
+Bạn có thể xem thêm bài [đặt modem ở đâu để sóng phủ khắp nhà](tin-dat-modem-wifi-o-dau.html).
+
+## Nghiệm thu thế nào cho kỹ?
+1. Kết nối điện thoại vào WiFi, mở thử một video.
+2. Đo tốc độ khi đứng gần modem.
+3. Sang phòng xa nhất, mở lại video đó và đo thêm lần nữa.
+4. Kiểm tra thiết bị nhận được có đúng với hợp đồng không.
+
+Nếu phòng xa bị yếu, hãy báo ngay để kỹ thuật viên đổi chỗ đặt modem hoặc tư vấn thêm Mesh. Lúc kỹ thuật viên còn ở nhà thì dễ chỉnh hơn.
+
+Cước hằng tháng trả qua ứng dụng Hi FPT hoặc mã QR của FPT Telecom. Đừng chuyển tiền cước vào tài khoản cá nhân.
+
+Đã chọn được gói? [Gửi đăng ký](./#dang-ky) để nhân viên kiểm tra hạ tầng tại địa chỉ của bạn.
+
+Ảnh: fpt.vn.

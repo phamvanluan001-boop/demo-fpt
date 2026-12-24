@@ -1,0 +1,42 @@
+﻿Tiêu đề: Camera bị hack: 7 dấu hiệu và 6 bước xử lý
+Chuyên mục: Camera
+Ngày: 15/12/2026
+Tác giả:
+Mở đầu: Camera tự xoay hay phát tiếng lạ chưa chắc đã bị hack. Nhưng nếu nghi ngờ, hãy ngắt mạng của camera trước, lưu bằng chứng rồi mới đổi mật khẩu.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Bảy dấu hiệu cần chú ý
+- Camera tự xoay dù không ai điều khiển và không bật chế độ tự động.
+- Loa phát tiếng nói lạ.
+- Đèn nhấp nháy hoặc đổi màu bất thường kéo dài.
+- Có thiết bị hoặc tài khoản lạ đăng nhập.
+- Mật khẩu, góc quay hay lịch ghi bị thay đổi.
+- Video chưa hết hạn lưu mà biến mất.
+- Lượng dữ liệu mạng tăng vọt.
+
+Một dấu hiệu riêng lẻ có thể chỉ là lỗi. Hãy kiểm tra thêm danh sách đăng nhập trước khi kết luận.
+
+## Sáu bước xử lý
+1. **Ngắt mạng của camera.** Chặn nó trên modem hoặc rút dây.
+2. **Lưu bằng chứng.** Chụp màn hình thông báo, thời gian và thiết bị lạ. Đừng xóa video hay khôi phục cài đặt gốc lúc này.
+3. **Đổi mật khẩu.** Gồm tài khoản camera, email liên kết, WiFi và trang quản trị modem.
+4. **Đăng xuất thiết bị lạ.** Với camera FPT, bạn xem người được chia sẻ trong ứng dụng FPT Life.
+5. **Cập nhật phần mềm camera** từ nguồn chính thức.
+6. **Gọi nhà cung cấp** nếu vẫn thấy bất thường. Khách FPT gọi 1900 6600.
+
+Nếu có người đe dọa hoặc đòi tiền, đừng trả tiền. Hãy giữ lại tin nhắn và báo công an.
+
+## Phòng trước cho chắc
+- Mật khẩu dài từ 16 ký tự, không trùng tài khoản khác.
+- Bật xác thực hai lớp nếu ứng dụng có.
+- Chia sẻ quyền xem riêng cho từng người, không đưa mật khẩu chính.
+- WiFi dùng WPA2 hoặc WPA3. Xem [cách đổi mật khẩu WiFi FPT](tin-doi-mat-khau-wifi-fpt.html).
+- Chỉ tải ứng dụng từ App Store hoặc Google Play.
+
+Không đọc mã OTP cho bất kỳ ai, kể cả người tự xưng là nhân viên kỹ thuật.
+
+**Nguồn:** [Camera bị hack: dấu hiệu, nguyên nhân và cách xử lý](https://fpt.vn/tin-tuc/camera-bi-hack-16217.html), fpt.vn, đăng ngày 15/12/2026. Ảnh: fpt.vn.

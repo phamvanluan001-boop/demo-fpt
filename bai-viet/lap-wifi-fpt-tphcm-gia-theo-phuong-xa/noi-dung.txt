@@ -1,0 +1,53 @@
+﻿Tiêu đề: Lắp WiFi FPT tại TP.HCM: giá theo phường, xã
+Chuyên mục: Viễn thông công nghệ
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Cùng một gói cước, địa chỉ thuộc phường và thuộc xã ở TP.HCM có giá khác nhau. Internet Giga là 255.000đ/tháng ở phường và 200.000đ/tháng ở xã.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+---
+## Giá Internet tại phường
+- **Giga**: 300Mbps hai chiều, 255.000đ/tháng.
+- **Sky**: tải xuống 1Gbps, tải lên 300Mbps, 265.000đ/tháng.
+- **Giga F1**: như Giga, thêm một Mesh, 275.000đ/tháng.
+- **Sky F1**: như Sky, thêm một Mesh, 285.000đ/tháng.
+- **F-Game**: tốc độ như Sky, có UltraFast Gaming, 315.000đ/tháng.
+- **Meta**: 1Gbps hai chiều, 345.000đ/tháng.
+
+## Giá Internet tại xã
+- **Giga**: 200.000đ/tháng.
+- **Sky**: 205.000đ/tháng.
+- **Giga F1**: 220.000đ/tháng.
+- **Sky F1**: 225.000đ/tháng.
+- **F-Game**: 265.000đ/tháng.
+- **Meta**: 300.000đ/tháng.
+
+Giá theo bảng giá của trang ngày 24/12/2026, đã gồm VAT, chưa gồm phí hòa mạng.
+
+## Ở phường, nên xem gói combo trước
+Combo Sky V.VIP tại phường giá 269.000đ/tháng, chỉ hơn gói Sky 4.000đ mà có thêm truyền hình FPT Play. Combo này cũng rẻ hơn Giga F1 6.000đ. Nếu nhà không cần Mesh, đây là lựa chọn đáng cân nhắc.
+
+Với nhu cầu 1Gbps hai chiều, Combo Meta V.VIP và Combo SpeedX1 V.VIP cùng giá 369.000đ/tháng. SpeedX1 dùng thiết bị WiFi 7, còn Meta dùng modem WiFi 6.
+
+## Ở xã, chênh lệch rõ hơn
+Combo Giga V.VIP giá 220.000đ/tháng, hơn Giga 20.000đ. Combo Sky V.VIP giá 239.000đ/tháng, hơn Sky 34.000đ. Nhà ít xem TV có thể lấy Sky riêng cho tiết kiệm.
+
+Sky chỉ hơn Giga 5.000đ nhưng tải xuống nhanh hơn hẳn. Nếu nhà có từ 10 thiết bị trở lên, hãy chọn Sky.
+
+## Địa chỉ của tôi là phường hay xã?
+Hãy dựa vào tên đơn vị hành chính sau sáp nhập, không dựa vào tên quận, huyện cũ. Tên này có trong ứng dụng VNeID ở mục thông tin cư trú, hoặc bạn hỏi UBND nơi ở.
+
+Nếu địa chỉ trước đây thuộc Bình Dương hoặc Bà Rịa - Vũng Tàu, hãy nhờ nhân viên xác nhận giá trước khi ký.
+
+## Xem đúng giá trong một phút
+1. Mở trang chủ và bấm vào ô khu vực ở đầu trang.
+2. Chọn TP. Hồ Chí Minh, rồi chọn phường hoặc xã.
+3. Xem lại [các gói Internet](./#net) và [các gói combo](./#combo), giá đã đổi theo nơi bạn chọn.
+
+Số tiền tháng đầu còn có phí hòa mạng, bạn xem ở [phần chi phí lắp mạng](./#chi-phi-lap-mang-fpt).
+
+[Gửi địa chỉ của bạn](./#dang-ky) để nhân viên kiểm tra nơi lắp đã có cáp FPT chưa và báo giá chính xác.
+
+Ảnh: fpt.vn.

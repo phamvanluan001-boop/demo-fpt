@@ -1,0 +1,140 @@
+/* Thẻ tin tức. Dùng ở cuối trang chủ, tin-tuc.html và các trang bài viết. */
+.tin-tuc {
+  color: #333;
+  text-align: center;
+}
+
+.tin-tuc__luoi {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  text-align: left;
+}
+
+.tin-tuc a.tin-tuc__the {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 2px 14px rgba(20, 39, 92, .1);
+  color: #333;
+  text-decoration: none;
+  transition: box-shadow .2s;
+}
+
+.tin-tuc a.tin-tuc__the:hover {
+  box-shadow: 0 8px 24px rgba(20, 39, 92, .22);
+}
+
+/* Ảnh tỉ lệ nào cũng được cắt vừa khung, không bị méo. */
+.tin-tuc__the img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 3;
+  object-fit: cover;
+  background: #e8edf8;
+}
+
+.tin-tuc__chu {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 11px 12px 13px;
+}
+
+.tin-tuc__the h3 {
+  display: -webkit-box;
+  min-height: 2.8em;
+  margin: 0 0 6px;
+  overflow: hidden;
+  color: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.tin-tuc__them {
+  margin-top: auto;
+  color: #1f4fd8;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.tin-tuc a.tin-tuc__the:hover .tin-tuc__them {
+  text-decoration: underline;
+}
+
+.tin-tuc a.tin-tuc__tat-ca {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 12px;
+  padding: 0 12px;
+  color: #1f4fd8;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.tin-tuc a.tin-tuc__tat-ca:hover {
+  text-decoration: underline;
+}
+
+.tin-tuc__tat-ca svg {
+  width: 9px;
+  height: 14px;
+}
+
+.tin-tuc a:focus-visible {
+  outline: 3px solid #1f4fd8;
+  outline-offset: 2px;
+}
+
+/* Khung trắng của khối trên trang chủ */
+.col > .col-inner.tin-tuc-khung {
+  padding: 15px 13px 10px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+/* Rộng bằng hàng thẻ gói cước phía trên */
+.tin-tuc-khung .tin-tuc__luoi {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+@media (min-width: 1600px) {
+  .tin-tuc-khung .tin-tuc__luoi {
+    max-width: 1358px;
+  }
+}
+
+/* Máy tính bảng và điện thoại: 2 cột */
+@media (max-width: 849px) {
+  .tin-tuc__luoi {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+@media (max-width: 549px) {
+    .tin-tuc__luoi {
+    gap: 10px;
+  }
+
+  .tin-tuc__chu {
+    padding: 9px 10px 11px;
+  }
+
+  .tin-tuc__the h3 {
+    min-height: 4.2em;
+    font-size: 14px;
+    -webkit-line-clamp: 3;
+  }
+}

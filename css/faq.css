@@ -1,0 +1,88 @@
+/* Câu hỏi thường gặp. Sửa câu hỏi trong index.html thì sửa cả bản dành cho Google (khối application/ld+json). */
+.hoi-dap {
+  display: grid;
+  gap: 10px;
+  max-width: 1120px;
+  margin: 22px auto 0;
+}
+
+.hoi-dap details {
+  border-radius: 16px;
+  background: #eee;
+  color: #14275c;
+}
+
+.hoi-dap summary {
+  position: relative;
+  padding: 16px 62px 16px 20px;
+  border-radius: 16px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 24px;
+  list-style: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hoi-dap summary::-webkit-details-marker {
+  display: none;
+}
+
+.hoi-dap summary:hover {
+  background: #e4e8f2;
+}
+
+.hoi-dap summary:focus-visible {
+  outline: 3px solid #1f4fd8;
+  outline-offset: 2px;
+}
+
+/* Nút tròn: dấu cộng khi đóng, dấu trừ khi mở */
+.hoi-dap summary::after {
+  content: "";
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  box-sizing: border-box;
+  width: 26px;
+  height: 26px;
+  border: 1.5px solid #14275c;
+  border-radius: 50%;
+  background:
+    linear-gradient(#14275c, #14275c) center / 11px 2px no-repeat,
+    linear-gradient(#14275c, #14275c) center / 2px 11px no-repeat;
+}
+
+.hoi-dap details[open] summary::after {
+  background: linear-gradient(#14275c, #14275c) center / 11px 2px no-repeat;
+}
+
+.hoi-dap p {
+  max-width: 900px;
+  margin: 0;
+  padding: 0 62px 18px 20px;
+  font-size: 16px;
+  line-height: 25px;
+}
+
+.hoi-dap p a {
+  color: #1f4fd8;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width: 549px) {
+  .hoi-dap summary {
+    padding: 14px 54px 14px 16px;
+    font-size: 16px;
+  }
+
+  .hoi-dap summary::after {
+    top: 13px;
+    right: 14px;
+  }
+
+  .hoi-dap p {
+    padding: 0 16px 16px;
+  }
+}

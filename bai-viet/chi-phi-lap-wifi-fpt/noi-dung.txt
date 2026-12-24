@@ -1,0 +1,52 @@
+﻿Tiêu đề: Chi phí lắp WiFi FPT gồm những khoản nào?
+Chuyên mục: Viễn thông công nghệ
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Lần đầu lắp mạng, bạn trả cước gói và phí hòa mạng, thường là 299.000đ. Với gói Giga giá Toàn quốc, tổng là 494.000đ, từ tháng thứ hai còn 195.000đ.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Hai khoản chắc chắn có
+- **Cước gói**: từ 195.000đ/tháng, đã gồm VAT. Giá tùy gói và nơi lắp đặt.
+- **Phí hòa mạng**: thu một lần khi lắp mới, thường là 299.000đ. Mức này có thể khác theo khu vực và gói cước.
+
+Modem WiFi đã nằm trong gói. Gói có chữ F1, F2 kèm thêm Mesh.
+
+## Lần đầu trả bao nhiêu?
+Ví dụ dưới đây tính cho khách trả sau từng tháng, phí hòa mạng 299.000đ, chưa trừ ưu đãi:
+- **Giga hoặc Sky, giá Toàn quốc**: 195.000đ + 299.000đ = 494.000đ.
+- **Combo Sky V.VIP, giá Toàn quốc**: 239.000đ + 299.000đ = 538.000đ.
+- **SpeedX1, giá Toàn quốc**: 350.000đ + 299.000đ = 649.000đ.
+- **Giga tại phường của Hà Nội, TP.HCM**: 255.000đ + 299.000đ = 554.000đ.
+
+Nơi khác thì đổi cước theo khu vực của bạn. Trang chủ có [bảng tính chi phí tháng đầu](./#chi-phi-lap-mang-fpt) để bạn chọn gói và xem số tiền.
+
+## Những khoản có thể phát sinh
+- **Kéo thêm cáp**: nhà ở xa điểm đấu nối có thể phải trả thêm tiền dây, từ 5.000đ đến 10.000đ mỗi mét. Thêm 50 mét là 250.000đ đến 500.000đ.
+- **Thiết bị mua thêm**: Mesh, camera hoặc đầu thu truyền hình nếu gói không kèm sẵn.
+- **Tiền trả trước**: nếu chọn trả nhiều tháng, bạn đóng cả kỳ ngay lần đầu.
+
+Hãy yêu cầu báo các khoản này trước khi kỹ thuật viên bắt đầu kéo dây.
+
+## Ưu đãi làm giảm khoản nào?
+- **Lắp mới combo đến hết 31/01/2027**: giảm 30% cước ba tháng đầu, hoặc nhận 30.000 FGold. Chọn giảm cước, Combo Sky V.VIP còn 167.300đ/tháng trong ba tháng đầu.
+- **Trả sau từng tháng**: voucher 50.000đ.
+- **Trả trước từ 3 tháng**: camera kèm 12 tháng lưu hình trên Cloud.
+
+Voucher và camera không áp dụng cùng lúc. Giảm cước cũng không có nghĩa là miễn phí hòa mạng. Bạn có thể đọc thêm [trả trước hay trả hằng tháng](tin-tra-truoc-hay-tra-hang-thang-wifi-fpt.html).
+
+## Năm câu nên hỏi trước khi ký
+1. Tổng số tiền phải trả trong lần đầu là bao nhiêu?
+2. Phí hòa mạng tại địa chỉ của tôi là bao nhiêu, đã gồm VAT chưa?
+3. Nhà tôi có phải trả thêm tiền dây không?
+4. Sau ưu đãi, cước mỗi tháng là bao nhiêu?
+5. Nếu ngừng sớm, tôi có phải trả khoản nào không?
+
+Bạn chỉ trả tiền sau khi nghiệm thu. Các bước cụ thể có trong bài [thủ tục lắp WiFi FPT](tin-thu-tuc-lap-wifi-fpt.html).
+
+Muốn biết con số đúng cho nhà mình, hãy [gửi đăng ký](./#dang-ky). Nhân viên sẽ gọi lại báo tổng chi phí.
+
+**Nguồn:** phí hòa mạng và ưu đãi theo [Ưu đãi Internet FPT](https://fpt.vn/uu-dai-internet) và [Lắp mạng Internet WiFi FPT](https://fpt.vn/internet), fpt.vn, xem ngày 24/12/2026. Giá cước theo bảng giá của trang. Ảnh: fpt.vn.

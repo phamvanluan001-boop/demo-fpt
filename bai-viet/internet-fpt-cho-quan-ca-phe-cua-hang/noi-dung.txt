@@ -1,0 +1,49 @@
+﻿Tiêu đề: Quán cà phê, cửa hàng chọn Internet thế nào?
+Chuyên mục: Viễn thông công nghệ
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Hãy đếm số thiết bị lúc đông khách nhất, rồi mới xem tốc độ. Cửa hàng nhỏ có thể dùng gói gia đình có Mesh, quán 40 đến 50 thiết bị nên xem Super 300Biz.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+---
+## Đếm thiết bị vào giờ cao điểm
+Một khách thường mang một đến hai thiết bị. Cộng thêm máy tính tiền, máy in, camera, loa và TV của quán. Con số này quyết định bạn cần thiết bị phát sóng loại nào.
+
+Ví dụ quán có 25 khách cùng lúc, mỗi người một điện thoại và khoảng một phần ba mang laptop. Cộng 6 thiết bị của quán là gần 40 thiết bị.
+
+## Gợi ý theo quy mô
+**Cửa hàng nhỏ, ít khách dùng WiFi**: Internet Meta F1, 1Gbps hai chiều, có một Mesh WiFi 6, giá 315.000đ/tháng.
+
+**Quán 30 đến 50 thiết bị**: Lux500, 500Mbps hai chiều, có hai Mesh WiFi 6 và UltraFast Gaming, giá 800.000đ/tháng. Hợp với quán có khu chơi game.
+
+**Quán, văn phòng 40 đến 50 thiết bị**: Super 300Biz, 300Mbps hai chiều, có bộ định tuyến Mikrotik và Access Point WiFi 6, giá 450.000đ/tháng.
+
+**Từ 50 đến 70 thiết bị**: Super 500Biz, 500Mbps hai chiều, giá 1.400.000đ/tháng.
+
+Giá Meta F1 là giá Toàn quốc. Tất cả giá lấy trên trang ngày 24/12/2026, đã gồm VAT, chưa gồm phí hòa mạng.
+
+## Khi nào cần IP tĩnh?
+IP tĩnh là một địa chỉ mạng không thay đổi. Bạn có thể cần nó khi đặt máy chủ tại cửa hàng, hoặc khi phần mềm và đầu ghi camera yêu cầu.
+
+Super 300Biz Plus có thêm một IP tĩnh, giá 750.000đ/tháng, hơn Super 300Biz 300.000đ. Trước khi trả thêm, hãy hỏi đơn vị cung cấp phần mềm. Nhiều camera xem qua ứng dụng nên không cần IP tĩnh.
+
+## Tách WiFi khách và WiFi bán hàng
+Máy tính tiền và camera không nên dùng chung mạng với khách. Hãy yêu cầu kỹ thuật viên:
+- Tạo hai tên WiFi, một cho khách và một cho quán.
+- Chặn khách nhìn thấy máy in, máy tính tiền trong mạng.
+- Giới hạn tốc độ mỗi khách, nếu thiết bị hỗ trợ.
+- Cắm dây cho máy tính tiền, không dùng WiFi.
+
+Bạn nên hỏi trước phần cài đặt này có nằm trong gói không.
+
+## Phòng khi mất mạng
+Hãy chuẩn bị một điện thoại có 4G hoặc 5G để phát sóng cho máy tính tiền. Với quán phụ thuộc nhiều vào đơn online, hãy hỏi thời gian xử lý sự cố được ghi trong hợp đồng.
+
+## Giấy tờ cần có
+Doanh nghiệp thường cần giấy phép kinh doanh, CCCD của người đại diện, con dấu hoặc chữ ký số.
+
+Xem [10 gói doanh nghiệp](./#dn) hoặc [gửi đăng ký](./#dang-ky), ghi số bàn và diện tích để được tư vấn.
+
+Ảnh: fpt.vn.

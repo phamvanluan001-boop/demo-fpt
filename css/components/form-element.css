@@ -1,0 +1,30 @@
+.ftm-form{--ftm-form-color:#2864b4;--ftm-form-columns:2;--ftm-form-mobile-columns:1;background:#fff;color:#334155;padding:clamp(18px,3vw,30px);border:1px solid color-mix(in srgb,var(--ftm-form-color) 22%,white);border-radius:20px;max-width:100%;margin:18px 0;box-sizing:border-box}
+.ftm-form *{box-sizing:border-box;min-width:0}
+.ftm-form h2{color:var(--ftm-form-color);font-size:clamp(22px,2.4vw,28px);margin:0 0 24px}
+.ftm-form-fields{display:grid;grid-template-columns:repeat(var(--ftm-form-columns),minmax(0,1fr));gap:18px}
+.ftm-form-field{grid-column:var(--ftm-field-span,auto)}
+.ftm-form label,.ftm-form legend{font-size:14px;color:#334155;font-weight:500;margin:0 0 7px;display:block;line-height:1.5;white-space:normal;overflow-wrap:anywhere}
+.ftm-form label>span[aria-hidden],.ftm-form legend>span{color:var(--ftm-form-color)}
+.ftm-form input:not([type=checkbox]),.ftm-form select,.ftm-form textarea{width:100%;height:auto;min-height:48px;padding:10px 12px;background:#fff;border:1px solid #d5dce6;border-radius:10px;color:#334155;font-size:16px;line-height:1.5;box-shadow:none;margin:0}
+.ftm-form :is(input,select,textarea):focus-visible{outline:2px solid var(--ftm-form-color);outline-offset:2px}
+.ftm-form fieldset{border:0;margin:0;padding:0;min-width:0}
+.ftm-form fieldset legend{float:none;width:100%;border:0;padding:0;margin:0 0 7px;font-size:14px;font-weight:500;line-height:1.5;text-transform:none;letter-spacing:normal}
+.ftm-form-services{display:flex;flex-wrap:wrap;gap:8px}
+.ftm-form-services label{position:relative;display:flex;align-items:center;gap:8px;flex:1 1 105px;min-height:48px;border:1px solid #d5dce6;border-radius:10px;padding:10px;margin:0;cursor:pointer}
+.ftm-form .ftm-form-services input[type=checkbox]{appearance:none;-webkit-appearance:none;position:relative;display:inline-block;flex:0 0 16px;width:16px;height:16px;min-height:0;margin:0;padding:0;border:1.5px solid #aab5c4;border-radius:4px;background:#fff;box-shadow:none;cursor:pointer}
+.ftm-form .ftm-form-services input:checked{border-color:var(--ftm-form-color)}
+.ftm-form .ftm-form-services input:checked::after{content:"";position:absolute;inset:3px;border-radius:1px;background:var(--ftm-form-color)}
+@media(forced-colors:active){.ftm-form .ftm-form-services input[type=checkbox]{appearance:auto}}
+.ftm-form-services label:has(input:checked){border-color:var(--ftm-form-color);color:var(--ftm-form-color);background:color-mix(in srgb,var(--ftm-form-color) 6%,white)}
+.ftm-form-submit{width:100%;min-height:48px;border:0;border-radius:10px;background:var(--ftm-form-color)!important;color:#fff!important;white-space:normal;margin:22px 0 0;padding:12px 16px;line-height:1.5;text-transform:none}
+.ftm-form-submit:disabled{opacity:.6;cursor:wait}
+.ftm-form-status{margin:14px 0;color:var(--ftm-form-color)}
+.ftm-form-status.is-error{color:#b42318}
+.ftm-form [hidden]{display:none!important}
+.ftm-form .ftm-form-hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ftm-form-success{padding:20px 0;color:var(--ftm-form-color);font-size:18px;line-height:1.6}
+@media(max-width:849px){.ftm-form-fields{grid-template-columns:repeat(var(--ftm-form-mobile-columns),minmax(0,1fr));gap:14px 10px}.ftm-form-field{grid-column:var(--ftm-field-mobile-span,auto)}}
+@media(max-width:360px){.ftm-form-fields{grid-template-columns:minmax(0,1fr)}.ftm-form-field{grid-column:auto}}
+
+/* Allows combined CSS to be recognized without loading it twice. */
+:root{--ftm-loaded-ftm-form-element:1}

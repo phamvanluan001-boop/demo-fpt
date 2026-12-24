@@ -1,0 +1,28 @@
+﻿Tiêu đề: The Huế Creators: chương trình thực tế về Huế sẽ lên FPT Play
+Chuyên mục: Giải trí
+Ngày: 14/12/2026
+Tác giả:
+Mở đầu: FPT Play cùng phát triển và phát sóng The Huế Creators, chương trình đưa nhà sáng tạo quốc tế và nghệ sĩ Việt Nam đến làm việc với nghệ nhân Huế. Ngày lên sóng chưa được công bố.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Chương trình có gì?
+Mỗi tập, các đội nhận nhiệm vụ gắn với văn hóa, di sản và đời sống Huế. Họ làm cùng nghệ nhân và người dân để tạo ra một sản phẩm mới, rồi giới thiệu với công chúng.
+
+Chương trình dự kiến phát trọn vẹn trên FPT Play và phân phối tại Đông Nam Á, Hàn Quốc.
+
+## Ai tham gia thực hiện?
+FPT Play ký biên bản ghi nhớ với Ban Tổ chức Festival Huế thuộc Trung tâm Bảo tồn Di tích Cố đô Huế. Đại diện FPT Play là bà Tô Nam Phương, Phó Tổng Giám đốc.
+
+Thỏa thuận được giới thiệu tại hội nghị xúc tiến đầu tư công nghiệp văn hóa của thành phố Huế, tổ chức ở TP.HCM ngày 12/12/2026.
+
+## Huế muốn gì từ chương trình này?
+Thành phố đang phát triển các ngành như du lịch văn hóa, biểu diễn, thiết kế sáng tạo và nội dung số. Mô hình được nêu là nhà nước tạo cơ chế, đơn vị tổ chức xây dựng nội dung, còn nhà tài trợ đồng hành. The Huế Creators cũng góp phần quảng bá điểm đến Huế giai đoạn 2026-2030.
+
+## Còn chờ công bố
+Số tập, danh sách người tham gia, lịch phát sóng và cách đăng ký chưa có. Bạn theo dõi FPT Play để biết lịch chính thức.
+
+**Nguồn:** [FPT Play ký kết hợp tác quảng bá văn hóa, du lịch Huế](https://fpt.vn/tin-tuc/fpt-play-ky-ket-hop-tac-quang-ba-van-hoa-du-lich-hue-trong-chuong-trinh-the-hue-creators-16193.html), fpt.vn, đăng ngày 14/12/2026. Ảnh: fpt.vn.

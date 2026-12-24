@@ -1,0 +1,51 @@
+﻿Tiêu đề: Cách đổi mật khẩu WiFi FPT và chặn người dùng ké
+Chuyên mục: Viễn thông công nghệ
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Bạn đổi mật khẩu ngay trên điện thoại bằng ứng dụng Hi FPT. Đổi xong, mọi thiết bị phải nhập mật khẩu mới, nên người dùng ké cũng bị ngắt.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+---
+## Chuẩn bị
+- Ứng dụng Hi FPT, tải từ App Store hoặc Google Play.
+- Số điện thoại đã đăng ký hợp đồng Internet.
+- Mã OTP gửi về số đó. Nếu người khác đứng tên hợp đồng, hãy nhờ họ đọc mã cho bạn hoặc tự làm.
+
+OTP là mã đăng nhập. Chỉ đưa mã cho người nhà mà bạn đang nhờ, không đọc mã cho người gọi điện tự xưng là nhân viên.
+
+## Đổi mật khẩu trên Hi FPT
+1. Mở Hi FPT, đăng nhập bằng số điện thoại của hợp đồng.
+2. Chọn hợp đồng Internet, nếu bạn có nhiều hợp đồng.
+3. Vào mục quản lý modem hoặc WiFi.
+4. Chọn đổi mật khẩu WiFi.
+5. Nhập mật khẩu mới hai lần rồi xác nhận.
+
+Tên các mục có thể khác đôi chút tùy phiên bản ứng dụng. Sau khi đổi, bạn nhập lại mật khẩu trên điện thoại, TV, camera và máy in.
+
+## Xem ai đang dùng WiFi
+Cũng trong mục quản lý modem, Hi FPT có danh sách thiết bị đang kết nối. Trước khi kết luận có người dùng ké, hãy đếm cả TV, camera, loa và ổ cắm thông minh. Nhiều thiết bị hiện tên rất khó nhận ra.
+
+Cách chắc chắn nhất là tắt WiFi từng máy trong nhà. Máy còn lại trong danh sách mà không ai nhận là máy lạ.
+
+## Chặn hay đổi mật khẩu?
+Nếu ứng dụng có nút chặn ở thiết bị đó, bạn chặn được ngay. Tuy vậy, người biết mật khẩu vẫn có thể vào bằng máy khác. Đổi mật khẩu xử lý được tận gốc.
+
+## Đặt mật khẩu khó đoán, dễ nhớ
+- Dài từ 12 ký tự trở lên.
+- Ghép vài từ không liên quan và thêm số.
+- Không dùng số điện thoại, ngày sinh hay số nhà.
+- Không dùng lại mật khẩu Facebook, email hoặc ngân hàng.
+
+## Nhà hay có khách
+Hãy hỏi kỹ thuật viên cách bật WiFi khách nếu modem hỗ trợ. Khách có mạng riêng, còn bạn không phải đưa mật khẩu chính.
+
+Nên đổi mật khẩu khi có người thuê trọ chuyển đi, khi lỡ chia sẻ cho nhiều người, hoặc khi mạng chậm bất thường.
+
+## Không đăng nhập được Hi FPT?
+Nếu số điện thoại của hợp đồng không còn dùng, hãy gọi tổng đài 1900 6600 để được hỗ trợ. Bạn nên chuẩn bị CCCD của người đứng tên.
+
+Đổi mật khẩu rồi mà mạng vẫn chậm? Làm tiếp [7 việc tự kiểm tra khi WiFi chậm](tin-wifi-fpt-cham-7-viec-tu-kiem-tra.html).
+
+Ảnh: fpt.vn.

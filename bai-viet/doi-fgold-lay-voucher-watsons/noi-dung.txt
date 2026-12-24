@@ -1,0 +1,34 @@
+﻿Tiêu đề: 100 FGold đổi voucher Watsons: chọn mã nào cho đúng hóa đơn?
+Chuyên mục: Khách hàng thân thiết
+Ngày: 23/10/2026
+Tác giả:
+Mở đầu: Voucher Watsons có loại dùng tại cửa hàng và loại mua online, giảm từ 50.000đ đến 160.000đ. Mỗi mã có mức hóa đơn tối thiểu riêng.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Mua tại cửa hàng
+- Giảm 15%, tối đa 100.000đ, không yêu cầu mức hóa đơn.
+- Giảm 50.000đ cho hóa đơn từ 500.000đ.
+
+Từ khoảng 334.000đ trở lên, mã 15% đã giảm hơn 50.000đ. Vì vậy mã 15% thường có lợi hơn.
+
+## Mua online
+- Đơn từ 600.000đ: giảm 50.000đ.
+- Đơn từ 800.000đ: giảm 10%, tối đa 100.000đ.
+- Đơn từ 900.000đ: giảm 12%, tối đa 130.000đ.
+- Đơn từ 1.100.000đ: giảm 14%, tối đa 160.000đ.
+
+Ví dụ đơn 900.000đ dùng mã 12% được giảm 108.000đ. Đơn 1.100.000đ dùng mã 14% được giảm 154.000đ.
+
+## Cách đổi
+1. Mở Hi FPT, vào mục Ưu đãi ở trang chủ.
+2. Tìm voucher Watsons, bấm "Đổi quà" rồi "Xác nhận".
+3. Mở "Quà của tôi" để xem mã và hướng dẫn.
+
+## Kiểm tra trước khi đổi
+Chọn hàng trước, xem tổng tiền rồi mới đổi mã phù hợp. Bài gốc không ghi ngày kết thúc chương trình. Bạn nên đọc hạn dùng và sản phẩm loại trừ của từng voucher trong ứng dụng.
+
+**Nguồn:** [100 FGold, ưu đãi Watsons giảm đến 160.000 đồng](https://fpt.vn/tin-tuc/chi-100-fgold-so-huu-ngay-uu-dai-watsons-giam-den-160000-dong-15630.html), fpt.vn, đăng ngày 23/10/2026. Ảnh: fpt.vn.

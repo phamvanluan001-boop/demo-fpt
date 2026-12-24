@@ -1,0 +1,118 @@
+/* =========================================================
+   3. HERO BOTTOM SOFT FADE
+   - Fade từ ảnh banner xuống đúng nền section bên dưới
+   - Mặc định dùng nền xám nhẹ #f3f4f6
+========================================================= */
+
+.fpt-hero-soft-blur {
+  --fpt-hero-fade-bg: #f3f4f6;
+  --fpt-hero-fade-height: 74px;
+  --fpt-hero-fade-opacity: 0.92;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* Lớp fade chính */
+.fpt-hero-soft-blur::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  z-index: 20;
+
+  height: var(--fpt-hero-fade-height);
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(243, 244, 246, 0) 0%,
+      rgba(243, 244, 246, 0.18) 34%,
+      rgba(243, 244, 246, 0.62) 72%,
+      var(--fpt-hero-fade-bg) 100%
+    );
+
+  opacity: var(--fpt-hero-fade-opacity);
+}
+
+/* Lớp mist nhẹ ở giữa chân banner để chuyển tiếp mềm hơn */
+.fpt-hero-soft-blur::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 3px;
+  z-index: 21;
+
+  width: min(460px, 46vw);
+  height: 34px;
+
+  transform: translateX(-50%);
+
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(255, 255, 255, 0.62) 0%,
+      rgba(255, 255, 255, 0.34) 42%,
+      rgba(255, 255, 255, 0) 76%
+    );
+}
+
+/* Dots phải nổi trên lớp fade */
+.fpt-hero-soft-blur .flickity-page-dots {
+  z-index: 35;
+}
+
+
+/* =========================================================
+   4. FADE BACKGROUND VARIANTS
+========================================================= */
+
+/* Dùng khi section bên dưới là trắng */
+.fpt-hero-soft-blur.is-white {
+  --fpt-hero-fade-bg: #ffffff;
+}
+
+/* Dùng khi section bên dưới là xám nhẹ */
+.fpt-hero-soft-blur.is-gray {
+  --fpt-hero-fade-bg: #f3f4f6;
+}
+
+/* Nếu nền bên dưới của bạn là xám khác, có thể override như sau:
+   .fpt-hero-soft-blur {
+     --fpt-hero-fade-bg: #f4f4f4;
+   }
+*/
+
+/* Fade gọn hơn */
+.fpt-hero-soft-blur.is-compact {
+  --fpt-hero-fade-height: 54px;
+}
+
+/* Fade rõ hơn cho banner màu đậm */
+.fpt-hero-soft-blur.is-strong {
+  --fpt-hero-fade-height: 88px;
+  --fpt-hero-fade-opacity: 1;
+}
+
+.fpt-hero-soft-blur.is-strong::after {
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(243, 244, 246, 0) 0%,
+      rgba(243, 244, 246, 0.22) 28%,
+      rgba(243, 244, 246, 0.72) 70%,
+      var(--fpt-hero-fade-bg) 100%
+    );
+}
+
+
+
+@media(max-width:767px){.fpt-hero-soft-blur{--fpt-hero-fade-height:52px}.fpt-hero-soft-blur::before{width:min(280px,62vw);height:26px;bottom:2px}.fpt-hero-soft-blur.is-compact{--fpt-hero-fade-height:42px}.fpt-hero-soft-blur.is-strong{--fpt-hero-fade-height:64px}}
+
+/* Allows combined CSS to be recognized without loading it twice. */
+:root{--ftm-loaded-ftm-ui-banner-blur:1}

@@ -1,0 +1,117 @@
+/* =========================================================
+   FPT HERO SLIDER UI
+   - Custom Flatsome/Flickity dots dạng viên thuốc nhỏ gọn
+   - Soft fade chân banner khớp nền section bên dưới
+   - Scope:
+     + .fpt-hero-slider-ui: bật dots custom
+     + .fpt-hero-soft-blur: bật fade chân banner
+     + .is-gray / .is-white / .is-compact / .is-strong: biến thể
+========================================================= */
+
+
+/* =========================================================
+   1. BASE
+========================================================= */
+
+.fpt-hero-slider-ui {
+  --fpt-slider-orange: var(--ftm-slider-color,#2864b4);
+  position: relative;
+}
+
+/* Đảm bảo các lớp slider có positioning context */
+.fpt-hero-slider-ui .slider,
+.fpt-hero-slider-ui .slider-wrapper,
+.fpt-hero-slider-ui .flickity-viewport {
+  position: relative;
+}
+
+
+/* =========================================================
+   2. SLIDER DOTS - SMALL PILL STYLE
+========================================================= */
+
+.fpt-hero-slider-ui .flickity-page-dots {
+  position: absolute;
+  left: 50%;
+  right: auto;
+  bottom: 16px;
+  z-index: 35;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+
+  width: auto;
+  min-width: 0;
+  max-width: none;
+  height: auto;
+
+  margin: 0;
+  padding: 4px 6px;
+
+  transform: translateX(-50%);
+
+  list-style: none;
+  text-align: center;
+  line-height: 1;
+
+  border-radius: 999px;
+  background: rgba(40, 100, 180, 0.18);
+  box-shadow: 0 0 16px rgba(40, 100, 180, 0.12);
+}
+
+/* Reset dot mặc định của Flatsome/Flickity */
+.fpt-hero-slider-ui .flickity-page-dots .dot {
+  display: block;
+  flex: 0 0 auto;
+
+  width: 6px;
+  height: 6px;
+
+  margin: 0;
+  padding: 0;
+
+  border: 0;
+  border-radius: 999px;
+
+  background: rgba(255, 255, 255, 0.82);
+  opacity: 1;
+  box-shadow: none;
+
+  cursor: pointer;
+
+  transition:
+    width 0.22s ease,
+    background-color 0.22s ease,
+    opacity 0.22s ease;
+}
+
+/* Dot đang active dạng viên thuốc */
+.fpt-hero-slider-ui .flickity-page-dots .dot.is-selected {
+  width: 22px;
+  background: var(--fpt-slider-orange);
+  opacity: 1;
+  box-shadow: 0 0 10px rgba(40, 100, 180, 0.34);
+}
+
+/* Nếu Flickity render button.dot */
+.fpt-hero-slider-ui .flickity-page-dots button.dot {
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+/* Hover nhẹ trên desktop */
+@media (hover: hover) and (pointer: fine) {
+  .fpt-hero-slider-ui .flickity-page-dots .dot:hover {
+    background: var(--fpt-slider-orange);
+  }
+}
+
+
+
+@media(max-width:767px){.fpt-hero-slider-ui .flickity-page-dots{bottom:11px;gap:3.5px;padding:3.5px 5.5px}.fpt-hero-slider-ui .flickity-page-dots .dot{width:5.5px;height:5.5px}.fpt-hero-slider-ui .flickity-page-dots .dot.is-selected{width:19px}}
+@media(prefers-reduced-motion:reduce){.fpt-hero-slider-ui .flickity-page-dots .dot{transition:none}}
+
+/* Allows combined CSS to be recognized without loading it twice. */
+:root{--ftm-loaded-ftm-ui-slider:1}

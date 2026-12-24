@@ -1,0 +1,28 @@
+:root {
+    --ftm-ui-primary: #f4831f;
+    --ftm-ui-blog-primary: #f4831f;
+    --ftm-ui-stack-color: #f4831f;
+    --ftm-ui-slider-color: #f4831f;
+    --ftm-ui-tab-radius: 999px;
+    --ftm-ui-tab-size: 14px;
+    --ftm-ui-tab-padding: 16px;
+    --ftm-ui-tab-background: #ffffff;
+    --ftm-ui-tab-border: color-mix(in srgb,#f4831f 18%,white);
+    --ftm-ui-tab-text: color-mix(in srgb,#f4831f 15%,#333333);
+    --ftm-ui-tab-active-background: color-mix(in srgb,#f4831f 8%,white);
+    --ftm-ui-tab-active-border: #f4831f;
+    --ftm-ui-tab-active-text: #f4831f;
+    --ftm-ui-nav-color: #f4831f;
+    --ftm-slider-color: #f4831f;
+}
+
+:root {
+    --ftm-blog-link: #374151;
+    --ftm-blog-on-accent: #17202b;
+}
+
+
+:root {
+    --ftm-location-text: #626b78;
+    --ftm-location-accent: #f4831f;
+}

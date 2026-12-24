@@ -1,0 +1,111 @@
+/* Thanh điều hướng dưới cùng, chỉ hiện trên điện thoại và máy tính bảng dọc. */
+.bottom-nav {
+  display: none;
+}
+
+@media (max-width: 849px) {
+  :root {
+    --bottom-nav-height: 64px;
+    --bottom-nav-space: calc(var(--bottom-nav-height) + env(safe-area-inset-bottom, 0px));
+  }
+
+  /* Chừa chỗ để thanh không che phần cuối trang. */
+  body {
+    padding-right: env(safe-area-inset-right, 0px);
+    padding-bottom: var(--bottom-nav-space);
+    padding-left: env(safe-area-inset-left, 0px);
+  }
+
+  /* Thanh nhóm gói phía trên được thay bằng thanh này. */
+  .fpt-hub-anchor,
+  .fpt-hub-anchor__holder {
+    display: none;
+  }
+
+  .bottom-nav {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 9990;
+    display: flex;
+    justify-content: center;
+    height: var(--bottom-nav-space);
+    padding: 0 max(4px, env(safe-area-inset-right, 0px)) env(safe-area-inset-bottom, 0px) max(4px, env(safe-area-inset-left, 0px));
+    border-radius: 18px 18px 0 0;
+    background: #fff;
+    box-shadow: 0 -1px 0 #e6eaf2, 0 -8px 24px rgba(20, 39, 92, .1);
+  }
+
+  .bottom-nav a {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    min-width: 0;
+    max-width: 120px;
+    color: #14275c;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 14px;
+    letter-spacing: -.01em;
+    text-decoration: none;
+    white-space: nowrap;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .bottom-nav svg {
+    box-sizing: content-box;
+    width: 25px;
+    height: 25px;
+    padding: 3px 13px;
+    border-radius: 999px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: background-color .18s;
+  }
+
+  .bottom-nav .nhan-manh {
+    stroke: #f4831f;
+  }
+
+  .bottom-nav a[aria-current] {
+    color: #cf4a00;
+  }
+
+  .bottom-nav a[aria-current] svg {
+    background: #ffeddf;
+  }
+
+  .bottom-nav a:active svg {
+    background: #eef2fb;
+  }
+
+  .bottom-nav a:focus-visible {
+    border-radius: 14px;
+    outline: 3px solid #1f4fd8;
+    outline-offset: -4px;
+  }
+
+  /* Nút Zalo và gọi điện nằm phía trên thanh. */
+  .ftm-cta.ftm-basic-cta[data-ftm-cta="mobile"] {
+    bottom: calc(var(--bottom-nav-space) + 16px);
+  }
+
+  /* Ẩn khi đang nhập liệu, để thanh không nổi lên trên bàn phím. */
+  body:has(:is(input:not([type="checkbox"], [type="radio"]), select, textarea):focus) .bottom-nav {
+    display: none;
+  }
+}
+
+@media (max-width: 359px) {
+  .bottom-nav a {
+    font-size: 10px;
+  }
+}

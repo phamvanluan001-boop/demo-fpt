@@ -1,0 +1,161 @@
+/* Hộp "Chọn địa chỉ lắp đặt". Được nạp cùng js/components/location.js khi khách mở hộp. */
+dialog.ftm-region-dialog {
+  position: fixed;
+  inset: 0 0 var(--ftm-view-bottom, 0px); /* giữa phần màn hình còn trống khi bàn phím mở */
+  box-sizing: border-box;
+  width: min(520px, calc(100vw - 24px));
+  max-width: none;
+  height: fit-content;
+  max-height: calc(var(--ftm-view-height, 100dvh) - 32px);
+  margin: auto;
+  padding: 24px;
+  border: 0;
+  border-radius: 14px;
+  outline: none;
+  background: #fff;
+  box-shadow: 0 12px 40px #16263d26;
+  color: #333;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 24px;
+  text-align: left;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.ftm-region-dialog *,
+.ftm-region-dialog *::before {
+  box-sizing: border-box;
+}
+
+.ftm-region-dialog::backdrop {
+  background: #15243c80;
+}
+
+.ftm-region-dialog header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 20px;
+}
+
+.ftm-region-dialog h2 {
+  margin: 0;
+  color: #1b1b1b;
+  font-size: 21px;
+  font-weight: 650;
+  line-height: 28px;
+  letter-spacing: -.01em;
+}
+
+.ftm-region-dialog button.ftm-region-close {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  min-height: 0;
+  margin: -8px -12px -8px 0;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  box-shadow: none;
+  color: #555;
+  cursor: pointer;
+}
+
+.ftm-region-close svg {
+  width: 20px;
+  height: 20px;
+}
+
+.ftm-region-dialog .ftm-region-notice {
+  display: flex;
+  gap: 12px;
+  margin: 0 0 16px;
+  padding: 14px 18px 14px 20px;
+  border-left: 5px solid #f59e0b;
+  border-radius: 5px;
+  background: #fff7e0;
+  color: #333;
+}
+
+.ftm-region-dialog .ftm-region-lead {
+  margin: 0 0 24px;
+  color: #5f5f5f;
+}
+
+/* ---------- Hai ô chọn (dùng chung bộ chọn địa chỉ của form) ---------- */
+.ftm-region-dialog .ftm-address-picker {
+  margin-bottom: 16px;
+}
+
+.ftm-region-dialog .ftm-address-picker input.ftm-address-input {
+  height: 52px;
+  min-height: 52px;
+}
+
+.ftm-region-dialog .ftm-region-status {
+  margin: 0 0 8px;
+  color: #5f5f5f;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.ftm-region-dialog button.ftm-region-retry {
+  min-height: 0;
+  margin: 0;
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: #b45309;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-transform: none;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+
+/* ---------- Nút xác nhận ---------- */
+.ftm-region-dialog button.ftm-region-confirm {
+  display: block;
+  width: 100%;
+  height: 52px;
+  min-height: 52px;
+  margin: 24px 0 0;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--ftm-location-accent, #f4831f);
+  box-shadow: none;
+  color: #fff;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 24px;
+  letter-spacing: 0;
+  text-transform: none;
+  cursor: pointer;
+}
+
+.ftm-region-dialog button.ftm-region-confirm:disabled {
+  background: #efefef;
+  color: #9a9a9a;
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+/* Điện thoại */
+@media (max-width: 767px) {
+  dialog.ftm-region-dialog {
+    padding: 20px 18px;
+  }
+}
+
+:root {
+  --ftm-loaded-ftm-location-dialog: 1;
+}

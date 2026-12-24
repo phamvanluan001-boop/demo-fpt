@@ -1,0 +1,45 @@
+﻿Tiêu đề: Phòng trọ, căn hộ nhỏ nên lắp gói WiFi nào?
+Chuyên mục: Đời sống
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Một phòng với 5 đến 10 thiết bị chỉ cần Internet Giga và một modem đặt đúng chỗ. Nơi Giga và Sky cùng giá thì hãy lấy Sky.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+---
+## Một phòng thì Giga là đủ
+Internet Giga có tốc độ 300Mbps cả hai chiều, giá 195.000đ/tháng theo giá Toàn quốc. Chừng đó đủ cho vài người cùng học online, họp video và xem phim.
+
+Phòng trọ hay căn hộ studio thường không cần Mesh. Sóng từ một modem đã phủ được cả phòng nếu bạn không để modem trong tủ kín.
+
+## Khi nào nên lấy Sky?
+Sky tải xuống 1Gbps, tải lên 300Mbps, hợp với 10 đến 15 thiết bị. Bạn nên chọn Sky khi:
+- Nơi bạn ở bán Sky bằng giá Giga, như mức giá Toàn quốc 195.000đ/tháng.
+- Căn hộ có TV thông minh, laptop, camera và nhiều điện thoại.
+- Có người hay tải game hoặc file lớn.
+
+Ở Hà Nội và TP.HCM, Sky hơn Giga từ 5.000đ đến 15.000đ mỗi tháng tùy phường, xã.
+
+## Ở ghép thì chia tiền thế nào?
+Tại phường của TP.HCM, gói Giga giá 255.000đ/tháng. Ba người chia nhau là 85.000đ mỗi người.
+
+Trước khi góp chung, hãy thống nhất ai đứng tên hợp đồng và ai trả tiền mỗi tháng. Người đứng tên sẽ phải làm thủ tục khi chuyển địa điểm hoặc ngừng dịch vụ.
+
+## Bốn điều cần hỏi chủ nhà
+1. Tòa nhà đã có cáp FPT chưa? Điều này quyết định ngày lắp.
+2. Được khoan tường không, và dây đi đường nào?
+3. Tiền thuê đã gồm Internet chưa?
+4. Có cần chủ nhà xác nhận khi làm hợp đồng không?
+
+## Sắp chuyển chỗ thì trả sau
+Nếu bạn thuê ngắn hạn, hãy trả cước từng tháng thay vì đóng trước cả năm. Nhớ hỏi rõ thời hạn sử dụng tối thiểu và khoản phải trả nếu ngừng sớm.
+
+Khi dọn đi, chủ hợp đồng báo chuyển địa điểm, thường xong trong 1 đến 2 ngày làm việc. Nơi mới có hạ tầng FPT thì bạn giữ nguyên gói. Hãy hỏi trước phí chuyển.
+
+## Dùng chung mạng cho an toàn
+Đổi mật khẩu WiFi khi có người chuyển đi. Các bước có trong bài [cách đổi mật khẩu WiFi FPT](tin-doi-mat-khau-wifi-fpt.html).
+
+Xem [giá Giga và Sky tại khu vực của bạn](./#net), hoặc [gửi đăng ký](./#dang-ky) để nhân viên kiểm tra tòa nhà đã có cáp chưa.
+
+Ảnh: fpt.vn.

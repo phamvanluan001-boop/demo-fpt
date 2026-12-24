@@ -1,0 +1,57 @@
+﻿Tiêu đề: Trả trước hay trả hằng tháng: cách nào hợp với bạn?
+Chuyên mục: Khuyến mại
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Ở ổn định từ một năm và cần camera, bạn nên xem xét trả trước. Đang thuê ngắn hạn hoặc muốn giữ tiền mặt, hãy trả từng tháng.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Quyền lợi của từng cách
+- **Trả sau từng tháng**: voucher giảm 50.000đ.
+- **Trả trước từ 3 tháng**: một camera trong nhà hoặc ngoài trời, kèm 12 tháng lưu hình trên Cloud.
+- **Trả trước 12 tháng**: trang ưu đãi của fpt.vn ghi tặng thêm 1 tháng cước.
+
+Voucher và camera không áp dụng cùng lúc. Phí hòa mạng thường là 299.000đ cho cả hai cách trả.
+
+## Số tiền đóng lần đầu
+Ví dụ với gói Giga 195.000đ/tháng, giá Toàn quốc, phí hòa mạng 299.000đ:
+- **Trả từng tháng**: 494.000đ, chưa trừ voucher.
+- **Trả trước 3 tháng**: 585.000đ + 299.000đ = 884.000đ.
+- **Trả trước 12 tháng**: 2.340.000đ + 299.000đ = 2.639.000đ.
+
+## Trả 12 tháng tiết kiệm bao nhiêu?
+Khi được tặng thêm 1 tháng, bạn đóng 12 tháng và dùng 13 tháng:
+- **Giga 195.000đ**: tính ra 180.000đ/tháng, lợi 195.000đ.
+- **Combo Sky V.VIP 239.000đ**: tính ra khoảng 220.600đ/tháng, lợi 239.000đ.
+
+Khoản lợi đúng bằng một tháng cước. Đổi lại, bạn đóng trước cả năm. Nếu có thể chuyển đi giữa chừng, lợi ích này chưa chắc đáng.
+
+## Ai nên trả trước?
+- Gia đình ở nhà riêng hoặc thuê dài hạn.
+- Người đang định mua camera.
+- Người muốn đóng một lần, khỏi nhớ hạn từng tháng.
+
+## Ai nên trả từng tháng?
+- Sinh viên, người thuê trọ theo kỳ học.
+- Người chưa chắc gói mình chọn có hợp không.
+- Người đã có đủ camera.
+
+Nếu còn phân vân, kỳ 3 tháng là lựa chọn ở giữa: số tiền đóng vừa phải mà vẫn thuộc nhóm được tặng camera.
+
+## Camera tặng có tốn thêm về sau không?
+Cloud được tặng 12 tháng. Muốn dùng tiếp, bạn trả phí. Trên fpt.vn, gói lưu 7 ngày cho một camera có giá 35.000đ/tháng. Bạn đọc thêm bài [camera tự xóa video sau bao lâu](tin-camera-tu-xoa-video-sau-bao-lau.html).
+
+## Hỏi rõ trước khi đóng nhiều tháng
+1. Kỳ tôi chọn đang được tặng gì, và quà có ghi trong hợp đồng không?
+2. Trả trước có được dùng cùng ưu đãi giảm 30% của combo không?
+3. Chuyển nhà thì số tháng còn lại được tính thế nào?
+4. Ngừng sớm có được hoàn tiền không, có phải trả lại camera không?
+
+Hãy đóng tiền qua kênh chính thức của FPT như ứng dụng Hi FPT hoặc mã QR, không chuyển vào tài khoản cá nhân.
+
+Xem [giá gói tại khu vực của bạn](./#net) hoặc [gửi đăng ký](./#dang-ky) để được tính cả hai cách trả.
+
+**Nguồn:** [Ưu đãi Internet FPT](https://fpt.vn/uu-dai-internet) và [Lắp mạng Internet WiFi FPT](https://fpt.vn/internet), fpt.vn, xem ngày 24/12/2026. Giá cước theo bảng giá của trang. Ảnh: fpt.vn.

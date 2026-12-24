@@ -1,0 +1,97 @@
+/* Proportional cards: zoom participates in layout, unlike transform: scale(). */
+.ftm-group .ftm-grid{align-items:stretch}
+.ftm-group .ftm-grid>.ftm-card,.ftm-group .ftm-card{zoom:var(--ftm-live-scale,var(--ftm-scale,1));flex:0 0 360px;width:360px;max-width:360px;padding:20px 20px 18px;color:var(--ftm-text);border-color:color-mix(in srgb,var(--ftm-base) 14%,white)}
+.ftm-group .ftm-card-heading{margin:0 0 12px;gap:10px}
+.ftm-group .ftm-title{margin-bottom:8px}
+.ftm-group .ftm-card .ftm-price{margin:6px 0 0}
+.ftm-group .ftm-card .ftm-highlights{margin:0 0 14px;line-height:1.5}
+.ftm-group .ftm-card .ftm-highlights li{margin:7px 0;gap:8px}
+.ftm-group .ftm-card .ftm-highlights svg{padding:2px;border-radius:5px;background:#f3f4f5;color:#454545}
+.ftm-group .ftm-card .ftm-actions{margin-top:auto;padding-top:12px}
+.ftm-group .ftm-layout-banner .ftm-banner{margin:-20px -20px 14px}
+.ftm-group .ftm-layout-banner .ftm-banner:empty{display:none}
+/* Keep the HTML width/height aspect ratio: sizes=auto images use size containment. */
+.ftm-group .ftm-banner-image{height:auto;object-fit:contain}
+.ftm-group .ftm-card:hover{box-shadow:0 0 0 1px color-mix(in srgb,var(--ftm-base) 20%,white),0 6px 26px color-mix(in srgb,var(--ftm-base) 19%,transparent)}
+.ftm-group .ftm-register:hover,.ftm-group .ftm-more:hover{filter:brightness(1.06);box-shadow:0 0 18px color-mix(in srgb,var(--ftm-base) 28%,transparent)}
+.ftm-card-bandwidth{margin:0 0 12px;padding:11px 10px;background:#f7f7f8;border:1px solid #e4e4e6;border-radius:15px;position:relative;--ftm-gauge-accent:var(--ftm-base)}
+.ftm-bandwidth-label{font-size:13px;color:#555;line-height:1.4;margin-bottom:6px;padding-right:0}
+.ftm-card-bandwidth .ftm-detail-speed{display:flex;gap:10px;align-items:center;justify-content:space-between;position:static}
+.ftm-card-bandwidth .ftm-detail-speed-values{display:flex;align-items:center;gap:4px 8px;flex-wrap:wrap;flex:1;min-width:0;font-variant-numeric:tabular-nums}
+.ftm-detail-speed .ftm-detail-speed-value{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.ftm-card-bandwidth .ftm-detail-speed :is(.amount,.sub){font-size:16px;font-weight:700;color:var(--ftm-speed-text,#ff6600);line-height:1.4}
+.ftm-detail-speed .ftm-speed-arrow{display:block;width:14px;height:16px;flex:0 0 14px;fill:none;stroke:#454545;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.ftm-card-bandwidth .ftm-speed-gauge{display:block;width:54px;flex:0 0 54px;height:auto;position:static;transform:none}
+.ftm-speed-track,.ftm-speed-arc{fill:none;stroke-width:9.5;stroke-linecap:round}
+.ftm-speed-track{stroke:#d1d1d1}.ftm-speed-needle{fill:#bfc0c0}
+.ftm-group .ftm-layout-specs .ftm-card-heading{margin:8px 0 18px;min-height:0}
+.ftm-group .ftm-layout-specs .ftm-card-bandwidth{padding:0;border:0;background:none;margin:0 0 18px}
+.ftm-layout-specs .ftm-bandwidth-label{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.ftm-layout-specs .ftm-card-bandwidth .ftm-detail-speed{display:flex;flex-direction:row-reverse;gap:16px;min-height:116px}
+.ftm-layout-specs .ftm-card-bandwidth .ftm-speed-gauge{position:static;transform:none;width:46%;flex:0 0 46%;height:auto}
+.ftm-layout-specs .ftm-detail-speed-values{display:flex;flex-direction:column;flex:1;align-items:stretch;gap:0;border:1px solid color-mix(in srgb,var(--ftm-base) 60%,white);border-radius:15px;background:color-mix(in srgb,var(--ftm-base) 4%,white);padding:6px 10px}
+.ftm-layout-specs .ftm-detail-speed-value{justify-content:center;padding:10px 0}
+.ftm-layout-specs .ftm-detail-speed-value+ .ftm-detail-speed-value{border-top:1px solid color-mix(in srgb,var(--ftm-base) 15%,white)}
+.ftm-group .ftm-layout-specs>.ftm-price{margin:0 0 18px;justify-content:center}
+.ftm-group .ftm-card .ftm-product-image{height:auto;object-fit:contain}
+.ftm-scale-control{display:flex;align-items:center;gap:12px}.ftm-scale-control input{flex:1}.ftm-scale-control output{min-width:50px}
+.ftm-preview{overflow:auto}.ftm-preview .ftm-group{max-width:none!important}.ftm-preview .ftm-card{margin:12px 0}
+.ftm-preview-product{display:grid;place-items:center;aspect-ratio:4/3;background:color-mix(in srgb,var(--ftm-base) 7%,white);color:var(--ftm-base);border-radius:14px;margin-bottom:14px}
+/* Carousel pill retains its original 128 × 10 px grey track and white thumb. */
+.ftm-group .ftm-table .ftm-table-name{color:#27313f}
+.ftm-product-page :is(.fpt-single-price-block,.fpt-single-faq-block){--ftm-base:var(--ftm-ui-primary,#2864b4)}
+.ftm-product-page .fpt-btn-primary:hover{filter:brightness(1.08)}
+:root{--ftm-loaded-ftm-design:1}
+
+/* Slider cards reflow at their own width; shop cards and tables stay compact. */
+.ftm-group .ftm-card{container-type:inline-size;container-name:ftm-card}
+.ftm-group .ftm-card .ftm-price{flex-wrap:wrap;gap:3px 5px;min-width:0}
+.ftm-group .ftm-card .ftm-price>strong{font-size:clamp(21px,8cqi,var(--ftm-price-size,27px));max-width:100%}
+.ftm-group .ftm-card .ftm-badge{font-size:13px;line-height:1.35;padding:6px 12px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.ftm-group .ftm-layout-specs>.ftm-badge{position:relative;top:auto;left:auto;border-radius:8px;margin-bottom:10px;flex-shrink:0}
+.ftm-group .ftm-card .ftm-button{font-size:14.5px;min-height:44px;padding:10px 8px}
+.ftm-group .ftm-card .ftm-title{font-size:clamp(17px,6cqi,20px);margin-bottom:6px}
+.ftm-group .ftm-card .ftm-card-heading{margin-bottom:10px}
+.ftm-group .ftm-layout-specs .ftm-detail-speed-values{min-width:0;padding:5px 7px}
+.ftm-group .ftm-layout-specs .ftm-card-bandwidth .ftm-detail-speed{gap:10px;min-height:100px}
+@container ftm-card (max-width:280px){
+ .ftm-card-bandwidth .ftm-detail-speed :is(.amount,.sub){font-size:15px}
+ .ftm-card:not(.ftm-layout-specs) .ftm-card-bandwidth{padding:9px 8px}
+ .ftm-card:not(.ftm-layout-specs) .ftm-bandwidth-label{font-size:11px;margin-bottom:5px}
+ .ftm-card:not(.ftm-layout-specs) .ftm-detail-speed-values{flex-direction:row;flex-wrap:nowrap;align-items:center;gap:5px;flex:1}
+ .ftm-card:not(.ftm-layout-specs) .ftm-detail-speed :is(.amount,.sub){font-size:clamp(11.5px,5cqi,14px)}
+ .ftm-card:not(.ftm-layout-specs) .ftm-detail-speed-value{gap:2px}
+ .ftm-card:not(.ftm-layout-specs) .ftm-speed-arrow{width:12px;height:14px;flex-basis:12px}
+ .ftm-layout-specs .ftm-card-bandwidth .ftm-speed-gauge{width:40%;flex-basis:40%}
+ .ftm-card-bandwidth .ftm-detail-speed-value{gap:3px}
+}
+@media(max-width:600px){
+ .ftm-group .ftm-grid{gap:12px;justify-content:flex-start}
+ .ftm-group .ftm-grid>.ftm-card{zoom:1;flex:0 0 clamp(270px,74vw,290px);width:clamp(270px,74vw,290px);max-width:calc(100% - 24px);padding:16px 14px 14px}
+ .ftm-group .ftm-layout-banner .ftm-banner:has(img),.ftm-group .ftm-layout-banner .ftm-banner-demo{margin:-16px -14px 12px}
+ .ftm-group .ftm-card .ftm-highlights{margin-bottom:10px}
+ .ftm-group .ftm-card .ftm-highlights li{margin:6px 0}
+ .ftm-group .ftm-card .ftm-actions{padding-top:10px}
+ .ftm-group .ftm-card .ftm-button{box-sizing:border-box;min-height:36px;height:auto;padding:6px 8px;line-height:1.25;font-size:14.5px}
+ .ftm-group .ftm-card .ftm-actions-column .ftm-button{flex:0 0 auto}
+ .ftm-group .ftm-card .ftm-badge{padding:3px 9px;font-size:12px;line-height:1.25}
+ .ftm-group .ftm-banner:has(img) .ftm-badge{font-size:clamp(10.5px,4cqi,12px);padding-left:max(12px,calc(var(--ftm-radius) * .6));border-radius:var(--ftm-radius) 0 9px 0}
+}
+
+/* Three visual lines; native scrolling remains available without JavaScript. */
+.ftm-group .ftm-card>.ftm-highlights,.ftm-group .ftm-card .ftm-highlights-wrap>.ftm-highlights{max-height:75px;overflow-y:auto;overflow-x:hidden;line-height:21px;scrollbar-width:thin;scrollbar-color:#bfc2c6 #eceef0;margin:0 0 10px;padding:0 10px 0 0}
+.ftm-group .ftm-card>.ftm-highlights li,.ftm-group .ftm-card .ftm-highlights-wrap li{margin:0 0 6px;line-height:21px}
+.ftm-group .ftm-card .ftm-highlights li:last-child{margin-bottom:0}
+.ftm-highlights-wrap{position:relative;margin:0 0 10px;min-height:0}
+.ftm-group .ftm-card .ftm-highlights-wrap>.ftm-highlights{margin:0;scrollbar-width:none}
+.ftm-highlights-wrap>.ftm-highlights::-webkit-scrollbar{display:none}
+.ftm-highlights-track{position:absolute;right:0;top:0;bottom:0;width:4px;border-radius:4px;background:#e5e6e8;pointer-events:none}
+.ftm-highlights-thumb{position:absolute;top:0;left:0;width:100%;border-radius:inherit;background:#b7bac0}
+.ftm-highlights:focus-visible{outline:2px solid var(--ftm-base);outline-offset:2px}
+
+/* The meter spans both text rows, with its own reserved column. */
+.ftm-group .ftm-card:not(.ftm-layout-specs) .ftm-card-bandwidth{display:grid;grid-template-columns:minmax(0,1fr) clamp(50px,21cqi,68px);column-gap:7px;row-gap:5px;align-items:center}
+.ftm-group .ftm-card:not(.ftm-layout-specs) .ftm-bandwidth-label{grid-column:1;grid-row:1;margin:0;min-width:0}
+.ftm-group .ftm-card:not(.ftm-layout-specs) .ftm-card-bandwidth .ftm-detail-speed{display:contents}
+.ftm-group .ftm-card:not(.ftm-layout-specs) .ftm-detail-speed-values{grid-column:1;grid-row:2;flex-wrap:nowrap}
+.ftm-group .ftm-card:not(.ftm-layout-specs) .ftm-card-bandwidth .ftm-speed-gauge{grid-column:2;grid-row:1 / 3;align-self:center;justify-self:center;width:100%;height:auto;max-width:none;position:static;transform:none}

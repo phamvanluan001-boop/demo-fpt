@@ -1,0 +1,177 @@
+/* Ô chọn có danh sách sổ xuống, dùng chung cho popup đăng ký, hộp chọn địa chỉ và form cuối trang.
+   Được nạp cùng js/components/address-picker.js. */
+.ftm-address-picker {
+  display: block;
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.ftm-address-picker select.ftm-address-native {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+.ftm-address-picker input.ftm-address-input {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  min-height: 48px;
+  margin: 0;
+  padding: 0 40px 0 14px;
+  border: 1px solid #d3d6dc;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: none;
+  color: #1c2745;
+  font: inherit;
+  font-size: 16px;
+  line-height: normal;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+.ftm-address-picker input.is-select {
+  caret-color: transparent;
+}
+
+.ftm-address-picker input.ftm-address-input:focus {
+  border-color: #f4831f;
+  outline: 2px solid #f4831f;
+  outline-offset: -1px;
+}
+
+.ftm-address-picker input.ftm-address-input:disabled {
+  background: #f7f8fa;
+  color: #767d8a;
+  cursor: not-allowed;
+}
+
+.ftm-address-picker::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 17px;
+  width: 9px;
+  height: 9px;
+  margin-top: -7px;
+  border: solid #1c2745;
+  border-width: 0 1.8px 1.8px 0;
+  transform: rotate(45deg);
+  transition: transform .16s, margin .16s;
+  pointer-events: none;
+}
+
+.ftm-address-picker:has([aria-expanded="true"])::after {
+  margin-top: -2px;
+  transform: rotate(-135deg);
+}
+
+.ftm-address-picker:has(input:disabled)::after {
+  border-color: #a3a9b5;
+}
+
+/* ---------- Danh sách sổ xuống ---------- */
+.ftm-address-options {
+  position: fixed;
+  inset: auto;
+  z-index: 100200;
+  box-sizing: border-box;
+  display: block;
+  max-height: 284px;
+  margin: 0;
+  padding: 6px;
+  border: 1px solid #e3e6ec;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(20, 39, 92, .16);
+  color: #1c2745;
+  font-family: inherit;
+  font-size: 15.5px;
+  line-height: 22px;
+  text-align: left;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #c9ced8 transparent;
+  animation: ftm-options-in .14s ease-out;
+}
+
+.ftm-address-options::backdrop {
+  background: transparent;
+  pointer-events: none;
+}
+
+.ftm-address-options .ftm-address-option {
+  position: relative;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 11px 40px 11px 12px;
+  border-radius: 8px;
+  color: inherit;
+  white-space: normal;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ftm-address-option small {
+  display: block;
+  color: #5d6579;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+.ftm-address-options .ftm-address-option:is(:hover, .is-active) {
+  background: #f3f5f9;
+}
+
+/* Mục đang chọn: chữ đậm và dấu tích cam */
+.ftm-address-options .ftm-address-option[aria-selected="true"] {
+  background: #fff3e8;
+  font-weight: 600;
+}
+
+.ftm-address-option[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  top: 14px;
+  right: 17px;
+  width: 7px;
+  height: 12px;
+  border: solid #f4831f;
+  border-width: 0 2.4px 2.4px 0;
+  transform: rotate(45deg);
+}
+
+.ftm-address-empty {
+  margin: 0;
+  padding: 12px;
+  color: #5d6579;
+  font-size: 14.5px;
+}
+
+@keyframes ftm-options-in {
+  from { opacity: 0; transform: translateY(-4px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ftm-address-options { animation: none; }
+  .ftm-address-picker::after { transition: none; }
+}
+
+/* Báo cho bộ nạp biết tệp này đã có sẵn. */
+:root {
+  --ftm-loaded-ftm-address-picker: 1;
+}

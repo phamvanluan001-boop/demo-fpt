@@ -1,0 +1,24 @@
+/* Built-in contact actions; no expanding surface or scroll compaction. */
+.ftm-cta.ftm-basic-cta{--ftm-cta-unit:var(--ftm-basic-size);display:flex;flex-direction:column;gap:var(--ftm-basic-gap);width:var(--ftm-basic-size);height:auto;bottom:max(env(safe-area-inset-bottom,0px),min(var(--ftm-cta-bottom),calc(100dvh - (var(--ftm-basic-size) + var(--ftm-basic-gap))*var(--ftm-cta-count) - 20px)));}
+.ftm-basic-cta .ftm-basic-button{position:relative;isolation:isolate;display:grid;place-items:center;flex:none;width:var(--ftm-basic-size);height:var(--ftm-basic-size);min-width:44px;min-height:44px;margin:0;padding:0;border:0;border-radius:50%;background:none;color:var(--ftm-basic-ink);text-decoration:none;box-shadow:none;touch-action:manipulation}
+.ftm-basic-face{position:relative;z-index:1;display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--ftm-basic-bg);box-shadow:0 3px 10px #15263e20}
+.ftm-basic-face>span{display:grid;place-items:center;width:100%;height:100%;border-radius:inherit}
+.ftm-basic-cta .ftm-cta-icon{width:calc(var(--ftm-basic-size)*.52);height:calc(var(--ftm-basic-size)*.52);color:var(--ftm-basic-ink)}
+.ftm-basic-cta .ftm-cta-check{stroke:var(--ftm-basic-bg)}
+.ftm-basic-halo,.ftm-basic-ring{display:none;position:absolute;inset:0;border-radius:50%;pointer-events:none;opacity:0;animation-play-state:paused}
+.ftm-basic-halo{background:var(--ftm-basic-bg)}
+.ftm-basic-ring{border:var(--ftm-basic-border) solid var(--ftm-basic-bg)}
+.ftm-basic-button[data-pulse="1"] .ftm-basic-halo{display:block;animation:ftm-basic-pulse calc(var(--ftm-basic-cycle)*1.15) ease-in-out infinite paused}
+.ftm-basic-button[data-ring="1"] .ftm-basic-ring{display:block;animation:ftm-basic-ring calc(var(--ftm-basic-cycle)*.6) ease-in-out infinite paused}
+.ftm-basic-button[data-shake="1"] .ftm-basic-face>span{animation:ftm-basic-shake 1s ease-in-out infinite paused}
+.ftm-basic-cta.is-visible .ftm-basic-button:not([aria-disabled="true"]) :is(.ftm-basic-halo,.ftm-basic-ring,.ftm-basic-face>span){animation-play-state:running}
+.ftm-basic-button:focus-visible{outline:2px solid var(--ftm-basic-bg);outline-offset:6px}
+.ftm-basic-button[aria-disabled="true"]{opacity:.45;cursor:default}
+@media(hover:hover){.ftm-basic-button:hover .ftm-basic-face{box-shadow:0 0 16px color-mix(in srgb,var(--ftm-basic-bg) 45%,transparent);filter:brightness(1.08)}}
+@keyframes ftm-basic-ring{0%{transform:scale(.85);opacity:.1}30%{opacity:var(--ftm-basic-alpha)}100%{transform:scale(var(--ftm-basic-spread));opacity:0}}
+@keyframes ftm-basic-pulse{0%,100%{transform:scale(1);opacity:calc(var(--ftm-basic-alpha)*.5)}50%{transform:scale(calc(1 + (var(--ftm-basic-spread) - 1)*.7));opacity:var(--ftm-basic-alpha)}}
+@keyframes ftm-basic-shake{0%,50%,100%{transform:rotate(0)}10%,30%{transform:rotate(calc(-1*var(--ftm-basic-shake)))}20%,40%{transform:rotate(var(--ftm-basic-shake))}}
+.ftm-preview-stage .ftm-basic-cta{position:absolute;bottom:var(--ftm-preview-bottom,16px)}
+@media(prefers-reduced-motion:reduce){.ftm-basic-cta .ftm-basic-button *{animation:none!important}.ftm-basic-halo,.ftm-basic-ring{display:none!important}}
+
+.ftm-cta[hidden]{display:none!important}

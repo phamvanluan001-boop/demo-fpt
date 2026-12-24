@@ -1,0 +1,33 @@
+﻿Tiêu đề: 10 phim gia đình đáng xem cuối tuần, chọn theo thời gian bạn có
+Chuyên mục: Giải trí
+Ngày: 22/12/2026
+Tác giả:
+Mở đầu: Có hai tiếng, hãy chọn phim lẻ. Có cả kỳ nghỉ, hãy bắt đầu một phim bộ. Danh sách gồm phim Việt Nam, Hàn Quốc, Thái Lan, Nhật Bản và Mỹ.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Xem xong trong một buổi tối
+- **Lật Mặt 7: Một Điều Ước** (2024), Lý Hải: năm người con xoay xở chăm mẹ bị gãy chân.
+- **Bố Già** (2021), Trấn Thành và Vũ Ngọc Đãng: hai cha con khác tính trong một con hẻm Sài Gòn.
+- **Gia Tài Của Ngoại** (2024), Pat Boonnitipat: cậu cháu trai chăm bà ngoại bị ung thư.
+- **Cha Nào Con Nấy** (2013), Hirokazu Kore-eda: một người cha biết con mình bị trao nhầm lúc mới sinh.
+- **Mưu Cầu Hạnh Phúc** (2006), Gabriele Muccino: người cha đơn thân cố giữ mái nhà cho con trai.
+
+## Xem cùng trẻ nhỏ
+- **Coco** (2017): cậu bé Miguel lạc vào thế giới người đã khuất và hiểu thêm về gia đình.
+- **Encanto** (2021): Mirabel là người duy nhất trong nhà không có phép thuật.
+
+## Dành cho kỳ nghỉ dài
+- **Lời Hồi Đáp 1988** (2015), 20 tập: năm gia đình hàng xóm trong một con hẻm ở Seoul.
+- **Khi Cuộc Đời Cho Bạn Quả Quýt** (2025), 16 tập: đời một cặp vợ chồng trên đảo Jeju, từ thập niên 1950.
+- **Về Nhà Đi Con** (2019), 85 tập: người cha nuôi ba cô con gái qua nhiều biến cố.
+
+## Chọn nhanh
+Muốn cười trước khi khóc, hãy xem Bố Già. Muốn nhẹ nhàng, hãy xem Lời Hồi Đáp 1988. Có ông bà cùng xem thì Lật Mặt 7 dễ chung ý kiến nhất.
+
+Mỗi phim có thể nằm trên nền tảng khác nhau. Hãy tìm tên phim trong ứng dụng bạn đang dùng trước khi hẹn cả nhà.
+
+**Nguồn:** [Top 25 phim gia đình hay](https://fpt.vn/tin-tuc/top-phim-gia-dinh-hay-16304.html), fpt.vn, đăng ngày 22/12/2026. Ảnh: fpt.vn.

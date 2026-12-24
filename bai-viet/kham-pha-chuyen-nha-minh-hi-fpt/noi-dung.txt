@@ -1,0 +1,30 @@
+﻿Tiêu đề: Khám phá "Chuyện nhà mình" trên Hi FPT, 1.000 khách đầu nhận 5.000 FGold
+Chuyên mục: Khuyến mại
+Ngày: 10/12/2026
+Tác giả:
+Mở đầu: Mừng 30 năm FPT Telecom, khách đang dùng Internet FPT có thể xem lại hành trình kết nối của gia đình trên Hi FPT. Chương trình kéo dài đến 31/01/2027.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Ai tham gia được?
+Bạn cần là người đứng tên hợp đồng Internet FPT đang hoạt động và đã cài ứng dụng Hi FPT. Chương trình áp dụng toàn quốc, từ ngày 10/12/2026.
+
+## Ba bước tham gia
+1. Mở Hi FPT, chọn "Khám phá chuyện nhà mình".
+2. Xem hành trình của gia đình và danh hiệu được trao, như Thật Đồng Điệu, Rực Rỡ hay Phong Cách.
+3. Bấm "Chia sẻ ngay" để hoàn thành.
+
+## Quà tặng
+1.000 khách đầu tiên hoàn thành đủ các bước nhận 5.000 FGold vào tài khoản Khách hàng thân thiết. Mỗi số điện thoại nhận một lần.
+
+Bài gốc không nói cách kiểm tra còn suất hay không. Nếu tham gia muộn, bạn vẫn xem được danh hiệu nhưng có thể không còn quà.
+
+## Trước khi chia sẻ
+Xem kỹ ảnh kết quả trước khi đăng công khai. Nếu có tên hoặc thông tin gia đình mà bạn không muốn người lạ thấy, hãy giới hạn người xem.
+
+Chưa biết FGold dùng làm gì? Đọc bài [cách tích và đổi FGold](tin-fgold-la-gi-cach-tich-va-doi-qua.html).
+
+**Nguồn:** [Chung vui sinh nhật 30 tuổi: Khám phá Chuyện nhà mình](https://fpt.vn/tin-tuc/chung-vui-sinh-nhat-30-tuoi-kham-pha-chuyen-nha-minh-minh-minh-xem-ngay-phien-ban-rieng-tren-hi-fpt-16148.html), fpt.vn, đăng ngày 10/12/2026. Ảnh: fpt.vn.

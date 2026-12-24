@@ -1,0 +1,447 @@
+#col-877772824 > .col-inner {
+    padding: 0;
+}
+
+#text-2117421383 {
+    font-size: 1rem;
+    line-height: 0.75;
+    color: rgb(255,255,255);
+}
+
+#text-2117421383 > * {
+    color: rgb(255,255,255);
+}
+
+@media (min-width: 550px) {
+    #text-2117421383 {
+        font-size: 1.25rem;
+        line-height: 0.75;
+    }
+}
+
+#text-2914271109 {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: rgb(255,255,255);
+}
+
+#text-2914271109 > * {
+    color: rgb(255,255,255);
+}
+
+#text-3730884344 {
+    text-align: left;
+}
+
+#col-537221508 > .col-inner {
+    padding: 13px 13px 13px 13px;
+    border-radius: 10px;
+}
+
+@media (min-width: 550px) {
+    #col-537221508 > .col-inner {
+        padding: 15px 13px 15px 13px;
+    }
+}
+
+#text-2188704565 {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+#text-603569400 {
+    text-align: left;
+}
+
+#text-910661203 {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+#text-666018759 {
+    text-align: left;
+}
+
+#text-3513964345 {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+#text-1756115895 {
+    text-align: left;
+}
+
+#col-1366272320 > .col-inner {
+    padding: 10px 13px 5px 13px;
+    border-radius: 10px;
+}
+
+#text-3585671108 {
+    color: rgb(255,255,255);
+}
+
+#text-3585671108 > * {
+    color: rgb(255,255,255);
+}
+
+#gap-1549782375 {
+    padding-top: 5px;
+}
+
+#text-2744377621 {
+    font-size: 0.9rem;
+    line-height: 0.8;
+}
+
+@media (min-width: 550px) {
+    #text-2744377621 {
+        font-size: 0.9rem;
+    }
+}
+
+@media (min-width: 850px) {
+    #text-2744377621 {
+        font-size: 1.35rem;
+    }
+}
+
+#text-box-1161876955 {
+    width: 95%;
+}
+
+#text-box-1161876955 .text-box-content {
+    font-size: 100%;
+}
+
+#banner-371186815 .banner-bg img {
+    object-position: 59% 40%;
+}
+
+#col-1446069184 > .col-inner {
+    margin: 0px 0px 0px 0px;
+}
+
+#text-3248529960 {
+    font-size: 0.9rem;
+    line-height: 0.8;
+}
+
+@media (min-width: 550px) {
+    #text-3248529960 {
+        font-size: 0.9rem;
+    }
+}
+
+@media (min-width: 850px) {
+    #text-3248529960 {
+        font-size: 1.35rem;
+    }
+}
+
+#text-box-334754696 {
+    width: 95%;
+}
+
+#text-box-334754696 .text-box-content {
+    font-size: 100%;
+}
+
+#col-484660334 > .col-inner {
+    margin: 0px 0px 0px 0px;
+}
+
+#text-2102202879 {
+    font-size: 0.9rem;
+    line-height: 0.8;
+}
+
+@media (min-width: 550px) {
+    #text-2102202879 {
+        font-size: 0.85rem;
+    }
+}
+
+@media (min-width: 850px) {
+    #text-2102202879 {
+        font-size: 1.35rem;
+    }
+}
+
+#text-box-1532117830 {
+    width: 95%;
+}
+
+#text-box-1532117830 .text-box-content {
+    font-size: 100%;
+}
+
+#col-1473560017 > .col-inner {
+    margin: 0px 0px 0px 0px;
+}
+
+#gap-1502671345 {
+    padding-top: 20px;
+}
+
+#row-1647957321 > .col > .col-inner {
+    border-radius: 20px;
+}
+
+#col-1990389038 > .col-inner {
+    padding: 13px 13px 13px 13px;
+    margin: 10px 0px 0px 0px;
+    border-radius: 15px;
+}
+
+#text-2450763943 {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+#text-3905923919 {
+    text-align: left;
+}
+
+#col-128967332 > .col-inner {
+    padding: 15px 13px 15px 13px;
+    border-radius: 10px;
+}
+
+#text-3741334200 {
+    font-size: 1rem;
+    line-height: 1.5;
+    text-align: left;
+}
+
+#col-2081566140 > .col-inner {
+    padding: 15px 13px 15px 13px;
+    border-radius: 10px;
+}
+
+
+#col-103457699 > .col-inner {
+    margin: 20px 0px 0px 0px;
+}
+
+#row-433377132 > .col > .col-inner {
+    background-color: rgb(255,255,255);
+}
+
+#col-214798357 > .col-inner {
+    padding: 15px 13px 15px 13px;
+    border-radius: 10px;
+}
+
+/* Banner đầu trang */
+.hero-banner {
+    position: relative;
+    display: block;
+}
+
+.hero-banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Dải kính mờ trắng nối banner với tiêu đề bên dưới.
+   Lấy phần đáy của banner, lật xuống, làm nhòe rồi cho tan dần vào nền trang. */
+.hero-banner::before {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 8%;
+    background: linear-gradient(rgba(255, 255, 255, 0), rgba(255, 255, 255, .3) 60%, rgba(255, 255, 255, .7));
+    pointer-events: none;
+}
+
+.hero-banner::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 3%;
+    backdrop-filter: blur(5px);
+    -webkit-mask-image: linear-gradient(transparent, #000);
+    mask-image: linear-gradient(transparent, #000);
+    pointer-events: none;
+}
+
+/* main.css cắt phần tràn của mọi cột. Dải mờ ở đầu trang và phần ghim trong bài viết cần được tràn. */
+#content :is(#col-877772824, #col-214798357, #col-382562041) > .col-inner {
+    overflow: visible;
+}
+
+.hero-mo {
+    position: absolute;
+    top: calc(100% - 1px);
+    right: 0;
+    left: 0;
+    height: clamp(110px, 12vw, 190px);
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(#000 25%, transparent);
+    mask-image: linear-gradient(#000 25%, transparent);
+    pointer-events: none;
+}
+
+.hero-mo::before,
+.hero-mo::after {
+    content: "";
+    position: absolute;
+}
+
+.hero-mo::before {
+    inset: -40px -40px 0;
+    background: url("../assets/images/hero-may-tinh.webp") bottom / 100% auto no-repeat;
+    filter: blur(24px);
+    transform: scaleY(-1);
+}
+
+.hero-mo::after {
+    inset: 0;
+    background: linear-gradient(rgba(255, 255, 255, .7), rgba(255, 255, 255, .86) 35%, rgba(255, 255, 255, .92));
+}
+
+@media (max-width: 849px) {
+    .hero-mo::before {
+        background-image: url("../assets/images/hero-may-tinh-bang.webp");
+    }
+}
+
+@media (max-width: 549px) {
+    .hero-mo::before {
+        background-image: url("../assets/images/hero-dien-thoai.webp");
+    }
+}
+
+/* Bấm vào thẻ gói cước để lật xem chi tiết */
+.ftm-carousel:not(.ftm-dragging) .ftm-card:has([data-ftm-more]) {
+    cursor: pointer;
+}
+
+.ftm-card > .ftm-quick:focus {
+    outline: none;
+}
+
+/* Các khối nhóm gói cước */
+.nhom-goi > .col-inner {
+    padding: 13px;
+    border-radius: 10px;
+}
+
+/* WiFi 7 có 4 gói: xếp giữa trên màn hình rộng và hiện đủ ưu điểm */
+.ftm-group.nhom-wifi7 > .ftm-grid.ftm-carousel {
+    justify-content: safe center;
+}
+
+.ftm-group.nhom-wifi7 > .ftm-grid > .ftm-layout-banner .ftm-highlights.ftm-highlights li:nth-child(n + 4) {
+    display: flex;
+}
+
+/* Danh mục gói cước: các nút bo tròn, mục đang xem nền xanh đậm.
+   Trên điện thoại dùng thanh dưới cùng (css/bottom-nav.css). */
+@media (min-width: 850px) {
+    .fpt-hub-anchor.ftm-navigation {
+        --fpt-hub-full-height: 70px;
+        --fpt-hub-compact-height: 60px;
+        border: 0;
+        border-radius: 16px;
+        background: #f0f0f0;
+    }
+
+    .fpt-hub-anchor__holder {
+        height: 86px;
+    }
+
+    .fpt-hub-anchor.ftm-navigation.is-pinned {
+        border-radius: 0;
+        background: rgba(240, 240, 240, .94);
+        box-shadow: 0 4px 14px rgba(25, 25, 112, .1);
+    }
+
+    .ftm-navigation .fpt-hub-anchor__scroller {
+        gap: 12px;
+    }
+
+    .fpt-hub-anchor.ftm-navigation .fpt-hub-anchor__link {
+        flex: 0 0 auto;
+        min-height: 46px;
+        padding: 0 20px;
+        border: 2px solid #dbe9ff;
+        border-radius: 999px;
+        background: #fff;
+        color: #191970;
+        font-size: 14.5px;
+        font-weight: 700;
+    }
+
+    .fpt-hub-anchor.ftm-navigation.is-pinned .fpt-hub-anchor__link {
+        min-height: 42px;
+    }
+
+    .fpt-hub-anchor.ftm-navigation .fpt-hub-anchor__link:hover {
+        border-color: #191970;
+    }
+
+    .fpt-hub-anchor.ftm-navigation .fpt-hub-anchor__link[aria-current="location"] {
+        border-color: #191970;
+        background: #191970;
+        color: #fff;
+    }
+
+    .fpt-hub-anchor.ftm-navigation .fpt-hub-anchor__link[aria-current="location"]::after {
+        content: none;
+    }
+
+    .fpt-hub-anchor.ftm-navigation .fpt-hub-anchor__link:focus-visible {
+        outline-color: #ff7e0d;
+    }
+}
+
+@media (min-width: 850px) and (max-width: 1023px) {
+    .ftm-navigation .fpt-hub-anchor__scroller {
+        gap: 8px;
+    }
+
+    .fpt-hub-anchor.ftm-navigation .fpt-hub-anchor__link {
+        padding: 0 13px;
+        font-size: 13px;
+    }
+}
+
+/* Tiêu đề và dòng mô tả của các mục Ưu đãi, Thủ tục, Đăng ký tư vấn, Tin tức. Cùng kiểu với tiêu đề các nhóm gói cước. */
+#content .tieu-de-muc {
+  width: auto;
+  margin: 0;
+  color: #36f;
+  font-size: 29px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: normal;
+  text-align: center;
+  text-wrap: balance;
+}
+
+#content .mo-ta-muc {
+  margin: 8px 0 0;
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* Form nền xanh nên chữ trắng */
+#dang-ky.ftm-form .mo-ta-muc {
+  margin-bottom: 24px;
+  color: #fff;
+}
+
+#tin-tuc .mo-ta-muc {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 549px) {
+  #content .tieu-de-muc {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,41 @@
+﻿Tiêu đề: Có nên lắp camera trong phòng ngủ không?
+Chuyên mục: Camera
+Ngày: 21/12/2026
+Tác giả:
+Mở đầu: Để chống trộm thì không nên. Camera phòng ngủ chỉ hợp lý khi cần trông trẻ nhỏ, người cao tuổi hoặc người bệnh, và người trong phòng đồng ý.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Khi nào nên cân nhắc?
+- Trông trẻ đang ngủ khi bạn ở phòng khác.
+- Theo dõi người cao tuổi dễ té ngã.
+- Chăm người đang điều trị.
+
+Camera chỉ hỗ trợ, không thay cho người chăm sóc.
+
+## Chống trộm thì đặt ngoài cửa phòng
+Hãy gắn camera ở hành lang, hướng ra lối đi. Bạn vẫn biết ai tới gần phòng mà không ghi hình bên trong.
+
+## Nếu buộc phải lắp
+**Phòng trẻ nhỏ**: gắn cao, chắc chắn, hướng về cũi. Giữ camera và dây nguồn cách cũi ít nhất 1m, ngoài tầm với của trẻ.
+
+**Phòng người cao tuổi**: đặt ở góc tường, hướng về lối đi hoặc cửa.
+
+**Phòng người bệnh**: chọn camera nói chuyện hai chiều để người bệnh gọi được bạn.
+
+Trong mọi trường hợp, tránh hướng ống kính vào chỗ thay đồ.
+
+## Năm việc để bảo vệ riêng tư
+1. Hỏi ý kiến và nói rõ ai xem được hình.
+2. Tắt thu âm nếu không cần.
+3. Tắt camera hoặc bật chế độ riêng tư khi có người chăm sóc trong phòng.
+4. Đặt mật khẩu mạnh, bật xác thực hai lớp nếu có.
+5. Chỉ lưu hình trong thời gian cần thiết.
+
+## Lo camera bị xâm nhập?
+Mật khẩu yếu và phần mềm cũ là hai lý do thường gặp. Bài [dấu hiệu camera bị hack](tin-camera-bi-hack-dau-hieu-va-cach-xu-ly.html) có danh sách kiểm tra.
+
+**Nguồn:** [Có nên lắp camera phòng ngủ không?](https://fpt.vn/tin-tuc/camera-phong-ngu-16283.html), fpt.vn, đăng ngày 21/12/2026. Ảnh: fpt.vn.

@@ -1,0 +1,29 @@
+﻿Tiêu đề: FPT là "Nhà mạng được yêu thích nhất" tại Vietnam Game Awards 2026
+Chuyên mục: Game
+Ngày: 08/05/2026
+Tác giả:
+Mở đầu: Ngày 08/05/2026, FPT nhận danh hiệu này năm thứ hai liên tiếp. Kết quả dựa trên bình chọn của người dùng qua hai vòng.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Bình chọn thế nào?
+Người dùng trên cả nước bỏ phiếu ở vòng Sơ loại và vòng Chung kết. Cộng đồng game thủ là nhóm tham gia nhiều. Thông báo không nêu số phiếu hay thứ hạng của các nhà mạng khác.
+
+## FPT làm gì cho game thủ?
+- **F-Game**: gói Internet có Ultra Fast, ưu tiên băng thông cho game và livestream.
+- **WiFi 7 và cáp quang XGS-PON**: hạ tầng cho các gói tốc độ cao, tới 10Gbps.
+- **FanGTV**: nền tảng livestream game.
+- **Team Flash**: đội tuyển eSports mà FPT đồng hành.
+
+## Danh hiệu có giúp bạn chọn mạng không?
+Giải thưởng cho biết mức độ yêu thích, không phải tốc độ tại nhà bạn. Trước khi đăng ký, bạn vẫn nên:
+1. Hỏi nơi ở đã có cáp FPT chưa.
+2. Hỏi bạn bè cùng khu vực về độ ổn định buổi tối.
+3. Chơi thử game của mình ngay lúc nghiệm thu.
+
+Muốn xem số liệu đo tốc độ, đọc bài [FPT Telecom trong báo cáo nPerf 2026](tin-fpt-telecom-dan-dau-nperf-2026.html). Muốn so sánh gói, xem [các gói cho game thủ](./#game).
+
+**Nguồn:** [FPT được vinh danh tại Vietnam Game Award 2026](https://fpt.vn/tin-tuc/fpt-duoc-vinh-danh-nha-mang-duoc-yeu-thich-nhat-hai-nam-lien-tiep-tai-vietnam-game-award-2026-14389.html), fpt.vn, đăng ngày 08/05/2026. Ảnh: fpt.vn.

@@ -1,0 +1,137 @@
+/* Popup ưu đãi. Ba thẻ dùng chung giao diện với mục ưu đãi trên trang (css/offers.css). */
+.promo {
+  width: min(92vw, 440px);
+  max-width: none;
+  max-height: 94vh;
+  max-height: 94dvh;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 24px;
+  background: #f3f3f3;
+  outline: 0;
+  overflow: hidden auto;
+}
+
+.promo::backdrop {
+  background: rgba(15, 20, 30, .65);
+}
+
+.promo[open] {
+  animation: promo-in .28s ease-out;
+}
+
+.promo__head {
+  padding: 26px 60px 20px;
+  background: linear-gradient(180deg, #ffa91c, #ff8a14);
+  color: #14275c;
+  text-align: center;
+}
+
+.promo__head h2 {
+  margin: 0;
+  color: inherit;
+  font-size: clamp(18px, 5.8vw, 30px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+
+.promo__head p {
+  margin: 6px -44px 0;
+  color: inherit;
+  font-size: clamp(13px, 3.8vw, 15px);
+  font-weight: 500;
+  line-height: 1.45;
+  text-wrap: balance;
+}
+
+.promo .promo__body {
+  padding: 16px;
+}
+
+.promo__body .the {
+  margin-top: 0;
+}
+
+.promo__or {
+  margin: -6px 0;
+  color: var(--chu-phu);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+}
+.promo__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #28313d;
+  cursor: pointer;
+}
+
+.promo__close svg {
+  width: 18px;
+  height: 18px;
+}
+
+.promo a.promo__cta {
+  display: grid;
+  place-items: center;
+  min-height: 52px;
+  margin-top: 14px;
+  border-radius: 12px;
+  background: #f4831f;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.promo a.promo__cta:hover {
+  background: #e07212;
+}
+
+/* Màn hình thấp: thu gọn để thấy đủ ba ưu đãi và nút đăng ký. */
+@media (max-height: 640px) {
+  .promo__head { padding-block: 22px 12px; }
+  .promo .promo__body { padding: 12px; }
+  .promo .the { gap: 8px; }
+  .promo .the a { min-height: 88px; }
+  .promo a.promo__cta { min-height: 46px; margin-top: 10px; }
+}
+.promo :is(a, button):focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: -4px;
+  box-shadow: 0 0 0 3px #0046d5;
+}
+
+.promo .promo__close:focus-visible {
+  outline-color: #0046d5;
+  outline-offset: 2px;
+}
+
+/* Chừa chỗ cho thanh đầu trang khi cuộn tới form. */
+#dang-ky {
+  scroll-margin-top: 90px;
+}
+
+@keyframes promo-in {
+  from { opacity: 0; transform: scale(.94); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .promo[open] { animation: none; }
+}

@@ -1,0 +1,34 @@
+﻿Tiêu đề: FPT Play có những môn thể thao nào, chọn gói ra sao?
+Chuyên mục: Thể thao
+Ngày: 26/01/2026
+Tác giả:
+Mở đầu: Ngoài Ngoại hạng Anh, FPT Play còn có V.League, FA Cup, NBA, golf, võ thuật và eSports. Muốn xem Ngoại hạng Anh trực tiếp, bạn cần gói V.VIP hoặc combo tương ứng.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Những giải và môn được phát
+- **Bóng đá**: Ngoại hạng Anh, FA Cup, V.League, Shopee Cup.
+- **Bóng rổ**: NBA.
+- **Các môn khác**: golf, MMA, eSports.
+
+Danh sách giải thay đổi theo mùa và theo bản quyền từng năm. Trước khi đăng ký vì một giải cụ thể, hãy tìm tên giải trong ứng dụng.
+
+## Ba cách có Ngoại hạng Anh
+- **Combo Internet và truyền hình V.VIP**: hợp với nhà chưa có Internet FPT hoặc muốn gộp hóa đơn.
+- **Gói V.VIP 2**: không kèm Internet, xem Ngoại hạng Anh trên hai thiết bị.
+- **Gói V.VIP 1**: không kèm Internet, xem Ngoại hạng Anh trên một thiết bị.
+
+Giá gói lẻ thay đổi theo thời điểm, bạn xem trực tiếp trên FPT Play. Giá combo có [trên trang này](./#combo).
+
+## V.VIP 1 hay V.VIP 2?
+Ở một mình, xem một màn hình thì V.VIP 1 là đủ. Nhà có người xem TV, người xem điện thoại cùng giờ thì cần V.VIP 2 hoặc combo.
+
+## Tìm lịch thi đấu
+Mở FPT Play, vào mục Trực tiếp để xem các trận trong ngày và trong tuần. Đến giờ, bạn vào mục Thể thao và bấm "Xem ngay".
+
+Muốn biết thêm tiền thêm mỗi tháng của combo, đọc bài [combo có lợi hơn mua lẻ không](tin-combo-internet-truyen-hinh-fpt-co-loi-khong.html).
+
+**Nguồn:** [Kênh thể thao trên FPT Play](https://fpt.vn/tin-tuc/kenh-the-thao-tren-fpt-play-13806.html), fpt.vn, đăng ngày 26/01/2026. Ảnh: fpt.vn.

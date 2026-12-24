@@ -1,0 +1,41 @@
+﻿Tiêu đề: Lắp mạng FPT tháng 12: chọn giảm 30% cước hay 30.000 FGold?
+Chuyên mục: Khuyến mại
+Ngày: 02/12/2026
+Tác giả:
+Mở đầu: Khách đăng ký mới combo Internet và truyền hình được chọn một trong hai: giảm 30% cước ba tháng đầu, hoặc nhận 30.000 điểm FGold. Ưu đãi áp dụng đến hết 31/01/2027.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Đăng ký combo được gì?
+Ưu đãi nằm trong chương trình mừng 30 năm FPT Telecom, từ ngày 01/12/2026. Bạn chọn một trong hai:
+- Giảm 30% cước trong ba tháng đầu.
+- Nhận 30.000 điểm FGold để đổi quà trên ứng dụng Hi FPT.
+
+Khách đang dùng Internet FPT mà đăng ký thêm gói truyền hình V.VIP cũng được áp dụng.
+
+## Giảm 30% là bao nhiêu tiền?
+Theo giá Toàn quốc:
+- **Combo Giga V.VIP** 220.000đ còn 154.000đ/tháng, ba tháng bớt 198.000đ.
+- **Combo Sky V.VIP** 239.000đ còn 167.300đ/tháng, ba tháng bớt 215.100đ.
+
+Nếu bạn muốn trả ít tiền hơn ngay từ đầu, hãy chọn giảm cước. FGold hợp với người hay dùng voucher mua sắm, ăn uống.
+
+## Chỉ lắp Internet thì sao?
+Khách đăng ký mới gói Internet đủ điều kiện được tặng 30.000 FGold. Mức giảm 30% chỉ dành cho combo.
+
+## Quà theo cách trả cước
+- **Trả trước từ 3 tháng**: một camera trong nhà hoặc ngoài trời, kèm 12 tháng lưu hình trên Cloud.
+- **Trả sau từng tháng**: voucher 50.000đ.
+
+## Cơ hội trúng TV Samsung
+Khách đăng ký combo có gói V.VIP đủ điều kiện được tham gia quay số. Chương trình có 172 chiếc TV Samsung 4K 55 inch.
+
+## Hỏi trước khi ký
+Các ưu đãi không mặc định cộng dồn. Hãy nhờ nhân viên ghi rõ bạn được nhận gì, trừ vào hóa đơn nào và cần trả trước mấy tháng.
+
+Xem [giá combo tại khu vực của bạn](./#combo) hoặc [gửi đăng ký](./#dang-ky).
+
+**Nguồn:** [Khuyến mãi lắp mạng FPT tháng 12](https://fpt.vn/tin-tuc/khuyen-mai-lap-mang-fpt-thang-12-16054.html), fpt.vn, đăng ngày 02/12/2026. Ảnh: fpt.vn.

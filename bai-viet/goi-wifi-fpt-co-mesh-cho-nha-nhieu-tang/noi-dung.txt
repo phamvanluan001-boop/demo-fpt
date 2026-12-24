@@ -1,0 +1,46 @@
+﻿Tiêu đề: Nhà nhiều tầng sóng yếu: khi nào cần gói F1, F2 có Mesh?
+Chuyên mục: Viễn thông công nghệ
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Nếu mạng nhanh ở gần modem nhưng chậm ở tầng trên, bạn cần thêm điểm phát sóng, không phải gói tốc độ cao hơn. Gói F1 có thêm một Mesh, gói F2 có hai Mesh.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+---
+## Thử hai phút trước khi đổi gói
+1. Đứng cạnh modem, đo tốc độ trên điện thoại.
+2. Lên phòng hay bị yếu, đo lại bằng cùng chiếc điện thoại đó.
+
+Nếu cả hai chỗ đều chậm, vấn đề có thể ở đường truyền hoặc gói cước. Nếu chỉ phòng xa bị chậm, sóng đã yếu đi vì khoảng cách, tường và sàn bê tông. Lúc này Mesh mới giúp được.
+
+## Mesh làm gì?
+Mesh là bộ phát sóng đặt thêm, nhận mạng từ modem rồi phát tiếp cho khu vực xung quanh. Khi bạn đi từ tầng này sang tầng khác, điện thoại có thể chuyển sang điểm phát gần hơn mà vẫn dùng một tên WiFi.
+
+## F1 và F2 khác nhau ở số Mesh
+Tốc độ gói không đổi, chỉ thêm thiết bị. Giá Toàn quốc mỗi tháng:
+- **Giga F1**: một Mesh, 205.000đ, hơn Giga 10.000đ.
+- **Sky F1**: một Mesh, 210.000đ, hơn Sky 15.000đ.
+- **Sky F2**: hai Mesh, 230.000đ, hơn Sky 35.000đ.
+- **Meta F1**: một Mesh, 315.000đ, hơn Meta 20.000đ.
+- **SpeedX1 F1**: một Access Point WiFi 7, 380.000đ, hơn SpeedX1 30.000đ.
+
+Đây là giá trên trang ngày 24/12/2026, đã gồm VAT, chưa gồm phí hòa mạng. Hà Nội và TP.HCM có giá riêng.
+
+## Nhà tôi cần mấy Mesh?
+Bạn có thể ước lượng ban đầu như sau, rồi nhờ kỹ thuật viên kiểm tra lại tại nhà:
+- **Căn hộ một tầng, ít tường**: chưa cần Mesh, hãy thử đổi chỗ modem trước.
+- **Nhà hai, ba tầng**: một Mesh ở tầng giữa hoặc tầng trên.
+- **Nhà bốn tầng trở lên hoặc nhà ống dài**: hỏi gói có hai Mesh.
+
+## Đặt Mesh ở đâu?
+Đừng đặt Mesh ngay trong góc mất sóng. Nó cần nhận được tín hiệu tốt từ modem thì mới phát lại tốt. Vị trí hợp lý là khoảng giữa modem và nơi sóng yếu, gần cầu thang và không bị tủ che.
+
+Nếu nhà có sẵn dây mạng giữa các tầng, hãy hỏi kỹ thuật viên về việc nối Mesh bằng dây. Cách này thường ổn định hơn nối qua sóng.
+
+## Khi nào không nên thêm tiền?
+Nếu modem đang nằm trong tủ hoặc sát sàn, hãy [chuyển modem sang chỗ thoáng](tin-dat-modem-wifi-o-dau.html) rồi đo lại. Có nhà chỉ cần bước này là đủ.
+
+Xem [các gói F1, F2](./#net) theo giá khu vực của bạn, hoặc [gửi đăng ký](./#dang-ky) và ghi số tầng để được tư vấn.
+
+Ảnh: fpt.vn.

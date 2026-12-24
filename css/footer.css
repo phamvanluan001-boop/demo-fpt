@@ -1,0 +1,208 @@
+/* Chân trang, dùng chung cho trang chủ, trang tin và bài viết. */
+.site-footer {
+  background: #14275c;
+  color: #d3dcf3;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.site-footer__inner,
+.site-footer__phap-ly {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  column-gap: 72px;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.site-footer__inner {
+  row-gap: 56px;
+  padding-top: 72px;
+  padding-bottom: 64px;
+}
+
+.site-footer p,
+.site-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer li {
+  margin: 0;
+}
+
+.site-footer a {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, .45);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.site-footer a:hover {
+  text-decoration-color: currentColor;
+}
+
+.site-footer a:focus-visible {
+  border-radius: 4px;
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+.site-footer__logo {
+  display: block;
+  width: fit-content;
+}
+
+/* Logo một màu trắng để đọc rõ trên nền xanh đậm. */
+.site-footer__logo img {
+  display: block;
+  width: 133px;
+  height: 44px;
+  filter: brightness(0) invert(1);
+}
+
+.site-footer .site-footer__title {
+  margin: 0;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0;
+  text-align: left;
+  text-transform: none;
+  text-wrap: balance;
+}
+
+.site-footer__lien-he .site-footer__title {
+  max-width: 25em;
+  margin-top: 24px;
+}
+
+/* Số tư vấn là điểm nhấn duy nhất của chân trang. */
+.site-footer__goi {
+  margin-top: 32px !important;
+}
+
+.site-footer__goi span {
+  display: block;
+}
+
+.site-footer .site-footer__goi a {
+  display: inline-block;
+  color: #ff9b45;
+  font-size: clamp(40px, 5vw, 60px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -.02em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-footer .site-footer__goi a:hover {
+  color: #ffb574;
+}
+
+.site-footer__kenh {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 40px;
+  margin-top: 16px !important;
+}
+
+.site-footer__thanh-toan {
+  padding-top: 68px;
+}
+
+.site-footer__thanh-toan p {
+  margin-top: 16px;
+}
+
+.site-footer__luu-y {
+  color: #fff;
+  font-weight: 600;
+}
+
+.site-footer__dia-chi {
+  display: grid;
+  grid-column: 1 / -1;
+  /* Cột thứ ba thẳng hàng với cột thanh toán phía trên. */
+  grid-template-columns: repeat(2, calc((100% - 72px) * 7 / 24)) minmax(0, 1fr);
+}
+
+.site-footer__dia-chi li {
+  padding-right: 32px;
+  text-wrap: balance;
+}
+
+.site-footer__dia-chi li:last-child {
+  padding: 0 0 0 72px;
+}
+
+.site-footer__bottom {
+  padding: 28px 0 32px;
+  background: #0f1e49;
+  color: #b9c5e4;
+  font-size: 14px;
+}
+
+.site-footer__phap-ly p {
+  text-wrap: balance;
+}
+
+.site-footer__phap-ly p + p {
+  margin-top: 6px;
+}
+
+@media (max-width: 849px) {
+  .site-footer__inner,
+  .site-footer__phap-ly {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site-footer__inner {
+    row-gap: 40px;
+    padding-top: 48px;
+    padding-bottom: 44px;
+  }
+
+  .site-footer__goi {
+    margin-top: 28px !important;
+  }
+
+  .site-footer__kenh {
+    display: grid;
+    gap: 0;
+    margin-top: 8px !important;
+  }
+
+  .site-footer__kenh a,
+  .site-footer__phap-ly a {
+    display: inline-block;
+    padding: 9px 0;
+  }
+
+  .site-footer__thanh-toan {
+    padding-top: 0;
+  }
+
+  .site-footer__dia-chi {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .site-footer__dia-chi li,
+  .site-footer__dia-chi li:last-child {
+    padding: 0;
+  }
+
+  /* Chừa bên phải cho nút Zalo và gọi điện. */
+  .site-footer__phap-ly {
+    row-gap: 18px;
+    padding-right: 84px;
+  }
+}

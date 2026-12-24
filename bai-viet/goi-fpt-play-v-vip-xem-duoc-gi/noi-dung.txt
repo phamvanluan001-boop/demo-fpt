@@ -1,0 +1,52 @@
+﻿Tiêu đề: Gói FPT Play V.VIP xem được những gì?
+Chuyên mục: Giải trí
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: V.VIP có trọn 380 trận Ngoại hạng Anh mùa 2026/27, FA Cup, V.League, kho phim và hơn 100 kênh truyền hình. Khi lấy theo combo Internet, giá từ 220.000đ/tháng.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Thể thao
+- **Ngoại hạng Anh 2026/27**: đủ 380 trận. Trang combo của FPT ghi chất lượng 4K.
+- **FA Cup 2026/27**.
+- **V.League 1 mùa 2026/27**.
+- **Các môn khác**: bóng rổ VBA, võ thuật UFC.
+
+Bản quyền thay đổi theo mùa. Nếu bạn đăng ký vì một giải cụ thể, hãy tìm tên giải trong ứng dụng FPT Play trước. Bài [các môn thể thao trên FPT Play](tin-kenh-the-thao-tren-fpt-play.html) có thêm chi tiết.
+
+## Phim và truyền hình
+Kho phim có phim Hollywood, Việt Nam, Hàn Quốc, Trung Quốc và Thái Lan. Phần truyền hình có các kênh trong nước và quốc tế.
+
+Chưa biết xem gì, bạn có thể bắt đầu từ [phim gia đình cho cuối tuần](tin-phim-gia-dinh-hay-xem-cuoi-tuan.html) hoặc [phim luật Hàn Quốc](tin-phim-luat-han-quoc-tren-fpt-play.html).
+
+## Xem được trên mấy thiết bị?
+- Ngoại hạng Anh và FA Cup: 2 thiết bị cùng lúc.
+- Nội dung khác: 5 thiết bị cùng lúc.
+
+Ví dụ bố xem bóng đá trên TV, con xem cùng trận trên điện thoại là đã đủ 2 thiết bị. Người thứ ba vẫn xem phim được.
+
+Bạn dùng được trên Smart TV, điện thoại, máy tính bảng và máy tính.
+
+## Combo nào cũng có V.VIP như nhau?
+Phần nội dung của ba combo dưới đây giống nhau. Tiền chênh nằm ở tốc độ Internet:
+- **Combo Giga V.VIP**: 220.000đ/tháng, 300Mbps cả hai chiều.
+- **Combo Sky V.VIP**: 239.000đ/tháng, tải xuống 1Gbps, tải lên 300Mbps.
+- **Combo Meta V.VIP**: 339.000đ/tháng, 1Gbps cả hai chiều.
+
+Đây là giá Toàn quốc, đã gồm VAT, chưa gồm phí hòa mạng. Nếu chỉ cần xem phim và bóng đá, bạn không phải lên Meta để có thêm nội dung.
+
+## Muốn xem 4K cần gì?
+TV phải có màn hình 4K, và nội dung phải được phát ở 4K. Không phải phim hay kênh nào cũng có bản 4K. Cách chuẩn bị mạng và TV có trong bài [xem bóng đá trên TV mượt hơn](tin-xem-bong-da-tren-tv-can-mang-va-thiet-bi-gi.html).
+
+## Khi nào chưa cần V.VIP?
+- Bạn không xem Ngoại hạng Anh và ít mở TV.
+- Phim hoặc giải đấu bạn thích không có trên FPT Play.
+
+Lúc đó, gói Internet riêng là đủ. Bài [combo có lợi hơn mua lẻ không](tin-combo-internet-truyen-hinh-fpt-co-loi-khong.html) giúp bạn tính phần chênh lệch.
+
+Xem [các combo tại khu vực của bạn](./#combo) hoặc [gửi đăng ký](./#dang-ky).
+
+**Nguồn:** [Combo Sky V.VIP](https://fpt.vn/internet/combo-internet-sky-vvip-lite) và [Truyền hình FPT Play](https://fpt.vn/truyen-hinh-fpt-play), fpt.vn, xem ngày 24/12/2026. Giá cước theo bảng giá của trang. Ảnh: fpt.vn.

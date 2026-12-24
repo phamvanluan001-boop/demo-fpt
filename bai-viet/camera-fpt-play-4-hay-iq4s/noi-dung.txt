@@ -1,0 +1,60 @@
+﻿Tiêu đề: Camera Play 4 hay IQ4S: chọn loại nào cho trong nhà, ngoài trời?
+Chuyên mục: Camera
+Ngày: 24/12/2026
+Tác giả:
+Mở đầu: Hai camera cùng giá 400.000đ và cùng độ phân giải 3MP. Play 4 xoay được, hợp để trong nhà. IQ4S chống nước, nhìn đêm xa hơn, hợp để ngoài trời.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+---
+## So sánh nhanh
+**Camera FPT Play 4**
+- Dùng trong nhà.
+- Xoay ngang 315 độ, bao quát cả phòng.
+- Nhìn đêm trong khoảng 10m.
+- Nói chuyện hai chiều qua điện thoại.
+- AI phát hiện người và gửi cảnh báo.
+
+**Camera FPT IQ4S**
+- Dùng ngoài trời, chống bụi và nước chuẩn IP67.
+- Nhìn đêm đến 30m.
+- Nói chuyện hai chiều, có đèn rọi và còi hú.
+- AI phát hiện người và gửi cảnh báo.
+
+Giá trên trang ngày 24/12/2026 là 400.000đ mỗi camera.
+
+## Chọn Play 4 cho phòng khách, phòng trẻ
+Camera xoay giúp bạn nhìn nhiều góc chỉ với một thiết bị. Loa và micro tiện để gọi con, nói chuyện với ông bà hoặc nhắc người giao hàng để đồ ở đâu.
+
+Play 4 dùng WiFi băng tần 2.4GHz. Nếu modem tách riêng tên WiFi 2.4GHz và 5GHz, bạn chọn tên 2.4GHz khi cài đặt.
+
+## Chọn IQ4S cho cổng, sân, chỗ để xe
+Chuẩn IP67 nghĩa là thiết bị kín bụi và chịu được ngâm nước ngắn trong điều kiện thử nghiệm. Mưa bình thường không phải vấn đề, nhưng bạn vẫn nên gắn dưới mái che và bọc kín đầu nối dây.
+
+Tầm nhìn đêm 30m là mức tối đa. Để nhận ra mặt người, hãy gắn camera gần lối đi hơn.
+
+## Lắp ba camera thì xem combo
+Combo 3 camera giá 999.000đ, rẻ hơn mua lẻ ba chiếc 201.000đ. Trang có ba loại:
+- Toàn bộ trong nhà.
+- Toàn bộ ngoài trời.
+- Kết hợp trong nhà và ngoài trời. Khi đặt, hãy xác nhận số lượng từng loại.
+
+Các camera trong combo quản lý chung trên ứng dụng FPT Life.
+
+## Mạng trong nhà có đủ không?
+Camera gửi hình lên mạng nên cần tốc độ tải lên ổn định. Các gói Internet trên trang đều có tốc độ tải lên từ 300Mbps, đủ cho vài camera gia đình. Điều quan trọng hơn là chỗ gắn camera phải có sóng WiFi tốt.
+
+Trước khi khoan, hãy cầm điện thoại đứng đúng vị trí đó và mở thử một video. Nếu video bị khựng, bạn cần thêm Mesh hoặc đổi chỗ.
+
+## Hỏi trước khi mua
+- Hình lưu trên Cloud mấy ngày? Trên fpt.vn, gói 7 ngày giá 35.000đ/tháng và gói 15 ngày giá 50.000đ/tháng cho một camera.
+- Camera có lưu được trên thẻ nhớ không, dung lượng tối đa bao nhiêu?
+- Giá đã gồm công lắp và dây nguồn chưa?
+- Bảo hành bao lâu, đổi mới hay sửa?
+
+Bạn nên đọc thêm bài [lắp camera ở đâu mà vẫn tôn trọng riêng tư](tin-vi-tri-lap-camera-gia-dinh.html).
+
+Xem [các camera trên trang](./#ftm-group-43) hoặc [gửi đăng ký](./#dang-ky) để được tư vấn vị trí lắp.
+
+**Tham khảo:** [thông số Play 4, IQ4S](https://fpt.vn/tin-tuc/camera-phong-ngu-16283.html) và [giá Cloud](https://fpt.vn/tin-tuc/camera-bi-hack-16217.html), fpt.vn, tháng 12/2026. Ảnh: fpt.vn.

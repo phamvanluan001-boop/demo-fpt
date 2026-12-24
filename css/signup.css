@@ -1,0 +1,306 @@
+/* Khối đăng ký dưới banner. Đổi bố cục theo bề rộng của chính khối (container query). */
+.fpt-dk {
+  --chu: #14275c;
+  --chu-phu: #3b4a6b;
+  --xanh: #1f4fd8;
+  --cam: #f4831f; /* cùng màu nút trên thẻ gói cước và popup */
+
+  position: relative;
+  z-index: 1; /* nằm trên dải kính mờ của banner */
+  container-type: inline-size;
+  padding: 12px 6px 0;
+  color: var(--chu);
+  text-align: center;
+}
+
+.fpt-dk *,
+.fpt-dk *::before,
+.fpt-dk *::after {
+  box-sizing: border-box;
+}
+
+.fpt-dk :is(h1, p) {
+  display: block;
+  margin: 0;
+  padding: 0;
+  color: inherit;
+}
+
+.fpt-dk .khung {
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.fpt-dk .chi-pc {
+  display: none;
+}
+
+.fpt-dk h1 {
+  font-size: clamp(21px, 6.1cqw, 27px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+
+.fpt-dk .mo-ta {
+  margin-top: 2px;
+  font-size: clamp(13px, 3.5cqw, 14px);
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--chu-phu);
+}
+
+.fpt-dk .mo-ta strong {
+  color: var(--chu);
+  white-space: nowrap;
+}
+
+/* Nút: xóa kiểu mặc định của trang */
+.fpt-dk button {
+  min-height: 0;
+  margin: 0;
+  font-family: inherit;
+  letter-spacing: normal;
+  cursor: pointer;
+}
+
+.fpt-dk button[aria-busy="true"] {
+  opacity: .7;
+}
+
+/* ---------- Điện thoại: 2 nút ---------- */
+.fpt-dk .hai-nut {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 290px;
+  margin: 12px auto 0;
+}
+
+.fpt-dk .hai-nut button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 8px;
+  border: 1.5px solid var(--chu);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--chu);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.fpt-dk .hai-nut button.chinh {
+  border-color: var(--cam);
+  background: var(--cam);
+  color: #fff;
+}
+
+.fpt-dk .hai-nut button:active {
+  opacity: .85;
+}
+
+/* ---------- Ô chọn khu vực ---------- */
+.fpt-dk .o-chon {
+  position: relative;
+  display: inline-block;
+  min-width: 0;
+}
+
+.fpt-dk .o-chon svg {
+  position: absolute;
+  pointer-events: none;
+}
+
+.fpt-dk .o-chon button {
+  overflow: hidden;
+  max-width: 100%;
+  border: 0;
+  background: transparent;
+  font-weight: 700;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fpt-dk .khu-vuc-m {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 0;
+}
+
+.fpt-dk .khu-vuc-m .nhan {
+  flex: none;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+  color: var(--chu-phu);
+}
+
+.fpt-dk .khu-vuc-m .o-chon button {
+  height: 44px;
+  padding: 0 22px 0 0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--xanh);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.fpt-dk .khu-vuc-m svg {
+  top: 15px;
+  right: 0;
+  width: 16px;
+  height: 16px;
+}
+
+/* ---------- Máy tính: thanh chọn khu vực ---------- */
+@container (min-width: 800px) {
+  .fpt-dk .khung { max-width: 800px; padding: 14px 0 20px; }
+  .fpt-dk .chi-mobile { display: none; }
+  .fpt-dk .chi-pc { display: block; }
+  .fpt-dk h1 { font-size: 43px; line-height: 1.15; }
+  .fpt-dk .mo-ta { margin-top: 6px; font-size: 16px; line-height: 24px; }
+}
+
+.fpt-dk .thanh {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 9px;
+  border: 2px solid var(--xanh);
+  border-radius: 18px;
+  background: #fff;
+  text-align: left;
+}
+
+.fpt-dk .thanh .o-chon {
+  flex: 1 1 224px;
+  border-radius: 12px;
+  background: #edf2ff;
+}
+
+.fpt-dk .thanh .nhan {
+  position: absolute;
+  top: 9px;
+  left: 16px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--chu-phu);
+  pointer-events: none;
+}
+
+.fpt-dk .thanh .o-chon button {
+  display: block;
+  width: 100%;
+  height: 62px;
+  padding: 27px 40px 5px 16px;
+  border-radius: 12px;
+  font-size: 17px;
+  line-height: 30px;
+  color: var(--chu);
+}
+
+.fpt-dk .thanh .o-chon button:hover {
+  background: #e2eaff;
+}
+
+.fpt-dk .thanh svg {
+  top: 23px;
+  right: 15px;
+  width: 16px;
+  height: 16px;
+}
+
+.fpt-dk .gia {
+  flex: 1 1 176px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+  padding: 0 16px;
+}
+
+.fpt-dk .gia span {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--chu-phu);
+}
+
+.fpt-dk .gia p {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 26px;
+}
+
+.fpt-dk .gia strong {
+  font-size: 23px;
+  letter-spacing: -.02em;
+}
+
+.fpt-dk .nut-pc {
+  flex: 1 1 192px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--cam);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  transition: background-color .15s;
+}
+
+.fpt-dk .nut-pc:hover {
+  background: #e07212;
+}
+
+.fpt-dk .hang-goi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.fpt-dk .hang-goi p {
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--chu-phu);
+}
+
+.fpt-dk .hang-goi strong {
+  color: var(--chu);
+}
+
+.fpt-dk .hang-goi button {
+  height: 40px;
+  padding: 0 18px;
+  border: 1.5px solid var(--chu);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--chu);
+  font-size: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background-color .15s, color .15s;
+}
+
+.fpt-dk .hang-goi button:hover {
+  background: var(--chu);
+  color: #fff;
+}
+
+.fpt-dk button:focus-visible {
+  outline: 3px solid var(--xanh);
+  outline-offset: 3px;
+}

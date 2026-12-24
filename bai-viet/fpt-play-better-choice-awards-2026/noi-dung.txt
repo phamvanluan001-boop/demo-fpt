@@ -1,0 +1,31 @@
+﻿Tiêu đề: FPT Play được vinh danh tại Giải thưởng Better Choice Awards 2026
+Chuyên mục: Giải trí
+Ngày: 05/10/2026
+Tác giả:
+Mở đầu: Tối 04/10/2026 tại Hà Nội, FPT Play có tên trong Top 5 Giải pháp đổi mới sáng tạo phục vụ người dùng. Giải ghi nhận giao diện mới và cách xem kết hợp TV với điện thoại.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Giải thưởng này là gì?
+Better Choice Awards tôn vinh sản phẩm và giải pháp công nghệ có ích cho người tiêu dùng. Năm 2026 là mùa thứ tư. Hạng mục của FPT Play thuộc nhóm Innovative Choice Awards.
+
+## Những thay đổi người xem thấy được
+- **Interactive Control**: dùng điện thoại điều khiển trận đấu đang xem trên Smart TV.
+- **Xem song song**: TV chiếu nội dung, điện thoại hiện thông tin và trò chuyện.
+- **Host-Led Chat**: tạo chủ đề trò chuyện và mời bạn bè vào xem cùng.
+- **Filtering**: lọc luồng bình luận cho đỡ rối.
+
+Các tính năng đi cùng giao diện mới trên website và ứng dụng iOS, Android.
+
+## FPT Play có gì để xem?
+Theo FPT, nền tảng phục vụ hơn 35 triệu người dùng, có gần 120 kênh trong và ngoài nước. Mảng thể thao có Ngoại hạng Anh, V.League, UFC, NBA. Mảng eSports có LPL và Đấu Trường Danh Vọng.
+
+## Dùng thử tính năng mới
+Cập nhật ứng dụng FPT Play trên cả TV và điện thoại. Sau đó đăng nhập cùng một tài khoản và mở một trận đấu trực tiếp.
+
+Bạn chưa dùng FPT Play? Xem [combo Internet và truyền hình có lợi không](tin-combo-internet-truyen-hinh-fpt-co-loi-khong.html).
+
+**Nguồn:** [FPT Play được vinh danh tại Better Choice Awards 2026](https://fpt.vn/tin-tuc/fpt-play-duoc-vinh-danh-tai-giai-thuong-better-choice-awards-2026-15436.html), tác giả Mai Anh, fpt.vn, đăng ngày 05/10/2026. Ảnh: fpt.vn.

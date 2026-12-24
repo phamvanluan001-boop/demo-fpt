@@ -1,0 +1,33 @@
+﻿Tiêu đề: V.League 2 và Cúp Quốc gia 2026/27: thể thức, tiền thưởng, nơi xem
+Chuyên mục: Thể thao
+Ngày: 16/09/2026
+Tác giả:
+Mở đầu: Hai giải có nhà tài trợ chính mới là Sacombank. FPT Play phát trực tiếp toàn bộ các trận, mùa thứ năm liên tiếp là đối tác truyền hình.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## V.League 2: 14 đội, 182 trận
+Giải bắt đầu ngày 11/9/2026 và kết thúc ngày 16/5/2027. 14 đội đá vòng tròn hai lượt qua 26 vòng, nhiều hơn mùa trước hai đội.
+
+- Hai đội đứng đầu lên V.League 1 mùa 2027/28.
+- Hai đội cuối bảng xuống hạng Nhì.
+- Đội vô địch nhận 2 tỷ đồng, đội nhì 1 tỷ đồng, đội ba 500 triệu đồng.
+
+## Cúp Quốc gia: 29 trận
+Giải bắt đầu từ ngày 18/9/2026, có 14 đội V.League 1 và 13 đội V.League 2. Các vòng đầu đến tứ kết đá một trận. Bán kết và chung kết đá hai lượt đi, về. Đội vô địch nhận 2 tỷ đồng.
+
+## Xem ở đâu?
+Bạn xem trên ứng dụng FPT Play cho Smart TV, điện thoại, máy tính, FPT Play Box hoặc trên trang web. Mỗi trận có từ 6 đến 8 máy quay.
+
+## Tính năng mới khi xem
+- **Sport Zone**: tỷ số, bảng xếp hạng và lịch đấu theo thời gian thực.
+- **Interactive Control**: tua lại pha bóng trên điện thoại.
+- **Companion Mode**: xem trận trên TV, xem thống kê trên điện thoại.
+- **Host-Led Chat**: tạo phòng trò chuyện và mời bạn bè.
+
+Lễ ký kết tài trợ diễn ra sáng 16/9/2026 tại FPT Tower, có sự chứng kiến của VFF và VPF.
+
+**Nguồn:** [FPT Play và SACOMBANK ký kết thỏa thuận tài trợ](https://fpt.vn/tin-tuc/fpt-play-va-sacombank-ky-ket-thoa-thuan-tai-tro-giai-vleague-2-va-cup-quoc-gia-15292.html), fpt.vn, đăng ngày 16/09/2026. Ảnh: fpt.vn.

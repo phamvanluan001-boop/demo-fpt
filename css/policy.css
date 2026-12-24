@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  background: #f4f4f5;
+  color: #28313d;
+  font: 17px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.policy {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.policy a {
+  color: #b34d00;
+}
+
+.policy h1 {
+  margin: 24px 0 8px;
+  font-size: 32px;
+  line-height: 1.25;
+}
+
+.policy h2 {
+  margin: 36px 0 8px;
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+.policy p,
+.policy ul {
+  margin: 0 0 14px;
+}
+
+.policy ul {
+  padding-left: 22px;
+}
+
+.policy li {
+  margin-bottom: 6px;
+}
+
+.todo {
+  padding: 0 4px;
+  border-radius: 3px;
+  background: #ffe58a;
+  color: #3d2f00;
+}

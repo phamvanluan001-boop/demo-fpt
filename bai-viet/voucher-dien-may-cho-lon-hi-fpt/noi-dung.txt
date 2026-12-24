@@ -1,0 +1,34 @@
+﻿Tiêu đề: Khách FPT được giảm thêm 200.000đ tại Điện Máy Chợ Lớn
+Chuyên mục: Khách hàng thân thiết
+Ngày: 13/11/2026
+Tác giả:
+Mở đầu: Voucher trên Hi FPT giảm 200.000đ cho một sản phẩm từ 3.900.000đ khi mua trực tiếp tại siêu thị Điện Máy Chợ Lớn.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Điều kiện dùng
+- Sản phẩm có giá từ 3.900.000đ.
+- Thuộc nhóm giá X, Y, A, B, C hoặc D, ghi trên bảng giá sản phẩm.
+- Mua trực tiếp tại siêu thị.
+
+Mỗi khách tham gia một lần. Mỗi mã dùng cho một sản phẩm, không đổi thành tiền và không trả lại nếu bạn hoàn hoặc hủy đơn.
+
+## Dùng chung được với gì?
+**Được**: giảm giá thẻ thành viên, ưu đãi tháng sinh nhật, trả góp 0% qua thẻ ngân hàng nếu đủ điều kiện.
+
+**Không được**: ưu đãi giảm giá qua thẻ ngân hàng và các voucher khác.
+
+Nếu thẻ ngân hàng của bạn giảm hơn 200.000đ, hãy dùng thẻ và giữ lại voucher.
+
+## Các bước
+1. Mở Hi FPT, vào mục Ưu đãi, tìm Điện Máy Chợ Lớn.
+2. Nhận hoặc đổi voucher, xem số FGold cần dùng trong ứng dụng.
+3. Vào "Quà của tôi", bấm "Xem/Sao chép" để lấy mã.
+4. Đưa mã cho nhân viên và kiểm tra khoản giảm trước khi trả tiền.
+
+Trước khi đổi điểm, hãy nhờ nhân viên xem sản phẩm có thuộc nhóm áp dụng không. Bạn có thể gọi 1900 2628, từ 8h30 đến 21h. Bài gốc không ghi ngày kết thúc chương trình.
+
+**Nguồn:** [Giảm thêm 200K tại Điện Máy Chợ Lớn cùng Hi FPT](https://fpt.vn/tin-tuc/giam-them-200k-khi-mua-sam-tai-dien-may-cho-lon-cung-hi-fpt-15877.html), fpt.vn, đăng ngày 13/11/2026. Ảnh: fpt.vn.
