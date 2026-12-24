@@ -171,10 +171,19 @@ function Cap-NhatTrang($ChuyenMuc) {
   $bai = @($bai | Sort-Object @{ e = { $_.ngay }; Descending = $true }, @{ e = { $_.ma } })
   $mau = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'mau-bai-viet.html')) -replace "`r`n", "`n"
   $doi = @()
+  # Địa chỉ trang lấy từ thẻ og:url của trang chủ, để ảnh hiện khi chia sẻ link.
+  $diaChi = [regex]::Match([IO.File]::ReadAllText((Join-Path $Goc 'index.html')), 'property="og:url" content="([^"]+)"').Groups[1].Value
 
   foreach ($b in $bai) {
     $theDau = if ($b.moDau) { '  <meta name="description" content="' + (Ma-Html ($b.moDau -replace '\*\*', '')) + "`"/>`n" } else { '' }
     if ($b.nhap -or $b.trong) { $theDau += "  <meta name=`"robots`" content=`"noindex`"/>`n" }
+    if ($diaChi) {
+      $the = [ordered]@{ 'og:type' = 'article'; 'og:locale' = 'vi_VN'; 'og:site_name' = 'WiFi FPT'; 'og:title' = Ma-Html $b.tieuDe }
+      if ($b.moDau) { $the['og:description'] = Ma-Html ($b.moDau -replace '\*\*', '') }
+      $the['og:url'] = $diaChi + $b.file; $the['og:image'] = $diaChi + $b.anh.src; $the['og:image:width'] = $b.anh.w; $the['og:image:height'] = $b.anh.h
+      foreach ($k in $the.Keys) { $theDau += "  <meta property=`"$k`" content=`"$($the[$k])`"/>`n" }
+      $theDau += "  <meta name=`"twitter:card`" content=`"summary_large_image`"/>`n"
+    }
     $thay = @{
       NGUON = "$NhanDien bai-viet/$($b.ma)/noi-dung.txt. Đừng sửa file này: sửa noi-dung.txt rồi chạy tao-bai-viet.cmd."
       TIEU_DE = Ma-Html $b.tieuDe

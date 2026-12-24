@@ -94,3 +94,7 @@ Trang không dùng cookie. Khu vực khách chọn được nhớ trong thẻ tr
 Tìm `class="todo"` trong `chinh-sach-bao-mat.html`, thay các chỗ `[...]` bằng thông tin thật rồi bỏ thẻ `<mark>`.
 
 Bản demo đang chặn Google. Khi chạy chính thức, xóa dòng `<meta name="robots" content="noindex, nofollow"/>` trong `index.html`, `tin-tuc.html`, `chinh-sach-bao-mat.html` và `cong-cu/mau-bai-viet.html`, rồi chạy lại `tao-bai-viet.cmd` để cập nhật các bài viết.
+
+## Ảnh khi chia sẻ link
+
+Trang chủ dùng `assets/images/chia-se-trang-chu.jpg` (1200x630, theo chương trình đến 31/01/2027). Mỗi bài viết dùng ảnh chính của bài. Khi đổi tên miền, thay địa chỉ trong các thẻ `og:url`, `og:image` ở `index.html`, `tin-tuc.html`, `chinh-sach-bao-mat.html`, rồi chạy lại `tao-bai-viet.cmd` để cập nhật các bài viết.
