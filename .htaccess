@@ -29,7 +29,7 @@ AddDefaultCharset utf-8
   RewriteRule ^([\w-]+)$ $1.html [L]
 </IfModule>
 
-<FilesMatch "(\.(md|ps1|cmd|gs)|^noi-dung\.txt|^HUONG-DAN\.txt|^_headers|^\.ftp-deploy-sync-state\.json)$">
+<FilesMatch "(\.(md|ps1|cmd|gs)|^noi-dung\.txt|^HUONG-DAN\.txt|^_headers|^\.ftp-deploy-.*\.json)$">
   Require all denied
 </FilesMatch>
 
@@ -39,6 +39,12 @@ AddDefaultCharset utf-8
 </IfModule>
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript text/javascript application/json image/svg+xml application/xml text/xml
+</IfModule>
+# Trang HTML: luôn hỏi lại máy chủ, để khách thấy bản mới ngay. CSS, JS có mã phiên bản nên giữ lâu được.
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
 </IfModule>
 <IfModule mod_expires.c>
   ExpiresActive On

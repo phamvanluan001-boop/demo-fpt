@@ -62,4 +62,27 @@ if ($loi.Count) {
   $loi | Select-Object -First 50 | ForEach-Object { Write-Host "  $_" }
   exit 1
 }
-Write-Host "ĐẠT: $($co.Count) tệp sẵn sàng đưa lên web."
+
+# Gắn mã phiên bản theo nội dung (css/forms.css?v=1a2b3c4d). Hosting cho trình duyệt giữ CSS 7 ngày,
+# nên thiếu mã này thì khách cũ thấy trang mới với giao diện cũ. Chỉ sửa trong bản đóng gói.
+$sha = [Security.Cryptography.SHA256]::Create()
+$Latin = [Text.Encoding]::GetEncoding(28591) # đọc, ghi từng byte để giữ nguyên chữ tiếng Việt
+$ma = @{}
+function Gan-Ma([string]$Ten) {
+  if (-not $co.Contains($Ten)) { return $Ten }
+  if (-not $ma.ContainsKey($Ten)) {
+    $ma[$Ten] = [BitConverter]::ToString($sha.ComputeHash([IO.File]::ReadAllBytes((Join-Path $Ra $Ten)))).Replace('-', '').Substring(0, 8).ToLower()
+  }
+  "${Ten}?v=$($ma[$Ten])"
+}
+function Sua-DuongDan([string]$Ten, [string]$Mau) {
+  $duong = Join-Path $Ra $Ten
+  $chu = $Latin.GetString([IO.File]::ReadAllBytes($duong))
+  $moi = [regex]::Replace($chu, $Mau, { param($m) $m.Groups[1].Value + (Gan-Ma $m.Groups[2].Value) + $m.Groups[3].Value })
+  if ($moi -cne $chu) { [IO.File]::WriteAllBytes($duong, $Latin.GetBytes($moi)) }
+}
+# runtime.js chứa địa chỉ các tệp tải sau, nên sửa trước khi tính mã của chính nó.
+Sua-DuongDan 'js/config/runtime.js' '(")((?:css|js)/[^"?]+\.(?:css|js))(")'
+foreach ($ten in $co) { if ($ten -match '\.html$') { Sua-DuongDan $ten '(\s(?:href|src)="/?)((?:css|js)/[^"?]+\.(?:css|js))(")' } }
+
+Write-Host "ĐẠT: $($co.Count) tệp sẵn sàng đưa lên web, $($ma.Count) tệp CSS/JS có mã phiên bản."

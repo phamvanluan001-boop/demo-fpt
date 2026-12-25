@@ -157,6 +157,7 @@ Mỗi lần Push lên nhánh `main`, GitHub chạy `.github/workflows/dua-len-we
 - Chạy thử hoặc chạy tay: tab Actions, "Đưa lên fptservice.vn", Run workflow. Ô "Chỉ chạy thử" đang chọn thì không chép gì.
 - Bật tự động: Settings, Secrets and variables, Actions, tab Variables, thêm biến `TU_DONG` với giá trị `co`. Xóa biến này để tắt.
 - Muốn bấm duyệt trước khi lên web: trong môi trường `web-that`, bật Required reviewers.
+- Khi đóng gói, tệp CSS và JS tự được gắn mã phiên bản (`?v=...`), nên khách cũ thấy ngay giao diện mới. Không cần tự thêm mã vào HTML.
 - Đừng sửa tệp trực tiếp trên hosting, lần cập nhật sau có thể ghi đè. Thêm thư mục mới cho web thì thêm tên vào `ThuMuc` trong `cong-cu/dong-goi.ps1`.
 
 ## Google Search
