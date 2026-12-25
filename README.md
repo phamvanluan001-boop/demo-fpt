@@ -19,13 +19,16 @@ css/
   page.css               Style riêng cho từng khối trên trang
   header.css             Thanh header của trang chủ và trang tin (ô vị trí, nút đăng ký)
   article.css            Bài viết "Lắp đặt WiFi FPT" ở trang chủ
+  buttons.css            Màu nút dùng chung mọi trang (đổi màu ở đầu file)
   effects.css            Hiệu ứng rê chuột: phóng nhẹ, vệt sáng (mức độ chỉnh ở đầu file)
+  dark.css               Giao diện tối và nút chuyển sáng/tối
   faq.css                Câu hỏi thường gặp
   offers.css             Khối ưu đãi tháng và thủ tục lắp WiFi
   news.css, news-page.css Thẻ tin tức; khung trang tin và mục Sản phẩm hot
   components/            Style của từng thành phần, tải khi cần
 js/
   init.js                Khởi tạo trạng thái trang
+  theme.js               Chọn và ghi nhớ giao diện sáng/tối
   article.js             Giá theo khu vực, tính tiền, mục lục và chuyển động của bài viết
   signup.js              Giá theo khu vực ở khối đăng ký dưới banner (style ở css/signup.css)
   cards.js               Mũi tên lướt thẻ sản phẩm (giao diện thẻ ở css/cards.css)
@@ -88,7 +91,7 @@ Form gửi về Google Sheet và Gmail qua Google Apps Script. Làm theo `google
 
 ## Kết nối bên ngoài
 
-Trang không dùng cookie. Khu vực khách chọn được nhớ trong thẻ trình duyệt đang mở (`sessionStorage`) để dùng chung giữa trang chủ và trang tin. Kết nối ra ngoài duy nhất là tới Google, khi khách bấm gửi form. Liên kết Zalo và nút chia sẻ Facebook chỉ mở khi khách bấm vào.
+Trang không dùng cookie. Khu vực khách chọn được nhớ trong thẻ trình duyệt đang mở (`sessionStorage`) để dùng chung giữa trang chủ và trang tin. Lựa chọn giao diện sáng/tối được nhớ trong `localStorage`. Kết nối ra ngoài duy nhất là tới Google, khi khách bấm gửi form. Liên kết Zalo và nút chia sẻ Facebook chỉ mở khi khách bấm vào.
 
 ## Trước khi công khai
 

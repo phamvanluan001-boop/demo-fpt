@@ -1,0 +1,53 @@
+/* Màu nút dùng chung mọi trang. Muốn đổi màu nút thì sửa các biến dưới đây.
+   Chuyển động khi rê chuột nằm ở css/effects.css. */
+:root {
+  --nut-nen: linear-gradient(180deg, #ff7f22 0%, #ee5a00 100%); /* cam rực, sáng dần lên trên */
+  --nut-mau: #ee5a00;
+  --nut-chu: #fff;
+  --nut-bong: inset 0 1px 0 rgba(255, 255, 255, .4), inset 0 0 0 1px rgba(170, 62, 0, .14), 0 1px 2px rgba(148, 72, 10, .14);
+  --nut-bong-re: inset 0 1px 0 rgba(255, 255, 255, .5), inset 0 0 0 1px rgba(170, 62, 0, .16), 0 6px 16px rgba(238, 90, 0, .3);
+  --nut-zalo: linear-gradient(180deg, #2f90ff 0%, #0062e6 100%); /* nút tròn Zalo */
+  --nut-vien-phu: #c5d0e8; /* viền của nút trắng */
+}
+
+/* Nút chính. !important vì kiểu nút của từng khối dùng bộ chọn dài, một số file còn tải sau. */
+:is(
+  .header-dang-ky, .fpt-dk .nut-pc, .fpt-dk .hai-nut .chinh, .ftm-group .ftm-register, .ftm-dialog .ftm-register,
+  .bai-viet .bv-nut, .promo__cta, #dang-ky .ftm-form-submit, .ftm-reg-submit, .ftm-region-confirm:not(:disabled)
+) {
+  border-color: transparent !important;
+  background: var(--nut-nen) var(--nut-mau) !important;
+  background-origin: border-box !important;
+  box-shadow: var(--nut-bong) !important;
+  color: var(--nut-chu) !important;
+}
+
+:is(
+  .header-dang-ky, .fpt-dk .nut-pc, .fpt-dk .hai-nut .chinh, .ftm-group .ftm-register, .ftm-dialog .ftm-register,
+  .bai-viet .bv-nut, .promo__cta, #dang-ky .ftm-form-submit, .ftm-reg-submit, .ftm-region-confirm:not(:disabled)
+):active {
+  filter: brightness(.94) !important;
+}
+
+/* Nút phụ: nền trắng, viền dịu hơn */
+:is(.fpt-dk .hai-nut button:not(.chinh), .fpt-dk .hang-goi button, .ftm-group .ftm-more, .bai-viet .bv-nut-vien):not(:hover) {
+  border-color: var(--nut-vien-phu) !important;
+}
+
+/* Hai nút tròn cạnh màn hình, cùng kiểu với nút chính. !important vì màu cũ ghi thẳng trong thẻ HTML. */
+.ftm-basic-cta .ftm-basic-button {
+  --ftm-basic-bg: var(--nut-mau) !important;
+}
+
+.ftm-basic-cta .ftm-basic-button[data-ftm-cta-action="zalo"] {
+  --ftm-basic-bg: #0062e6 !important;
+}
+
+.ftm-basic-cta .ftm-basic-button .ftm-basic-face {
+  background: var(--nut-nen);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .4), 0 4px 12px rgba(20, 39, 92, .22);
+}
+
+.ftm-basic-cta .ftm-basic-button[data-ftm-cta-action="zalo"] .ftm-basic-face {
+  background: var(--nut-zalo);
+}

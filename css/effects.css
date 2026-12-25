@@ -5,9 +5,9 @@
   --phong-the: 1.02;
   --phong-banner: 1.015;
   --vet-sang: linear-gradient(110deg, transparent 42%, rgba(255, 255, 255, .5) 50%, transparent 58%);
+  --vet-sang-nut: linear-gradient(110deg, transparent 40%, rgba(255, 255, 255, .38) 50%, transparent 60%); /* vệt nhẹ để không che chữ trắng */
   --vet-xanh: linear-gradient(110deg, transparent 42%, rgba(31, 79, 216, .16) 50%, transparent 58%); /* cho nút nền trắng */
-  --chu-xanh: #1f4fd8; /* chữ nút khi rê chuột, trên nền sáng */
-  --chu-xanh-dam: #0a2a8c; /* trên nền cam, đậm hơn để dễ đọc */
+  --chu-xanh: #1f4fd8; /* chữ nút trắng khi rê chuột */
   --sao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M12 0Q13 11 24 12Q13 13 12 24Q11 13 0 12Q11 11 12 0Z'/%3E%3C/svg%3E");
 }
 
@@ -29,8 +29,8 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .fpt-dk :is(.nut-pc, .hai-nut .chinh) {
-    background-image: var(--vet-sang) !important;
-    background-size: 250% 100% !important;
+    background-image: var(--vet-sang-nut), var(--nut-nen) !important;
+    background-size: 250% 100%, 100% 100% !important;
     animation: vet-sang-cho 6s ease-in-out infinite;
   }
 }
@@ -43,7 +43,7 @@
     .header-dang-ky, .ftm-location-trigger, .fpt-hub-anchor__link, .the-mui-ten, .lien-quan__mui-ten,
     .fpt-dk .nut-pc, .fpt-dk .hai-nut button, .fpt-dk .hang-goi button,
     .ftm-group .ftm-button, .bai-viet .bv-nut, .bai-viet .bv-nut-vien,
-    .promo__cta, #dang-ky .ftm-form-submit, #dang-ky .ftm-form-services label, .ftm-reg-submit,
+    .promo__cta, #dang-ky .ftm-form-submit, #dang-ky .ftm-form-services label, .ftm-reg-submit, .ftm-region-confirm,
     .chia-se a, .chia-se button, .ftm-basic-face
   ) {
     transition: scale .22s ease-out, background-color .15s, border-color .15s, color .15s, box-shadow .22s !important;
@@ -58,7 +58,7 @@
   }
 
   /* Nút rộng hết khung thì phóng ít hơn */
-  :is(.promo__cta, #dang-ky .ftm-form-submit, .ftm-reg-submit):not(:disabled):hover {
+  :is(.promo__cta, #dang-ky .ftm-form-submit, .ftm-reg-submit, .ftm-region-confirm):not(:disabled):hover {
     scale: 1.012;
   }
 
@@ -72,13 +72,12 @@
 
   :is(
     .header-dang-ky, .fpt-dk .nut-pc, .fpt-dk .hai-nut .chinh, .ftm-group .ftm-register, .bai-viet .bv-nut,
-    .promo__cta, #dang-ky .ftm-form-submit, .ftm-reg-submit
+    .promo__cta, #dang-ky .ftm-form-submit, .ftm-reg-submit, .ftm-region-confirm
   ):not(:disabled):hover {
-    background-image: var(--vet-sang) !important;
-    background-size: 250% 100% !important;
-    background-color: #f4831f !important; /* giữ cam sáng để chữ xanh nổi rõ */
-    color: var(--chu-xanh-dam) !important;
-    box-shadow: 0 6px 16px rgba(244, 131, 31, .32) !important;
+    background-image: var(--vet-sang-nut), var(--nut-nen) !important; /* màu nền nút ở css/buttons.css */
+    background-size: 250% 100%, 100% 100% !important;
+    color: var(--nut-chu) !important;
+    box-shadow: var(--nut-bong-re) !important;
     animation: vet-sang .8s ease-out both;
   }
 
