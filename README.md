@@ -34,6 +34,7 @@ css/
 js/
   init.js                Khởi tạo trạng thái trang
   theme.js               Chọn và ghi nhớ giao diện sáng/tối
+  snow.js                Tuyết rơi trên mọi trang (hết mùa đổi BAT thành false ở đầu file)
   article.js             Giá theo khu vực, tính tiền, mục lục và chuyển động của bài viết
   hover.js               Ghi vị trí chuột để quầng sáng trên thẻ đi theo (màu ở css/effects.css)
   signup.js              Giá theo khu vực ở khối đăng ký dưới banner (style ở css/signup.css)
