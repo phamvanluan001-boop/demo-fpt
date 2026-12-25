@@ -54,14 +54,20 @@
   margin-top: 0;
 }
 
-.promo__or {
-  margin: -6px 0;
-  color: var(--chu-phu);
-  font-size: 15px;
-  font-weight: 600;
-  line-height: 20px;
-  text-align: center;
+/* Kiểu của huy hiệu "hoặc" nằm ở css/offers.css. Lề âm để nó đè lên chỗ giáp hai thẻ. */
+.promo .hoac {
+  position: relative;
+  top: auto;
+  left: auto;
+  justify-self: center;
+  margin: -21px 0;
+  transform: none;
 }
+
+.promo .hoac + a {
+  margin-top: -12px; /* bù khe lưới của hàng chứa huy hiệu */
+}
+
 .promo__close {
   position: absolute;
   top: 10px;
@@ -109,6 +115,8 @@
   .promo__head { padding-block: 22px 12px; }
   .promo .promo__body { padding: 12px; }
   .promo .the { gap: 8px; }
+  .promo .hoac { margin: -19px 0; }
+  .promo .hoac + a { margin-top: -8px; }
   .promo .the a { min-height: 88px; }
   .promo a.promo__cta { min-height: 46px; margin-top: 10px; }
 }

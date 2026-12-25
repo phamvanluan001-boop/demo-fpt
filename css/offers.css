@@ -27,7 +27,29 @@
 /* ---------- Ba ưu đãi: điện thoại xếp dọc thành dải, máy tính thành 3 thẻ ---------- */
 .fpt-ud .the { display: grid; gap: 12px; margin-top: 12px; }
 .fpt-ud .the li { position: relative; }
-.fpt-ud .hoac { display: block; margin: -6px 0 6px; font-size: 15px; line-height: 20px; font-weight: 600; text-align: center; color: var(--chu-phu); }
+/* Huy hiệu "hoặc" gắn giữa hai thẻ, dùng cả ở popup. Cùng màu cam với đầu popup. */
+.fpt-ud .hoac {
+  position: absolute;
+  z-index: 2;
+  top: -6px;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  height: 30px;
+  padding: 0 14px;
+  border: 3px solid #FFFFFF;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #FFB52E, #FF8A14);
+  box-shadow: 0 3px 8px rgba(20, 39, 92, .22);
+  color: #14275C; /* giữ xanh đậm cả ở giao diện tối */
+  font-size: 13px;
+  line-height: 1;
+  font-weight: 800;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+  pointer-events: none; /* bấm trúng huy hiệu vẫn mở thẻ bên dưới */
+}
 .fpt-ud .the a { position: relative; display: flex; align-items: center; min-height: 100px; overflow: hidden; border-radius: 20px; }
 .fpt-ud .the a::before { content: ""; position: absolute; inset: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300' width='300' height='300'%3E%3Cpath fill='%23fff' fill-opacity='.1' d='M0 300L52 78Q70 0 150 0H300L248 222Q230 300 150 300Z'/%3E%3C/svg%3E") right -40px top -110px / 260px no-repeat; }
 .fpt-ud .vang { background: var(--vang); }
@@ -55,7 +77,7 @@
   .fpt-ud .buoc li:not(:last-child)::before { content: ""; position: absolute; left: 25px; top: 58px; bottom: -22px; width: 2px; border-radius: 1px; background: #A9BDF3; }
 }@container (min-width: 700px) {
   .fpt-ud .the { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 14px; }
-  .fpt-ud .hoac { position: absolute; z-index: 2; left: -8px; top: 36%; display: grid; place-items: center; width: 52px; height: 52px; margin: 0; border-radius: 50%; background: #FFFFFF; color: var(--chu); font-size: 14px; font-weight: 700; transform: translate(-50%, -50%); }
+  .fpt-ud .hoac { top: 36%; left: -8px; width: 54px; height: 54px; padding: 0; }
   .fpt-ud .the a { display: block; height: 100%; min-height: 236px; border-radius: 24px; }
   .fpt-ud .the a::before { background-position: right -70px top -60px; background-size: 300px; }
   .fpt-ud .chu { width: auto; padding: 16px 16px 0; }
@@ -74,7 +96,7 @@
 @container (min-width: 1080px) {
   .fpt-ud .khung { width: min(100% - 40px, var(--be-rong)); margin: 0 auto; }
   .fpt-ud .the { gap: 24px; margin-top: 18px; }
-  .fpt-ud .hoac { left: -12px; }
+  .fpt-ud .hoac { left: -12px; width: 64px; height: 64px; border-width: 4px; font-size: 15px; }
   .fpt-ud .the a { min-height: 292px; }
   .fpt-ud .chu { padding: 22px 26px 0; }
   .fpt-ud .chu b { font-size: 30px; line-height: 1.16; }
