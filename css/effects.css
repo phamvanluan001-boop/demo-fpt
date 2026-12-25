@@ -1,0 +1,192 @@
+/* Hiệu ứng khi rê chuột: phóng nhẹ và một vệt sáng lướt qua. Tải sau cùng, dùng chung mọi trang.
+   Muốn mạnh hoặc nhẹ hơn thì sửa các biến dưới đây. */
+:root {
+  --phong-nut: 1.04;
+  --phong-the: 1.02;
+  --phong-banner: 1.015;
+  --vet-sang: linear-gradient(110deg, transparent 42%, rgba(255, 255, 255, .5) 50%, transparent 58%);
+  --vet-xanh: linear-gradient(110deg, transparent 42%, rgba(31, 79, 216, .16) 50%, transparent 58%); /* cho nút nền trắng */
+  --chu-xanh: #1f4fd8; /* chữ nút khi rê chuột, trên nền sáng */
+  --chu-xanh-dam: #0a2a8c; /* trên nền cam, đậm hơn để dễ đọc */
+  --sao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M12 0Q13 11 24 12Q13 13 12 24Q11 13 0 12Q11 11 12 0Z'/%3E%3C/svg%3E");
+}
+
+@keyframes vet-sang {
+  from { background-position: 100% 0; }
+  to { background-position: 0 0; }
+}
+
+/* Vệt sáng thỉnh thoảng lướt qua nút đăng ký chính, phần lớn thời gian đứng yên */
+@keyframes vet-sang-cho {
+  0%, 82% { background-position: 100% 0; }
+  100% { background-position: 0 0; }
+}
+
+@keyframes sao-nhay {
+  0%, 100% { opacity: 0; }
+  50% { opacity: .95; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fpt-dk :is(.nut-pc, .hai-nut .chinh) {
+    background-image: var(--vet-sang) !important;
+    background-size: 250% 100% !important;
+    animation: vet-sang-cho 6s ease-in-out infinite;
+  }
+}
+
+/* Chỉ cho máy dùng chuột, và tắt khi máy bật giảm chuyển động */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  /* ---------- Nút ----------
+     !important vì kiểu nút của từng khối dùng bộ chọn dài và đặt lại cả background. */
+  :is(
+    .header-dang-ky, .ftm-location-trigger, .fpt-hub-anchor__link, .the-mui-ten, .lien-quan__mui-ten,
+    .fpt-dk .nut-pc, .fpt-dk .hai-nut button, .fpt-dk .hang-goi button,
+    .ftm-group .ftm-button, .bai-viet .bv-nut, .bai-viet .bv-nut-vien,
+    .promo__cta, #dang-ky .ftm-form-submit, #dang-ky .ftm-form-services label, .ftm-reg-submit,
+    .chia-se a, .chia-se button, .ftm-basic-face
+  ) {
+    transition: scale .22s ease-out, background-color .15s, border-color .15s, color .15s, box-shadow .22s !important;
+  }
+
+  :is(
+    .header-dang-ky, .ftm-location-trigger, .fpt-hub-anchor__link,
+    .fpt-dk .nut-pc, .fpt-dk .hai-nut button, .fpt-dk .hang-goi button,
+    .ftm-group .ftm-button, .bai-viet .bv-nut, .bai-viet .bv-nut-vien
+  ):hover {
+    scale: var(--phong-nut);
+  }
+
+  /* Nút rộng hết khung thì phóng ít hơn */
+  :is(.promo__cta, #dang-ky .ftm-form-submit, .ftm-reg-submit):not(:disabled):hover {
+    scale: 1.012;
+  }
+
+  #dang-ky .ftm-form-services label:hover {
+    scale: 1.025;
+  }
+
+  :is(.the-mui-ten, .lien-quan__mui-ten, .chia-se a, .chia-se button, .ftm-basic-button .ftm-basic-face):hover {
+    scale: 1.08;
+  }
+
+  :is(
+    .header-dang-ky, .fpt-dk .nut-pc, .fpt-dk .hai-nut .chinh, .ftm-group .ftm-register, .bai-viet .bv-nut,
+    .promo__cta, #dang-ky .ftm-form-submit, .ftm-reg-submit
+  ):not(:disabled):hover {
+    background-image: var(--vet-sang) !important;
+    background-size: 250% 100% !important;
+    background-color: #f4831f !important; /* giữ cam sáng để chữ xanh nổi rõ */
+    color: var(--chu-xanh-dam) !important;
+    box-shadow: 0 6px 16px rgba(244, 131, 31, .32) !important;
+    animation: vet-sang .8s ease-out both;
+  }
+
+  :is(.ftm-group .ftm-more, .bai-viet .bv-nut-vien, .fpt-hub-anchor__link:not([aria-current="location"])):hover {
+    background-image: var(--vet-xanh) !important;
+    background-size: 250% 100% !important;
+    animation: vet-sang .8s ease-out both;
+  }
+
+  :is(
+    .ftm-location-trigger, .fpt-hub-anchor__link:not([aria-current="location"]),
+    .fpt-dk .hai-nut button:not(.chinh), .fpt-dk .hang-goi button,
+    .ftm-group .ftm-more, .bai-viet .bv-nut-vien, .bai-viet .bv-loc button:not([aria-pressed="true"]), .bai-viet .bv-noi button,
+    #dang-ky .ftm-form-services label
+  ):hover {
+    color: var(--chu-xanh) !important;
+  }
+
+  /* Nút này vốn đổi sang nền xanh đậm, chữ xanh sẽ chìm nên dùng nền nhạt */
+  .fpt-dk .hang-goi button:hover {
+    border-color: var(--chu-xanh);
+    background: #edf2ff;
+  }
+
+  /* ---------- Thẻ gói cước ---------- */
+  .ftm-group > .ftm-grid > .ftm-card.ftm-layout-banner {
+    transition: scale .25s ease-out, border-color .15s, box-shadow .25s;
+  }
+
+  .ftm-group > .ftm-grid > .ftm-card.ftm-layout-banner:hover {
+    z-index: 2;
+    scale: var(--phong-the);
+    box-shadow: 0 8px 18px rgba(20, 39, 92, .14);
+  }
+
+  /* ---------- Thẻ ưu đãi, thẻ tin tức, sản phẩm ---------- */
+  :is(.fpt-ud .the a, .tin-tuc a.tin-tuc__the, .lien-quan__the, .san-pham-hot__luoi a, .san-pham-lien-quan__the) {
+    transition: scale .25s ease-out, box-shadow .25s;
+  }
+
+  :is(.fpt-ud .the a, .tin-tuc a.tin-tuc__the, .lien-quan__the, .san-pham-hot__luoi a, .san-pham-lien-quan__the):hover {
+    scale: var(--phong-the);
+  }
+
+  .fpt-ud .the a:hover {
+    box-shadow: 0 10px 22px rgba(20, 39, 92, .2);
+  }
+
+  .tin-tuc a.tin-tuc__the {
+    position: relative;
+  }
+
+  /* ---------- Vệt sáng trên ảnh ---------- */
+  :is(.ftm-layout-banner > .ftm-banner:has(img), .hero-banner picture, .fpt-ud .the a, .tin-tuc a.tin-tuc__the)::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--vet-sang) 100% 0 / 250% 100% no-repeat;
+    pointer-events: none;
+  }
+
+  .tin-tuc a.tin-tuc__the::after {
+    bottom: auto;
+    aspect-ratio: 5 / 3;
+  }
+
+  :is(.ftm-layout-banner:hover > .ftm-banner:has(img), .fpt-ud .the a:hover, .tin-tuc a.tin-tuc__the:hover)::after {
+    animation: vet-sang .9s ease-out both;
+  }
+
+  /* ---------- Banner đầu trang: ảnh phóng nhẹ trong khung, vệt sáng và vài ngôi sao nhỏ ---------- */
+  .hero-banner picture {
+    position: relative;
+    display: block;
+    overflow: hidden;
+  }
+
+  .hero-banner::before {
+    z-index: 1; /* giữ dải mờ nằm trên ảnh */
+  }
+
+  .hero-banner img {
+    transition: scale .6s ease-out;
+  }
+
+  .hero-banner:hover img {
+    scale: var(--phong-banner);
+  }
+
+  .hero-banner:hover picture::after {
+    animation: vet-sang 1.3s ease-out both;
+  }
+
+  .hero-banner picture::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background:
+      var(--sao) 45.5% 16% / 22px no-repeat,
+      var(--sao) 72% 12% / 16px no-repeat,
+      var(--sao) 5% 72% / 16px no-repeat,
+      var(--sao) 96% 60% / 20px no-repeat;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .hero-banner:hover picture::before {
+    animation: sao-nhay 2.2s ease-in-out infinite;
+  }
+}

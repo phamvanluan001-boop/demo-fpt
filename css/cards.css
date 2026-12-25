@@ -403,20 +403,31 @@
   }
 }
 
+/* Chừa lề quanh hàng thẻ để thẻ phóng lên khi rê chuột không bị cắt */
+@media (min-width: 640px) {
+  .ftm-group > .ftm-grid.ftm-carousel {
+    gap: 20px;
+    max-width: none;
+    margin-inline: -12px;
+    padding: 14px 12px 26px;
+    scroll-padding-inline: 12px;
+  }
+}
+
 /* ---------- Máy tính: luôn đúng 4 thẻ một hàng ---------- */
 @media (min-width: 1180px) {
   .ftm-group:has(> .ftm-carousel) {
-    width: min(100% - 40px, var(--hang-the, 1120px));
+    width: min(100% - 40px, var(--be-rong));
     margin-inline: auto;
   }
 
   .ftm-group > .ftm-grid.ftm-carousel {
-    max-width: none;
+    gap: 24px;
   }
 
   .ftm-group > .ftm-grid > .ftm-card.ftm-layout-banner {
-    flex-basis: calc((100% - 42px) / 4);
-    width: calc((100% - 42px) / 4);
+    flex-basis: calc((100% - 72px) / 4);
+    width: calc((100% - 72px) / 4);
   }
 
   .ftm-group > .the-mui-ten:not([hidden]) {
@@ -507,10 +518,6 @@
 
 /* Màn hình lớn: thẻ giữ cỡ đầy đủ */
 @media (min-width: 1600px) {
-  .ftm-group:has(> .ftm-carousel) {
-    --hang-the: 1358px;
-  }
-
   .ftm-group > .the-mui-ten:not([hidden]) {
     top: 98px;
   }

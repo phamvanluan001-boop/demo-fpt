@@ -341,15 +341,15 @@
    Trên điện thoại dùng thanh dưới cùng (css/bottom-nav.css). */
 @media (min-width: 850px) {
     .fpt-hub-anchor.ftm-navigation {
-        --fpt-hub-full-height: 70px;
-        --fpt-hub-compact-height: 60px;
+        --fpt-hub-full-height: 80px;
+        --fpt-hub-compact-height: 68px;
         border: 0;
         border-radius: 16px;
         background: #f0f0f0;
     }
 
     .fpt-hub-anchor__holder {
-        height: 86px;
+        height: 96px;
     }
 
     .fpt-hub-anchor.ftm-navigation.is-pinned {
@@ -360,6 +360,7 @@
 
     .ftm-navigation .fpt-hub-anchor__scroller {
         gap: 12px;
+        padding: 8px 10px; /* chừa chỗ để nút phóng lên khi rê chuột không bị cắt viền */
     }
 
     .fpt-hub-anchor.ftm-navigation .fpt-hub-anchor__link {
@@ -405,6 +406,19 @@
     .fpt-hub-anchor.ftm-navigation .fpt-hub-anchor__link {
         padding: 0 13px;
         font-size: 13px;
+    }
+}
+
+/* Trên máy tính, form, bài viết, câu hỏi và tin tức cách đều hai bên như hàng thẻ gói cước */
+@media (min-width: 1180px) {
+    #dang-ky.ftm-form {
+        width: min(100% - 40px, var(--be-rong));
+        max-width: none;
+        margin-inline: auto;
+    }
+
+    #content :is(.bai-viet, .hoi-dap, .tin-tuc__luoi) {
+        width: calc(100% - 40px);
     }
 }
 

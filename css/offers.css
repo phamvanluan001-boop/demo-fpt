@@ -72,7 +72,9 @@
   .fpt-ud .buoc li:not(:last-child)::before { content: ""; position: absolute; right: calc(-50% + 16px); top: 25px; width: 10px; height: 10px; border: solid #A9BDF3; border-width: 2px 2px 0 0; border-radius: 1px; transform: rotate(45deg); }
 }
 @container (min-width: 1080px) {
-  .fpt-ud .the { margin-top: 18px; }
+  .fpt-ud .khung { width: min(100% - 40px, var(--be-rong)); margin: 0 auto; }
+  .fpt-ud .the { gap: 24px; margin-top: 18px; }
+  .fpt-ud .hoac { left: -12px; }
   .fpt-ud .the a { min-height: 292px; }
   .fpt-ud .chu { padding: 22px 26px 0; }
   .fpt-ud .chu b { font-size: 30px; line-height: 1.16; }

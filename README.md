@@ -19,6 +19,7 @@ css/
   page.css               Style riêng cho từng khối trên trang
   header.css             Thanh header của trang chủ và trang tin (ô vị trí, nút đăng ký)
   article.css            Bài viết "Lắp đặt WiFi FPT" ở trang chủ
+  effects.css            Hiệu ứng rê chuột: phóng nhẹ, vệt sáng (mức độ chỉnh ở đầu file)
   faq.css                Câu hỏi thường gặp
   offers.css             Khối ưu đãi tháng và thủ tục lắp WiFi
   news.css, news-page.css Thẻ tin tức; khung trang tin và mục Sản phẩm hot

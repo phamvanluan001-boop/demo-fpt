@@ -13,7 +13,7 @@
   --dinh: 56px; /* phần đầu trang đang ghim phía trên bài */
   --em: cubic-bezier(.16, 1, .3, 1);
 
-  max-width: 1120px;
+  max-width: 1240px;
   margin: 0 auto;
   padding: 26px 0 40px;
   color: var(--chu);

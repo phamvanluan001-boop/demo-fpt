@@ -2,7 +2,7 @@
 .hoi-dap {
   display: grid;
   gap: 10px;
-  max-width: 1120px;
+  max-width: 1240px;
   margin: 22px auto 0;
 }
 
@@ -69,6 +69,12 @@
   color: #1f4fd8;
   font-weight: 700;
   white-space: nowrap;
+}
+
+@media (min-width: 640px) {
+  .hoi-dap {
+    gap: 14px;
+  }
 }
 
 @media (max-width: 549px) {

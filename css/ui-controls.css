@@ -1,3 +1,14 @@
+/* Bề rộng chung của các khối ở trang chủ trên máy tính */
+:root {
+    --be-rong: 1240px;
+}
+
+@media (min-width: 1600px) {
+    :root {
+        --be-rong: 1358px;
+    }
+}
+
 :root {
     --ftm-ui-primary: #f4831f;
     --ftm-ui-blog-primary: #f4831f;

@@ -28,7 +28,7 @@ button {
 
 .khung {
   width: 100%;
-  max-width: 1120px;
+  max-width: 1240px;
   margin: 0 auto;
   padding: 0 20px;
 }
@@ -224,7 +224,7 @@ button {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 280px;
   gap: 72px;
-  max-width: 1040px;
+  max-width: 1160px;
   padding-top: 44px;
   padding-bottom: 56px;
 }
@@ -425,9 +425,12 @@ button {
   grid-auto-columns: calc((100% - 72px) / 4);
   grid-auto-flow: column;
   gap: 24px;
+  margin: 0 -10px;
+  padding: 8px 10px;
   overflow-x: auto;
   overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory;
+  scroll-padding-inline: 10px;
   scrollbar-width: none;
 }
 
