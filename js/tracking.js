@@ -25,7 +25,13 @@
   } catch (_) { /* trình duyệt chặn lưu: chỉ biết nguồn ở trang đầu tiên */ }
   window.siteAdSource = () => adSource;
 
+  // Cùng một việc lặp lại trong 1 giây (bấm đúp, form được mở lại ngay) chỉ tính một lần.
+  const lastSent = new Map();
   window.siteTrack = (event, details = {}) => {
+    const key = event + '|' + (details.vi_tri || '');
+    const now = Date.now();
+    if (now - (lastSent.get(key) || 0) < 1000) return;
+    lastSent.set(key, now);
     window.dataLayer.push({ event, vi_tri: '', goi_cuoc: '', ...details });
     if (local || temporary) console.info('[Đo lường]', event, details);
   };
@@ -47,8 +53,22 @@
   const id = String(window.SITE_TRACKING?.gtmId || '').trim();
   if (!/^GTM-[A-Z0-9]+$/.test(id) || local || temporary) return;
   window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtm.js?id=' + id;
-  document.head.append(script);
+
+  // Tag Manager nặng, nên chỉ tải khi khách chạm, cuộn, gõ phím, hoặc 3 giây sau khi trang hiện xong.
+  // Lượt bấm xảy ra trước đó không mất: chúng nằm chờ trong dataLayer và được gửi khi Tag Manager tải xong.
+  const signals = ['pointerdown', 'touchstart', 'keydown', 'scroll'];
+  let loaded = false;
+  const load = () => {
+    if (loaded) return;
+    loaded = true;
+    signals.forEach(name => window.removeEventListener(name, load));
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + id;
+    document.head.append(script);
+  };
+  signals.forEach(name => window.addEventListener(name, load, { passive: true }));
+  const later = () => setTimeout(load, 3000);
+  if (document.readyState === 'complete') later();
+  else window.addEventListener('load', later, { once: true });
 })();
