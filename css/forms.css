@@ -141,8 +141,8 @@
   outline-offset: 2px;
 }
 
-/* Nút gọi chỉ hiện ở bố cục hai cột; màn hình nhỏ đã có nút gọi nổi */
-#dang-ky.ftm-form .form-goi {
+/* Nút gọi và ảnh chỉ hiện ở bố cục hai cột; màn hình nhỏ đã có nút gọi nổi */
+#dang-ky.ftm-form :is(.form-goi, .form-anh) {
   display: none;
 }
 
@@ -180,6 +180,7 @@
 
     display: grid;
     grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
+    grid-template-rows: repeat(4, auto) 1fr;
     column-gap: 76px;
     padding: 56px 56px 56px 48px;
   }
@@ -195,7 +196,8 @@
   }
 
   #dang-ky:not([data-submitted]) .form-gioi-thieu {
-    grid-area: 1 / 1 / 4 / 2;
+    grid-area: 1 / 1 / 6 / 2;
+    padding-bottom: 118px; /* chỗ cho ghi chú ở đáy cột */
   }
 
   #dang-ky:not([data-submitted]) .form-ghi-chu {
@@ -205,7 +207,7 @@
     color: rgba(255, 255, 255, .88);
   }
 
-  #dang-ky:not([data-submitted]) .ftm-form-fields { grid-area: 1 / 2; }
+  #dang-ky.ftm-form:not([data-submitted]) .ftm-form-fields { grid-area: 1 / 2; row-gap: 28px; }
   #dang-ky:not([data-submitted]) .ftm-form-status { grid-area: 2 / 2; }
   #dang-ky:not([data-submitted]) .ftm-form-retry { grid-area: 3 / 2; justify-self: start; }
   #dang-ky:not([data-submitted]) .ftm-form-submit { grid-area: 4 / 2; }
@@ -250,6 +252,44 @@
     height: 20px;
   }
 
+  /* Ba ảnh nhỏ ứng với ba dịch vụ, cắt lấy phần sản phẩm trong ảnh gói cước (bỏ phần chữ).
+     --rong: bề ngang ảnh so với ô; --x, --y: độ dời, đều tính theo cạnh ô. */
+  #dang-ky.ftm-form .form-anh {
+    display: flex;
+    max-width: 370px;
+    margin-top: 26px;
+  }
+
+  .form-anh__o {
+    position: relative;
+    flex: 1;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border: 4px solid #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(8, 24, 90, .35);
+    rotate: var(--nghieng);
+  }
+
+  .form-anh__o + .form-anh__o { margin-left: -6px; }
+  .form-anh__o--modem { --rong: 256%; --x: -13.3%; --y: -79.3%; --nghieng: -5deg; }
+  .form-anh__o--tivi { --rong: 212.2%; --x: -109.1%; --y: -53%; --nghieng: 3deg; z-index: 1; translate: 0 8px; }
+  .form-anh__o--camera { --rong: 167%; --x: -65.2%; --y: -54.3%; --nghieng: -3deg; }
+
+  #dang-ky .form-anh__o img {
+    position: absolute;
+    top: var(--y);
+    left: var(--x);
+    width: var(--rong);
+    max-width: none !important; /* css chung ép ảnh không rộng hơn khung */
+    height: auto;
+  }
+
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .form-anh__o { transition: rotate .25s ease-out, scale .25s ease-out; }
+    .form-anh__o:hover { z-index: 2; rotate: 0deg; scale: 1.08; }
+  }
+
   /* Cột phải: họ tên và số điện thoại một hàng, tỉnh/thành và dịch vụ mỗi mục một hàng */
   #dang-ky:not([data-submitted]) .ftm-form-field:is([data-field="province"], [data-field="services"]) {
     grid-column: 1 / -1;
@@ -265,8 +305,8 @@
   }
 
   #dang-ky.ftm-form:not([data-submitted]) :is(input:not([type="checkbox"]), select) {
-    height: 50px;
-    min-height: 50px;
+    height: 54px;
+    min-height: 54px;
     border-color: var(--the-vien);
   }
 
@@ -276,13 +316,13 @@
   }
 
   #dang-ky.ftm-form:not([data-submitted]) .ftm-form-services label {
-    min-height: 50px;
+    min-height: 54px;
     border-width: 1.5px;
     font-size: 16px;
   }
 
   #dang-ky.ftm-form:not([data-submitted]) .ftm-form-submit {
-    min-height: 52px;
+    min-height: 56px;
     font-size: 17px;
   }
 
