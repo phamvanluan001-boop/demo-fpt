@@ -1,0 +1,22 @@
+# Cấu hình cho Cloudflare Pages. Máy chủ khác (GitHub Pages) bỏ qua file này.
+
+/*
+  X-Content-Type-Options: nosniff
+
+# Phông chữ gần như không đổi: trình duyệt giữ 1 năm.
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Ảnh: giữ 7 ngày. Khi thay ảnh mà giữ nguyên tên file, khách cũ có thể thấy ảnh cũ tối đa 7 ngày.
+/assets/images/*
+  Cache-Control: public, max-age=604800
+
+/bai-viet/:bai/noi-dung.txt
+  X-Robots-Tag: noindex
+
+# Địa chỉ tạm của Cloudflare không được lên Google.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex

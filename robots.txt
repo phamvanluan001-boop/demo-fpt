@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /cong-cu/
+Disallow: /google-apps-script/
+
+Sitemap: https://fptservice.vn/sitemap.xml

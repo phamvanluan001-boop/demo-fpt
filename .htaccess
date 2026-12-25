@@ -1,0 +1,51 @@
+# Cấu hình cho hosting dùng Apache hoặc LiteSpeed. GitHub Pages và Cloudflare Pages bỏ qua file này.
+# Bật SSL (https) cho tên miền trên hosting TRƯỚC khi đưa file này lên, vì nó chuyển mọi lượt truy cập sang https.
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddDefaultCharset utf-8
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Luôn dùng https://fptservice.vn, không có www. Bỏ qua .well-known để hosting gia hạn được SSL.
+  RewriteCond %{REQUEST_URI} !^/\.well-known/
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://fptservice.vn%{REQUEST_URI} [R=301,L]
+  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  RewriteRule ^ https://fptservice.vn%{REQUEST_URI} [R=301,L]
+
+  # File làm việc, không cho khách xem.
+  RewriteRule ^(cong-cu|google-apps-script|\.git|\.vscode)(/|$) - [F]
+
+  # Địa chỉ có đuôi .html chuyển về địa chỉ không đuôi, trùng với địa chỉ khai báo cho Google.
+  RewriteCond %{THE_REQUEST} \s/index\.html[\s?]
+  RewriteRule ^ / [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/([\w-]+)\.html[\s?]
+  RewriteRule ^ /%1 [R=301,L]
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^([\w-]+)$ $1.html [L]
+</IfModule>
+
+<FilesMatch "(\.(md|ps1|cmd|gs)|^noi-dung\.txt|^HUONG-DAN\.txt|^_headers)$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript text/javascript application/json image/svg+xml application/xml text/xml
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType image/webp "access plus 7 days"
+  ExpiresByType image/jpeg "access plus 7 days"
+  ExpiresByType image/png "access plus 7 days"
+  ExpiresByType image/svg+xml "access plus 7 days"
+</IfModule>

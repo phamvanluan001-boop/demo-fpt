@@ -459,3 +459,6 @@
     font-size: 22px;
   }
 }
+
+/* Chữ mô tả màu xám: đậm hơn một chút để dễ đọc ngoài trời và đạt chuẩn tương phản. */
+#wrapper .text [style*="#808080"] { color: #6b6b6b !important; }

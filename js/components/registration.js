@@ -28,7 +28,7 @@
       <input name="website" class="ftm-reg-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button type="submit" class="ftm-reg-submit"></button>
       <p class="ftm-reg-status" role="status" hidden></p>
-      <p class="ftm-reg-consent">Bằng việc ấn vào <span></span>, bạn đã đồng ý để FPT Telecom liên hệ tư vấn sản phẩm dịch vụ phù hợp với nhu cầu. Chi tiết xin xem tại <a href="chinh-sach-bao-mat.html" target="_blank" rel="noopener">Chính sách bảo mật</a>.</p>
+      <p class="ftm-reg-consent">Bằng việc ấn vào <span></span>, bạn đã đồng ý để nhân viên kinh doanh FPT Telecom liên hệ tư vấn sản phẩm dịch vụ phù hợp với nhu cầu. Chi tiết xin xem tại <a href="chinh-sach-bao-mat" target="_blank" rel="noopener">Chính sách bảo mật</a>.</p>
     </form>`;
 
   function syncViewport() {
@@ -157,6 +157,7 @@
     active = dialog;
     page.style.overflow = 'hidden';
     dialog.showModal();
+    window.siteTrack?.('mo_form', { vi_tri: source, goi_cuoc: item ? item.packageName : '' });
     syncViewport();
     // Trên điện thoại không đặt sẵn con trỏ, tránh bật bàn phím ngay.
     if (matchMedia('(hover: hover) and (pointer: fine)').matches) name.focus({ preventScroll: true });

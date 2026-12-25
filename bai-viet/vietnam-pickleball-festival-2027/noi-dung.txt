@@ -4,6 +4,7 @@ Ngày: 14/12/2026
 Tác giả:
 Mở đầu: FPT Play cùng YeaH1, 1Brand và PWC Pickleball tổ chức chuỗi sự kiện pickleball tại TP.HCM trong năm 2027. Ngày và địa điểm cụ thể chưa được công bố.
 Trạng thái:
+Google: ẩn
 
 // Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
 // Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.

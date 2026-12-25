@@ -78,6 +78,7 @@
 }
 
 .ftm-group > .ftm-grid > .ftm-layout-banner .ftm-title {
+  background: none;
   margin: 0;
   color: var(--the-chu);
   font-size: 20px;
