@@ -119,6 +119,10 @@
   line-height: 1.5;
 }
 
+#dang-ky.ftm-form .form-ghi-chu {
+  margin-top: 8px;
+}
+
 #dang-ky.ftm-form .form-consent a {
   color: #fff;
   font-weight: 700;

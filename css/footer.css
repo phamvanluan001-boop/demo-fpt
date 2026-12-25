@@ -83,35 +83,21 @@
   margin-top: 24px;
 }
 
-/* Số tư vấn là điểm nhấn duy nhất của chân trang. */
 .site-footer__goi {
-  margin-top: 32px !important;
-}
-
-.site-footer__goi span {
-  display: block;
+  margin-top: 24px !important;
 }
 
 .site-footer .site-footer__goi a {
-  display: inline-block;
-  color: #ff9b45;
-  font-size: clamp(40px, 5vw, 60px);
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: -.02em;
-  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
   white-space: nowrap;
-}
-
-.site-footer .site-footer__goi a:hover {
-  color: #ffb574;
 }
 
 .site-footer__kenh {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 40px;
-  margin-top: 16px !important;
+  margin-top: 8px !important;
 }
 
 .site-footer__thanh-toan {
@@ -123,6 +109,16 @@
 }
 
 .site-footer__luu-y {
+  color: #fff;
+  font-weight: 600;
+}
+
+.site-footer .site-footer__title--dia-chi {
+  grid-column: 1 / -1;
+  margin-bottom: -40px; /* bù khoảng cách hàng để tiêu đề nằm sát ba địa chỉ */
+}
+
+.site-footer__cua-fpt {
   color: #fff;
   font-weight: 600;
 }
@@ -171,15 +167,16 @@
   }
 
   .site-footer__goi {
-    margin-top: 28px !important;
+    margin-top: 16px !important;
   }
 
   .site-footer__kenh {
     display: grid;
     gap: 0;
-    margin-top: 8px !important;
+    margin-top: 0 !important;
   }
 
+  .site-footer__goi a,
   .site-footer__kenh a,
   .site-footer__phap-ly a {
     display: inline-block;
@@ -188,6 +185,10 @@
 
   .site-footer__thanh-toan {
     padding-top: 0;
+  }
+
+  .site-footer .site-footer__title--dia-chi {
+    margin-bottom: -26px;
   }
 
   .site-footer__dia-chi {

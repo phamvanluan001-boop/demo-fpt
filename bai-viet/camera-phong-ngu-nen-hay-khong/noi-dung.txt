@@ -36,6 +36,6 @@ Trong mọi trường hợp, tránh hướng ống kính vào chỗ thay đồ.
 5. Chỉ lưu hình trong thời gian cần thiết.
 
 ## Lo camera bị xâm nhập?
-Mật khẩu yếu và phần mềm cũ là hai lý do thường gặp. Bài [dấu hiệu camera bị hack](tin-camera-bi-hack-dau-hieu-va-cach-xu-ly.html) có danh sách kiểm tra.
+Mật khẩu yếu và phần mềm cũ là hai lý do thường gặp. Hãy đặt mật khẩu riêng cho camera và cập nhật ứng dụng khi có bản mới.
 
 **Nguồn:** [Có nên lắp camera phòng ngủ không?](https://fpt.vn/tin-tuc/camera-phong-ngu-16283.html), fpt.vn, đăng ngày 21/12/2026. Ảnh: fpt.vn.

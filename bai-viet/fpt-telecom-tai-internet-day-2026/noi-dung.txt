@@ -26,6 +26,6 @@ Các gói SpeedX có tốc độ tới 10Gbps, phục vụ gần 100 thiết b�
 Nền tảng có hơn 35 triệu người dùng theo công bố của FPT. Năm 2026, FPT Play bổ sung tìm kiếm và gợi ý nội dung bằng AI.
 
 ## Chứng nhận không thay cho mật khẩu mạnh
-Camera đạt chuẩn vẫn có thể bị người lạ xem nếu bạn dùng mật khẩu dễ đoán. Hãy làm theo danh sách trong bài [camera bị hack](tin-camera-bi-hack-dau-hieu-va-cach-xu-ly.html).
+Camera đạt chuẩn vẫn có thể bị người lạ xem nếu bạn dùng mật khẩu dễ đoán. Hãy đặt mật khẩu riêng cho camera, không dùng lại mật khẩu của email hay ngân hàng.
 
 **Nguồn:** [FPT Telecom lan tỏa trải nghiệm số tại Internet Day 2026](https://fpt.vn/tin-tuc/fpt-telecom-lan-toa-trai-nghiem-so-tai-internet-day-2026-16087.html), fpt.vn, đăng ngày 03/12/2026. Ảnh: fpt.vn.

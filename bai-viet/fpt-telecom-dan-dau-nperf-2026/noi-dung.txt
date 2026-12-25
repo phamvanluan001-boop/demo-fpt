@@ -27,6 +27,6 @@ Con số này cho thấy WiFi trong nhà thường là chỗ làm mạng chậm 
 ## Hiểu số liệu thế nào cho đúng?
 Đây là mức trung bình của nhiều người dùng, nhiều gói cước và thiết bị khác nhau. Tốc độ tại nhà bạn có thể cao hoặc thấp hơn. Cách chắc chắn nhất là đo ngay lúc nghiệm thu, một lần cạnh modem và một lần ở phòng xa nhất.
 
-Mạng đang chậm hơn mong đợi? Xem [cách đặt modem](tin-dat-modem-wifi-o-dau.html) hoặc [7 việc tự kiểm tra](tin-wifi-fpt-cham-7-viec-tu-kiem-tra.html).
+Mạng đang chậm hơn mong đợi? Xem [cách đặt modem](tin-dat-modem-wifi-o-dau.html) hoặc [khi nào cần gói có Mesh](tin-goi-wifi-fpt-co-mesh-cho-nha-nhieu-tang.html).
 
 **Nguồn:** [FPT Telecom dẫn đầu Internet cố định theo nPerf 2026](https://fpt.vn/tin-tuc/fpt-telecom-dan-dau-internet-co-dinh-tai-viet-nam-theo-nperf-2026-16280.html), fpt.vn, đăng ngày 19/12/2026. Ảnh: fpt.vn.

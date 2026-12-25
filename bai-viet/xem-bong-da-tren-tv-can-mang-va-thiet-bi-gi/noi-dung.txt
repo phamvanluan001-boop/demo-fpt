@@ -43,7 +43,7 @@ Trong phần cài đặt hình ảnh của TV, thử chế độ Thể thao. N�
 
 ## Đang xem thì giật, làm gì?
 - **Chỉ TV bị giật**: chuyển sang dây mạng hoặc đổi băng tần WiFi.
-- **Cả nhà đều chậm**: khởi động lại modem, rồi làm theo [7 việc tự kiểm tra](tin-wifi-fpt-cham-7-viec-tu-kiem-tra.html).
+- **Cả nhà đều chậm**: khởi động lại modem, rồi xem lại [chỗ đặt modem](tin-dat-modem-wifi-o-dau.html).
 - **Mạng vẫn nhanh, chỉ một trận bị lỗi**: thoát ứng dụng rồi mở lại. Có thể lỗi nằm ở phía phát.
 
 Hình trên ứng dụng thường chậm hơn thực tế một chút. Không muốn biết bàn thắng trước, bạn hãy tắt thông báo điểm số trên điện thoại.

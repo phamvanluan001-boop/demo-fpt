@@ -18,18 +18,19 @@ css/
   ui-controls.css        Biến màu, tab, slider
   page.css               Style riêng cho từng khối trên trang
   header.css             Thanh header của trang chủ và trang tin (ô vị trí, nút đăng ký)
-  article.css            Bài viết "Lắp đặt WiFi FPT" ở trang chủ
+  article.css            Bài viết "Gói cước WiFi FPT" và bảng tính ở trang chủ
   buttons.css            Màu nút dùng chung mọi trang (đổi màu ở đầu file)
-  effects.css            Hiệu ứng rê chuột: phóng nhẹ, vệt sáng (mức độ chỉnh ở đầu file)
+  effects.css            Hiệu ứng rê chuột và bấm: phóng nhẹ, vệt sáng, quầng sáng (mức độ chỉnh ở đầu file)
   dark.css               Giao diện tối và nút chuyển sáng/tối
   faq.css                Câu hỏi thường gặp
-  offers.css             Khối ưu đãi tháng và thủ tục lắp WiFi
+  offers.css             Khối ưu đãi tháng và thủ tục đăng ký
   news.css, news-page.css Thẻ tin tức; khung trang tin và mục Sản phẩm hot
   components/            Style của từng thành phần, tải khi cần
 js/
   init.js                Khởi tạo trạng thái trang
   theme.js               Chọn và ghi nhớ giao diện sáng/tối
   article.js             Giá theo khu vực, tính tiền, mục lục và chuyển động của bài viết
+  hover.js               Ghi vị trí chuột để quầng sáng trên thẻ đi theo (màu ở css/effects.css)
   signup.js              Giá theo khu vực ở khối đăng ký dưới banner (style ở css/signup.css)
   cards.js               Mũi tên lướt thẻ sản phẩm (giao diện thẻ ở css/cards.css)
   bottom-nav.js          Thanh điều hướng dưới cùng trên điện thoại (style ở css/bottom-nav.css)
@@ -49,32 +50,65 @@ assets/images, assets/fonts
 
 Banner đầu trang có 4 ảnh `assets/images/hero-*.webp`: điện thoại (dưới 550px), máy tính bảng (550–849px), máy tính và máy tính màn hình nét cao (2x). Muốn đổi banner thì thay các file này, giữ nguyên tên và kích thước.
 
-## Bài viết "Lắp đặt WiFi FPT" ở trang chủ
+## Bài viết "Gói cước WiFi FPT" ở trang chủ
 
 Nội dung nằm trong `index.html`, bên trong `<article class="bai-viet">`.
 
-- **Giá**: mọi giá trong bài lấy từ bảng 25 gói (`id="ftm-group-44"`) và đổi theo khu vực khách chọn. Khi có giá mới, sửa dữ liệu của bảng này, bài viết tự đổi theo.
-- **Phần tính tiền tháng đầu**: phí hòa mạng, mức giảm cho combo và ngày hết ưu đãi là ba thuộc tính `data-phi-hoa-mang`, `data-giam`, `data-giam-den` ở `<div class="bv-tinh">`. Qua ngày hết ưu đãi, phần này tự bỏ mức giảm.
-- **Sửa tay khi thay đổi**: ngày cập nhật và 299.000đ ở phần mở đầu, ưu đãi đến 31/01/2027 ở mục combo, quà trả trước ở mục chi phí, ngày ở ghi chú cuối bài.
+- **Giá**: mọi giá trong bài lấy từ bảng 27 gói (`id="ftm-group-44"`) và đổi theo khu vực khách chọn. Khi có giá mới, sửa dữ liệu của bảng này, bài viết tự đổi theo.
+- **Sửa tay khi thay đổi**: ngày cập nhật và 299.000đ ở phần mở đầu, mục phí hòa mạng, mục trả trước, ưu đãi đến 31/01/2027 ở mục combo, câu hỏi thường gặp (cả bản dành cho Google), ngày ở ghi chú cuối bài.
 - Khi khách đang đọc bài trên máy tính, thanh danh mục gói cước tạm ẩn, đọc xong thì hiện lại.
+
+### Bảng tính số tiền lúc bàn giao
+
+Cách tính nằm trong hàm `tinhTien()` của `js/article.js`:
+
+- **Trả sau**: chỉ phí hòa mạng. Cước tháng đầu trả ở kỳ sau.
+- **Trả trước 3, 6, 12 tháng**: cước cả kỳ cộng phí hòa mạng.
+- Bộ phát WiFi 6 cộng theo số chiếc. FPT Play Box 650 không có giá trên fpt.vn nên chỉ ghi "Nhân viên báo".
+- Khuyến mãi trả trước: chỉ ghi "có thể được áp dụng tặng camera hoặc tháng cước" cho kỳ 6 đến 12 tháng, không ghi con số hay cam kết.
+- Gói SpeedX hiện chữ "từ" trước tổng tiền, vì phí hòa mạng có thể cao hơn.
+
+Các con số sửa ở `<div class="bv-tinh">`:
+
+| Thuộc tính | Ý nghĩa |
+|---|---|
+| `data-phi-hoa-mang` | Phí hòa mạng |
+| `data-bo-phat` | Giá một bộ phát WiFi 6 (Access Point AX3000CV2) |
+| `data-giam`, `data-giam-den` | Phần trăm giảm cho combo và ngày cuối. Qua ngày này bảng tính tự bỏ mức giảm |
+
+Khi khách bấm "Nhận báo giá", lựa chọn trong bảng tính được gửi kèm tên gói trong form.
+
+### Địa chỉ mở thẳng từng mục
 
 Muốn khách mở thẳng một mục, thêm phần sau vào cuối địa chỉ trang. Khi đó popup ưu đãi không tự bật.
 
 | Nội dung | Thêm vào địa chỉ |
 |---|---|
-| Lắp đặt WiFi FPT, đầu bài | `#lap-dat-wifi-fpt` |
+| Gói cước WiFi FPT, đầu bài | `#goi-cuoc-wifi-fpt` |
 | Chọn gói theo số tầng, số thiết bị | `#chon-goi-wifi-fpt` |
-| Chi phí, phí hòa mạng | `#chi-phi-lap-mang-fpt` |
+| Trả sau, trả trước, bảng tính | `#chi-phi-mang-fpt` |
+| Phí hòa mạng là gì | `#phi-hoa-mang-fpt` |
 | Bảng giá theo khu vực | `#bang-gia-internet-fpt` |
 | Tốc độ từng gói | `#toc-do-internet-fpt` |
-| WiFi 7 | `#lap-wifi-7-fpt` |
+| WiFi 7 | `#wifi-7-fpt` |
 | Combo truyền hình | `#truyen-hinh-fpt` |
-| Thủ tục, giấy tờ | `#thu-tuc-lap-mang-fpt` |
-| Các bước lắp đặt | `#quy-trinh-lap-wifi-fpt` |
-| Phòng trọ, chung cư | `#lap-mang-phong-tro-chung-cu` |
+| Thủ tục, giấy tờ | `#thu-tuc-dang-ky-mang-fpt` |
+| Các bước đăng ký | `#quy-trinh-dang-ky-wifi-fpt` |
+| Phòng trọ, chung cư | `#mang-phong-tro-chung-cu` |
 | Cửa hàng, văn phòng | `#internet-cua-hang-van-phong` |
-| Nút đăng ký cuối bài | `#lap-dat-tai-nha` |
+| Nút đăng ký cuối bài | `#dang-ky-tu-van` |
 
+## Trang đích quảng cáo
+
+Trang chủ là trang khách mở ra khi bấm quảng cáo. Trang do nhân viên kinh doanh phụ trách, chỉ nhận thông tin và tư vấn gói cước. FPT Telecom khảo sát, triển khai, ký hợp đồng và thu phí.
+
+- **Từ dùng trên trang chủ và trong quảng cáo**: tư vấn, đăng ký gói cước, bảng giá, chọn gói.
+- **Từ cần tránh**: lắp đặt, lắp mạng, sửa chữa, cài đặt, hỗ trợ kỹ thuật, chính thức, tổng đài hỗ trợ. Google hạn chế quảng cáo dịch vụ hỗ trợ kỹ thuật của bên thứ ba.
+- **Phải giữ**: dòng ghi chú dưới form, chân trang ghi rõ ai phụ trách, số 1900 6600 dành cho khách đang dùng mạng.
+- **Tin tức**: trang chủ tự hiện 4 bài mới nhất. Bài có chữ "lắp" trong tiêu đề nên để ngày cũ hơn 4 bài đầu. Không viết bài hướng dẫn sửa lỗi mạng, đổi mật khẩu, xử lý thiết bị.
+- **Liên kết quảng cáo**: trỏ về trang chủ hoặc các mục ở bảng trên, không trỏ về từng bài tin tức.
+
+Kiểm tra nhanh: tìm chữ `lắp` trong `index.html`, kết quả phải bằng 0.
 ## Tin tức
 
 Mỗi bài là một thư mục trong `bai-viet/`, gồm `noi-dung.txt` và ảnh. Chạy `tao-bai-viet.cmd` (Windows) để tạo bài mới hoặc dựng lại trang. Công cụ tạo ra các file `tin-*.html` và `js/config/news-articles.js`, đừng sửa thẳng các file này. Cách làm từng bước: `bai-viet/HUONG-DAN.txt`.

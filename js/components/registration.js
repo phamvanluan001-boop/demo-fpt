@@ -40,8 +40,8 @@
 
   function close() { dismiss?.(); }
 
-  // item, quote: gói cước được bấm và hàm lấy giá của gói theo khu vực.
-  function open({ trigger, source = 'home', callback = false, upgrade = false, item = null, quote = null } = {}) {
+  // item, quote: gói cước được bấm và hàm lấy giá của gói theo khu vực. note: cách trả cước và thiết bị khách chọn ở bảng tính.
+  function open({ trigger, source = 'home', callback = false, upgrade = false, item = null, quote = null, note = '' } = {}) {
     close();
     const dialog = document.createElement('dialog');
     const titleId = 'ftm-registration-' + (++sequence);
@@ -71,6 +71,12 @@
       const price = document.createElement('strong');
       price.textContent = data.price;
       quoteLine.replaceChildren(price, data.priceSuffix + (data.kind !== 'package' ? '' : ' · ' + (data.priceMode === 'single' ? 'Giá toàn quốc' : data.regionLabel)));
+      if (note) {
+        const line = document.createElement('span');
+        line.className = 'ftm-reg-note';
+        line.textContent = 'Bạn đang chọn: ' + note;
+        quoteLine.append(line);
+      }
     }
     province.addEventListener('change', showQuote);
     product.addEventListener('change', showQuote);
@@ -96,7 +102,7 @@
         address: [ward, place.label].filter(Boolean).join(', '),
         region: province.value, website: website.value, pageUrl: location.href, source,
         ...(product.value === 'package'
-          ? { product: item.packageId, packageName: item.packageName }
+          ? { product: item.packageId, packageName: item.packageName + (note && ` (${note})`) }
           : { leadType: upgrade ? 'upgrade_request' : callback ? 'callback_request' : 'quick_register', services: [product.value] })
       };
       pending = submit.disabled = true;

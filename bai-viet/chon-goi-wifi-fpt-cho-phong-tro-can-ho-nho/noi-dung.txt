@@ -33,12 +33,12 @@ Trước khi góp chung, hãy thống nhất ai đứng tên hợp đồng và a
 4. Có cần chủ nhà xác nhận khi làm hợp đồng không?
 
 ## Sắp chuyển chỗ thì trả sau
-Nếu bạn thuê ngắn hạn, hãy trả cước từng tháng thay vì đóng trước cả năm. Nhớ hỏi rõ thời hạn sử dụng tối thiểu và khoản phải trả nếu ngừng sớm.
+Nếu bạn thuê ngắn hạn, hãy trả sau từng tháng thay vì đóng trước cả năm. Lúc nhận bàn giao bạn chỉ đóng phí hòa mạng, thường là 299.000đ. Nhớ hỏi rõ có phải đặt cọc không, thời hạn sử dụng tối thiểu và khoản phải trả nếu ngừng sớm.
 
 Khi dọn đi, chủ hợp đồng báo chuyển địa điểm, thường xong trong 1 đến 2 ngày làm việc. Nơi mới có hạ tầng FPT thì bạn giữ nguyên gói. Hãy hỏi trước phí chuyển.
 
 ## Dùng chung mạng cho an toàn
-Đổi mật khẩu WiFi khi có người chuyển đi. Các bước có trong bài [cách đổi mật khẩu WiFi FPT](tin-doi-mat-khau-wifi-fpt.html).
+Đổi mật khẩu WiFi khi có người chuyển đi, và đừng dùng lại mật khẩu của email hay ngân hàng.
 
 Xem [giá Giga và Sky tại khu vực của bạn](./#net), hoặc [gửi đăng ký](./#dang-ky) để nhân viên kiểm tra tòa nhà đã có cáp chưa.
 

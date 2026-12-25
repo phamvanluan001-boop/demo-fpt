@@ -1,0 +1,50 @@
+﻿Tiêu đề: Đọc bảng giá Internet: Mbps, Mesh, trả sau nghĩa là gì?
+Chuyên mục: Đời sống
+Ngày: 25/12/2026
+Tác giả:
+Mở đầu: Bảng giá Internet hay dùng chữ viết tắt. Hiểu bảy từ dưới đây, bạn tự so được các gói và biết trước mình phải trả những khoản nào.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Mbps không phải là MB
+Tốc độ mạng tính bằng Mbps, còn dung lượng file tính bằng MB. Một MB bằng 8 megabit, nên đường 300Mbps tải tối đa khoảng 37MB mỗi giây.
+
+Một file 10GB mất khoảng 4 phút rưỡi ở 300Mbps và 80 giây ở 1Gbps, nếu máy nhận kịp.
+
+## Tải xuống và tải lên
+- **Tải xuống**: xem phim, lướt web, tải game.
+- **Tải lên**: gửi file, livestream, camera lưu hình lên mạng.
+
+Gói Sky ghi 1Gbps và 300Mbps nghĩa là tải xuống nhanh hơn tải lên. Gói Meta ghi 1Gbps cho cả hai chiều, nên hợp với người hay gửi file lớn.
+
+## WiFi 6 và WiFi 7
+Đây là chuẩn phát sóng của modem, không phải tốc độ của gói. Modem WiFi 7 chỉ phát huy hết khi điện thoại, laptop của bạn cũng có WiFi 7. Máy đời cũ vẫn vào mạng bình thường.
+
+## F1, F2 và Mesh
+Mesh là bộ phát đặt thêm để sóng tới phòng xa, tầng trên. Chữ F1 là gói kèm một Mesh, F2 là kèm hai Mesh. Nhà một tầng thường chưa cần tới.
+
+Bạn xem thêm bài [khi nào cần gói F1, F2](tin-goi-wifi-fpt-co-mesh-cho-nha-nhieu-tang.html).
+
+## V.VIP
+Gói có chữ V.VIP kèm truyền hình FPT Play, trong đó có Ngoại hạng Anh. Theo giá Toàn quốc, Combo Giga V.VIP giá 220.000đ/tháng, hơn Internet Giga 25.000đ.
+
+## Trả sau và trả trước
+- **Trả sau**: dùng trước, trả tiền sau. Lúc nhận bàn giao, bạn chỉ đóng phí hòa mạng.
+- **Trả trước**: đóng luôn cước 3, 6 hoặc 12 tháng. Tùy khu vực, có nơi không áp dụng. Kỳ 6 đến 12 tháng có thể được áp dụng tặng camera hoặc tháng cước, nhân viên sẽ báo chi tiết.
+
+## Phí hòa mạng
+Khoản thu một lần khi đăng ký đường mạng mới, thường là 299.000đ tại FPT. Bảng giá nào ghi "chưa gồm phí hòa mạng" thì bạn cộng thêm khoản này vào lần đầu. Đọc thêm bài [phí hòa mạng là gì](tin-phi-hoa-mang-la-gi.html).
+
+## Thử đọc một dòng giá
+"Combo Sky V.VIP, 1Gbps/300Mbps, 239.000đ/tháng, đã gồm VAT, chưa gồm phí hòa mạng" có nghĩa là:
+- Tải xuống 1Gbps, tải lên 300Mbps.
+- Có truyền hình FPT Play, xem được Ngoại hạng Anh.
+- Mỗi tháng trả đúng 239.000đ, không cộng thêm thuế.
+- Lần đầu có thêm phí hòa mạng một lần.
+
+Giá còn đổi theo khu vực. Bạn [chọn nơi ở để xem đúng giá](./#net), hoặc [gửi đăng ký](./#dang-ky) để được đọc giúp bảng giá cho nhà mình.
+
+Giá trong bài lấy từ bảng giá của trang ngày 25/12/2026. Ảnh: fpt.vn.

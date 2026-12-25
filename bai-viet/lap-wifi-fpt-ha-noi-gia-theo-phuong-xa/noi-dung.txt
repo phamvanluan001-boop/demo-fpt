@@ -48,7 +48,7 @@ Hãy dựa vào tên đơn vị hành chính sau sáp nhập, không dựa vào 
 2. Chọn Hà Nội, rồi chọn phường hoặc xã.
 3. Xem lại [các gói Internet](./#net) và [các gói combo](./#combo) theo giá mới.
 
-Tháng đầu còn có phí hòa mạng, bạn xem ở [phần chi phí lắp mạng](./#chi-phi-lap-mang-fpt).
+Khi nhận bàn giao, bạn đóng thêm phí hòa mạng một lần. Trang chủ có [bảng tính trả sau, trả trước](./#chi-phi-mang-fpt) cho từng gói.
 
 [Gửi địa chỉ của bạn](./#dang-ky) để nhân viên kiểm tra hạ tầng và báo giá chính xác.
 

@@ -1,4 +1,4 @@
-/* Bài viết "Lắp đặt WiFi FPT" ở trang chủ. Phần tương tác nằm ở js/article.js.
+/* Bài viết "Gói cước WiFi FPT" ở trang chủ. Phần tương tác nằm ở js/article.js.
    bv-live: JavaScript đã chạy.  bv-dong: được phép chuyển động (không có khi máy bật giảm chuyển động).
    da-toi: phần tử đã cuộn tới. Không có các lớp này thì bài hiện đầy đủ ở trạng thái cuối. */
 .bai-viet {
@@ -241,37 +241,80 @@
 /* Mở thẳng một mục từ quảng cáo: bỏ khoảng chừa 56px mà main.css đặt lúc mới tải trang */
 :root:has(.bai-viet:target, .bai-viet :target) { scroll-padding-top: 0; }
 
-/* ---------- Tính tiền tháng đầu ---------- */
-.bv-tinh { display: grid; gap: 20px; margin-top: 24px; padding: 20px 16px 16px; border-radius: 20px; background: var(--nen); }
+/* ---------- Tính thử số tiền lúc bàn giao ---------- */
+.bv-tinh { display: grid; gap: 22px; margin-top: 28px; padding: 20px 16px 16px; border-radius: 20px; background: var(--nen); --o: #fff; --o-vien: #c9d5f2; }
+.bv-tinh-dau { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; }
+.bai-viet .bv-tinh-dau :is(h4, .bv-noi) { margin: 0; }
+.bai-viet .bv-tinh .bv-noi { font-size: 15px; }
+.bai-viet .bv-tinh .bv-noi button { background: var(--o); font-size: 15px; }
+.bv-tinh-chon { display: grid; align-content: start; gap: 22px; min-width: 0; }
+.bai-viet .bv-tinh fieldset { min-width: 0; }
 .bai-viet .bv-tinh legend { margin: 0 0 10px; font-weight: 700; }
 
-.bai-viet .bv-tinh label {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-height: 50px;
-  padding: 0 14px;
+.bv-o { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.bai-viet .bv-o label {
+  position: relative;
+  display: grid;
+  align-content: center;
+  gap: 1px;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  min-height: 68px;
+  margin: 0;
+  padding: 9px 14px;
+  border: 1.5px solid var(--o-vien);
   border-radius: 12px;
+  background-color: var(--o);
+  box-shadow: none;
+  color: var(--chu);
   cursor: pointer;
+  transition: border-color .15s, background-color .15s, box-shadow .2s;
 }
+.bv-o label span { color: var(--chu-phu); font-size: 15px; line-height: 21px; }
+.bv-o label b { font-size: 18px; line-height: 25px; font-variant-numeric: tabular-nums; }
+.bai-viet .bv-o input { position: absolute; width: 1px; height: 1px; min-height: 0; margin: 0; opacity: 0; }
+.bai-viet .bv-o .bv-goi-khac { padding-right: 34px; }
+.bv-goi-khac::after { content: ""; position: absolute; top: 50%; right: 15px; width: 8px; height: 8px; margin-top: -7px; border: solid var(--xanh); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+.bai-viet .bv-goi-khac select { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; margin: 0; padding: 0 14px; opacity: 0; font-family: inherit; font-size: 16px; cursor: pointer; }
+.bv-goi-khac :is(option, optgroup) { background: var(--o); color: var(--chu); }
+/* Ô đang chọn: viền xanh và dấu tích. "Gói khác" là select bắt buộc nên :valid nghĩa là đã chọn gói. */
+.bai-viet .bv-o label:has(input:checked, select:valid) { border-color: var(--xanh); box-shadow: inset 0 0 0 1px var(--xanh); }
+.bv-o label:has(input:checked, select:valid) span { color: var(--chu); font-weight: 600; }
+.bv-o label:has(input:checked)::after { content: ""; position: absolute; top: 14px; right: 13px; width: 6px; height: 11px; border: solid var(--xanh); border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+.bai-viet .bv-tinh label:has(:focus-visible) { outline: 3px solid var(--xanh); outline-offset: 2px; }
 
-.bai-viet .bv-tinh label:hover { background: rgba(255, 255, 255, .6); }
-.bai-viet .bv-tinh label:has(:checked) { background: #fff; box-shadow: 0 0 0 2px var(--xanh); }
-.bai-viet .bv-tinh label:has(:focus-visible) { outline: 3px solid var(--xanh); outline-offset: 3px; }
-.bai-viet .bv-tinh input { flex: none; width: 20px; height: 20px; min-height: 0; margin: 0; accent-color: var(--xanh); outline: 0; }
-.bv-tinh label b { margin-left: auto; font-variant-numeric: tabular-nums; }
+.bv-mua-them { display: grid; gap: 8px; }
+.bai-viet .bv-mua-them > * { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 68px; padding: 9px 14px; border: 1.5px solid var(--o-vien); border-radius: 12px; background: var(--o); }
+.bai-viet .bv-mua-them label { cursor: pointer; }
+.bv-mua-them b { display: block; font-size: 16px; line-height: 22px; }
+.bv-mua-them small { display: block; color: var(--chu-phu); font-size: 14px; line-height: 20px; text-wrap: balance; }
+.bai-viet .bv-mua-them input { flex: none; width: 24px; height: 24px; min-height: 0; margin: 0 8px 0 0; accent-color: var(--xanh); outline: 0; }
+.bv-dem { display: flex; flex: none; align-items: center; }
+.bai-viet .bv-dem button { width: 40px; min-height: 40px; border-radius: 10px; background: var(--nen); color: var(--chu); font-size: 20px; font-weight: 600; line-height: 1; cursor: pointer; transition: background-color .15s; }
+.bai-viet .bv-dem button:disabled { opacity: .45; cursor: default; }
+.bv-dem output { min-width: 32px; font-weight: 700; text-align: center; font-variant-numeric: tabular-nums; }
 
-.bv-hoa-don { align-self: start; padding: 22px 20px 20px; border-radius: 14px; background: #fff; }
-.bv-hoa-don dl > div { display: flex; align-items: baseline; gap: 8px; padding: 7px 0; }
-.bv-hoa-don dl > div::before { content: ""; order: 1; flex: 1; min-width: 16px; border-bottom: 2px dotted #b9c7ea; transform: translateY(-3px); }
+.bv-hoa-don { align-self: start; min-width: 0; padding: 22px 20px 20px; border-radius: 14px; background: var(--o); }
+.bai-viet .bv-hoa-don-ten { margin: 0 0 6px; font-size: 18px; font-weight: 700; line-height: 25px; text-wrap: balance; }
+.bv-hoa-don dl > div:not([hidden]) { display: flex; align-items: baseline; gap: 8px; padding: 7px 0; }
+.bv-hoa-don dl > div::before { content: ""; order: 1; flex: 1; min-width: 14px; border-bottom: 2px dotted #b9c7ea; transform: translateY(-3px); }
 .bv-hoa-don dd { order: 2; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .bai-viet .bv-hoa-don dt { color: var(--chu-phu); text-wrap: balance; }
-.bai-viet .bv-hoa-don .bv-tong { justify-content: space-between; margin-top: 6px; }
+.bv-hoa-don dl > .bv-tong:not([hidden]) { flex-wrap: wrap; justify-content: space-between; gap: 0 12px; margin-top: 8px; padding-top: 13px; border-top: 1px solid var(--ke); }
 .bv-hoa-don .bv-tong::before { content: none; }
 .bai-viet .bv-hoa-don .bv-tong dt { color: var(--chu); font-weight: 700; }
 .bai-viet .bv-hoa-don .bv-tong dd { font-size: 30px; font-weight: 700; line-height: 38px; letter-spacing: -.02em; }
-.bai-viet .bv-hoa-don p { margin-top: 6px; text-wrap: balance; }
+.bai-viet .bv-hoa-don p:not(.bv-hoa-don-ten) { margin-top: 8px; font-size: 16px; line-height: 25px; text-wrap: pretty; }
+.bai-viet .bv-hoa-don .bv-luu-y { margin-top: 12px; padding: 10px 14px; border-radius: 10px; background: #fff1df; color: #6b3a06; font-size: 15px; line-height: 23px; }
 .bai-viet .bv-hoa-don .bv-nut { width: 100%; margin-top: 16px; }
+.bai-viet .bv-hoa-don .bv-tam-tinh { margin-top: 14px; color: var(--chu-phu); font-size: 14px; line-height: 21px; }
+
+/* Lời nhắc hỏi trước khi chọn trả trước */
+.bv-hoi-truoc { margin-top: 28px; padding: 24px 20px; border-radius: 16px; background: #fff1df; }
+.bai-viet .bv-hoi-truoc h4 { margin: 0; }
+.bv-hoi-truoc p { max-width: 700px; margin-top: 8px; text-wrap: pretty; }
+.bv-hoi-truoc .bv-nut-vien { margin-top: 16px; }
 
 /* ---------- Dòng kê: tên bên trái, nội dung bên phải ---------- */
 .bai-viet .bv-dong-ke { margin-top: 14px; border-top: 1px solid var(--ke); }
@@ -337,7 +380,7 @@
 .bv-dong .bv-anh img { clip-path: inset(9% 7% round 16px); transition: clip-path 1.2s var(--em); }
 .bv-dong .bv-anh.da-toi img { clip-path: inset(0 round 16px); }
 
-/* ---------- Các bước lắp đặt ---------- */
+/* ---------- Các bước đăng ký ---------- */
 .bai-viet .bv-buoc { position: relative; margin-top: 30px; counter-reset: buoc; }
 .bv-buoc::before,
 .bv-buoc::after { content: ""; position: absolute; top: 18px; bottom: 60px; left: 17px; width: 3px; background: var(--ke); }
@@ -465,6 +508,9 @@
 
 @media (max-width: 599.98px) {
   .bv-hoa-don { padding: 18px 16px 16px; }
+  .bai-viet .bv-o label:not(.bv-goi-khac) { padding-inline: 12px; }
+  .bv-o label b { font-size: 17px; }
+  .bv-o label:has(input:checked)::after { top: 13px; right: 10px; width: 5px; height: 10px; }
   .bai-viet #ftm-group-44 .ftm-table-toolbar label { margin-left: 0; }
   .bai-viet .bv-kinh-doanh li { grid-template-columns: 1fr auto; }
   .bv-kinh-doanh div { grid-column: 1 / -1; }
@@ -482,7 +528,7 @@
 @media (max-width: 359.98px) {
   .bai-viet .bv-bang :is(th, td) { padding-left: 5px; font-size: 14px; }
   .bv-tinh { padding-inline: 10px; }
-  .bai-viet .bv-tinh label { gap: 8px; padding-inline: 10px; }
+  .bai-viet .bv-o label { padding-inline: 10px; }
 }
 
 @media (min-width: 601px) {
@@ -522,7 +568,10 @@
 }
 
 @media (min-width: 720px) {
-  .bv-tinh { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 28px; padding: 28px; }
+  .bv-tinh { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 24px 28px; padding: 28px; }
+  .bv-tinh-dau { grid-column: 1 / -1; }
+  .bv-hoa-don { position: sticky; top: calc(var(--dinh) + 24px); }
+  .bv-hoi-truoc { padding: 26px 28px 28px; }
 }
 
 @media (min-width: 1100px) {

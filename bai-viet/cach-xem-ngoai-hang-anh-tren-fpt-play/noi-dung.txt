@@ -34,7 +34,7 @@ Bạn có thể xem lại trận đã phát, tua nhanh hoặc xem đoạn tóm t
 Gói V.VIP xem Ngoại hạng Anh trên hai thiết bị cùng lúc, nội dung khác trên năm thiết bị. Nếu bị báo vượt giới hạn, hãy tắt trận đấu ở máy không dùng.
 
 ## Hình bị giật?
-Hãy cắm dây mạng cho TV, hoặc chuyển sang WiFi 5GHz nếu TV gần modem. Tạm dừng các máy đang tải file. Nếu cả nhà đều chậm, làm theo [7 việc tự kiểm tra](tin-wifi-fpt-cham-7-viec-tu-kiem-tra.html).
+Hãy cắm dây mạng cho TV, hoặc chuyển sang WiFi 5GHz nếu TV gần modem. Tạm dừng các máy đang tải file. Nếu cả nhà đều chậm, xem lại [chỗ đặt modem](tin-dat-modem-wifi-o-dau.html).
 
 Chưa có gói? Xem [combo Internet và truyền hình](./#combo).
 

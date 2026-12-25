@@ -1,4 +1,4 @@
-// Bài viết "Lắp đặt WiFi FPT" ở trang chủ (giao diện ở css/article.css).
+// Bài viết "Gói cước WiFi FPT" ở trang chủ (giao diện ở css/article.css).
 // Mọi giá trong bài đọc từ bảng giá ftm-group-44 theo khu vực khách đang chọn.
 (() => {
   'use strict';
@@ -30,24 +30,80 @@
   }
   const ghi = (chon, noiDung) => timHet(chon).forEach(el => { el.textContent = noiDung(el); });
 
-  const mayTinh = tim('.bv-tinh');
+  /* ---------- Tính thử số tiền lúc bàn giao ----------
+     Trả sau: chỉ đóng phí hòa mạng, cước trả theo kỳ sau khi dùng. Trả trước: đóng thêm cước cả kỳ. */
+  const nhom = timHet('tbody', bang), mayTinh = tim('.bv-tinh');
   const o = ten => tim(`[data-bv="${ten}"]`, mayTinh);
+  const mucTinh = ten => Number(mayTinh.dataset[ten]);
+  const goiSan = timHet('[name="bv-goi"]', mayTinh), goiKhac = o('goi-khac'), hop = o('hop');
+  let soBoPhat = 0;
+
+  // "Gói khác": các gói gia đình chưa có ô riêng. Gói doanh nghiệp tính theo hợp đồng nên không đưa vào.
+  nhom.filter(than => than.dataset.nhom !== 'Doanh nghiệp').forEach(than => {
+    const cum = document.createElement('optgroup');
+    cum.label = than.dataset.nhom;
+    cum.append(...timHet('[data-ftm-product-id]', than).map(hang => hang.dataset.ftmProductId)
+      .filter(id => !goiSan.some(nut => nut.value === id)).map(id => new Option(GOI[id].packageName, id)));
+    if (cum.childElementCount) goiKhac.append(cum);
+  });
+
+  const goiDangChon = () => goiKhac.value || goiSan.find(nut => nut.checked).value;
+  const thangTraTruoc = () => Number(tim('[name="bv-tra"]:checked', mayTinh).value);
+  // Gửi kèm khi khách bấm "Nhận báo giá", để nhân viên biết khách đang quan tâm cách trả nào.
+  const luaChon = () => [
+    thangTraTruoc() ? `trả trước ${thangTraTruoc()} tháng` : 'trả sau',
+    soBoPhat && `${soBoPhat} bộ phát WiFi 6`,
+    hop.checked && 'FPT Play Box 650'
+  ].filter(Boolean).join(', ');
+
   function tinhTien() {
-    const id = tim(':checked', mayTinh).value, cuoc = gia(id), phi = Number(mayTinh.dataset.phiHoaMang);
-    const conUuDai = Date.now() < Date.parse(mayTinh.dataset.giamDen + 'T23:59:59+07:00');
-    const giam = GOI[id].packageName.startsWith('Combo') && conUuDai ? Number(mayTinh.dataset.giam) : 0;
-    const thangDau = cuoc * (100 - giam) / 100;
-    o('nhan-cuoc').textContent = giam ? `Cước tháng đầu, đã giảm ${giam}%` : 'Cước tháng đầu';
-    o('cuoc').textContent = tien(thangDau);
-    o('hoa-mang').textContent = tien(phi);
-    o('tong').textContent = tien(thangDau + phi);
-    o('sau').textContent = giam
-      ? `Hai tháng tiếp theo ${tien(thangDau)}, từ tháng thứ tư ${tien(cuoc)} mỗi tháng.`
-      : `Từ tháng thứ hai còn ${tien(cuoc)} mỗi tháng.`;
+    // Gói vừa chọn chưa bán ở khu vực mới thì quay về Internet Sky.
+    if (!gia(goiDangChon())) { goiKhac.value = ''; goiSan.find(nut => nut.value === '11126').checked = true; }
+    const id = goiDangChon(), ten = GOI[id].packageName, cuoc = gia(id), thang = thangTraTruoc(), phi = mucTinh('phiHoaMang');
+    const speedX = ten.includes('SpeedX'), tu = speedX ? 'từ ' : '';
+    const giam = ten.startsWith('Combo') && Date.now() < Date.parse(mayTinh.dataset.giamDen + 'T23:59:59+07:00') ? mucTinh('giam') : 0;
+    const dong = soThang => tu + tien(cuoc * soThang + phi + soBoPhat * mucTinh('boPhat'));
+
+    o('ten-khac').textContent = goiKhac.value ? ten : 'Gói khác';
+    o('gia-khac').textContent = goiKhac.value ? tien(cuoc) : 'Chọn gói';
+    timHet('[data-bv-tra]', mayTinh).forEach(el => { el.textContent = dong(Number(el.dataset.bvTra)); });
+    o('ten').textContent = `${ten}, ${thang ? `trả trước ${thang} tháng` : 'trả sau'}`;
+    o('nhan-cuoc').textContent = thang ? `Cước ${thang} tháng` : 'Cước tháng đầu';
+    o('cuoc').textContent = thang ? tien(cuoc * thang) : 'Chưa phải đóng';
+    o('hoa-mang').textContent = tu + tien(phi);
+    o('bo-phat').parentElement.hidden = !soBoPhat;
+    o('nhan-bo-phat').textContent = `${soBoPhat} bộ phát WiFi 6`;
+    o('bo-phat').textContent = tien(soBoPhat * mucTinh('boPhat'));
+    o('gia-hop').parentElement.hidden = !hop.checked;
+    o('tong').textContent = dong(thang);
+
+    o('sau').textContent = !thang ? `Cước ${tien(cuoc)} mỗi tháng, trả theo kỳ sau khi đã dùng.` + (giam ? ` Chọn ưu đãi giảm ${giam}% thì 3 tháng đầu còn ${tien(cuoc * (100 - giam) / 100)} mỗi tháng.` : '')
+      : `Đã gồm cước ${thang} tháng đầu. Từ tháng thứ ${thang + 1}, cước ${tien(cuoc)} mỗi tháng.`;
+    const luuY = [
+      thang && 'Trả trước tùy khu vực, có nơi không áp dụng.',
+      thang >= 6 && 'Có thể được áp dụng tặng camera hoặc tháng cước, nhân viên sẽ báo chi tiết.',
+      thang && giam && `Chưa trừ ưu đãi giảm ${giam}% của combo, nhân viên xác nhận có dùng cùng lúc được không.`,
+      speedX && 'Gói SpeedX có nơi thu phí hòa mạng cao hơn mức này.',
+      hop.checked && (ten.startsWith('Combo') ? 'Combo có thể đã kèm đầu thu, bạn hỏi trước khi mua thêm.' : 'Tổng trên chưa gồm tiền FPT Play Box 650.')
+    ].filter(Boolean);
+    o('luu-y').hidden = !luuY.length;
+    o('luu-y').textContent = luuY.join(' ');
     tim('[data-bv-goi]', mayTinh).dataset.bvGoi = id;
   }
-  mayTinh.addEventListener('change', tinhTien);
-
+  mayTinh.addEventListener('change', event => {
+    if (event.target === goiKhac) goiSan.forEach(nut => { nut.checked = false; });
+    else if (goiSan.includes(event.target)) goiKhac.value = '';
+    tinhTien();
+  });
+  mayTinh.addEventListener('click', event => {
+    const nut = event.target.closest('[data-bv-dem]');
+    if (!nut) return;
+    soBoPhat = Math.min(5, Math.max(0, soBoPhat + Number(nut.dataset.bvDem)));
+    o('so-bo-phat').textContent = soBoPhat;
+    tim('[data-bv-dem="-1"]', mayTinh).disabled = !soBoPhat;
+    tim('[data-bv-dem="1"]', mayTinh).disabled = soBoPhat === 5;
+    tinhTien();
+  });
   function capNhatGia() {
     const noi = cot(), toanQuoc = vung.selected === 'toan-quoc', ten = window.FTM_CONFIG.regions[vung.selected].label;
     const cap = noi.endsWith('noi-thanh') ? 'phường' : noi.endsWith('ngoai-thanh') ? 'xã' : ''; // chỉ Hà Nội, TP.HCM
@@ -77,6 +133,11 @@
       const cua = tim('[data-gia]', dongGia).dataset.gia.split('@')[1];
       danhDau(dongGia, !toanQuoc && cua === (cap ? noi : 'tinh'), 'true');
     });
+    [...goiKhac.options].slice(1).forEach(dongChon => {
+      const cuoc = gia(dongChon.value);
+      dongChon.textContent = `${GOI[dongChon.value].packageName}: ${cuoc ? tien(cuoc) : 'chưa bán'}`;
+      dongChon.disabled = !cuoc;
+    });
     tinhTien();
   }
   ['fptLocationChanged', 'fptAddressChosen', 'ftmRegionRuleChanged'].forEach(ten => document.addEventListener(ten, capNhatGia));
@@ -87,14 +148,14 @@
     if (!nut) return;
     const hang = document.getElementById('ftm-group-44-p' + nut.dataset.bvGoi);
     const mo = () => window.FTMContact.open({
-      trigger: nut, source: 'bai-viet',
+      trigger: nut, source: 'bai-viet', note: mayTinh.contains(nut) ? luaChon() : '',
       item: window.FTMCatalog.data(hang), quote: noi => window.FTMCatalog.data(hang, noi)
     });
     if (window.FTMCatalog) mo(); else window.FTMAssets.load('catalog').then(mo);
   });
 
   /* ---------- Bảng giá đầy đủ: xem từng nhóm ---------- */
-  const nhom = timHet('tbody', bang), loc = tim('.bv-loc');
+  const loc = tim('.bv-loc');
   function xemNhom(chon) {
     nhom.forEach((than, i) => { than.hidden = i !== chon; });
     timHet('button', loc).forEach((nut, i) => nut.setAttribute('aria-pressed', String(i === chon)));

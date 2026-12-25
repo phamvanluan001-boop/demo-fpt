@@ -1,0 +1,42 @@
+﻿Tiêu đề: Mua camera gia đình tốn bao nhiêu trong năm đầu?
+Chuyên mục: Camera
+Ngày: 25/12/2026
+Tác giả:
+Mở đầu: Giá máy mới là một nửa. Một camera 400.000đ dùng thêm gói Cloud lưu 7 ngày sẽ tốn khoảng 820.000đ trong năm đầu, từ năm thứ hai còn 420.000đ tiền Cloud.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Ba khoản cần cộng
+- **Tiền máy**: Play 4 và IQ4S cùng giá 400.000đ trên trang này. Combo 3 camera giá 999.000đ.
+- **Tiền lưu hình**: Cloud trả theo tháng, hoặc thẻ nhớ mua một lần nếu máy hỗ trợ.
+- **Công triển khai tại nhà**: fpt.vn ghi giá camera chưa gồm khoản này. Hãy hỏi trước khi đặt.
+
+## Tính thử năm đầu
+Trên fpt.vn, Cloud lưu 7 ngày giá 35.000đ/tháng, lưu 15 ngày giá 50.000đ/tháng cho một camera. Cộng tiền máy và 12 tháng Cloud:
+- **Một camera, Cloud 7 ngày**: 400.000đ + 420.000đ = 820.000đ.
+- **Một camera, Cloud 15 ngày**: 400.000đ + 600.000đ = 1.000.000đ.
+- **Combo 3 camera, mỗi máy Cloud 7 ngày**: 999.000đ + 1.260.000đ = 2.259.000đ.
+
+Các số trên là tạm tính, chưa gồm công triển khai và chưa trừ ưu đãi.
+
+## Đang định đăng ký Internet?
+Hãy hỏi khuyến mãi trước khi mua camera riêng. Nhân viên tư vấn sẽ báo chi tiết khuyến mãi tại địa chỉ của bạn. Khi thanh toán trả trước 6 đến 12 tháng, bạn có thể được áp dụng tặng camera hoặc tháng cước.
+
+## Khi nào Cloud đáng tiền?
+- Camera đặt ngoài cổng, dễ bị lấy mất cả máy lẫn thẻ nhớ.
+- Bạn hay đi xa và cần xem lại từ điện thoại.
+- Chỗ đó cần giữ hình ít nhất một tuần.
+
+Thẻ nhớ hợp với camera trong nhà và người chỉ xem lại vài ngày gần nhất. Thẻ 64GB ghi liên tục giữ được khoảng ba ngày, theo bài [camera tự xóa video sau bao lâu](tin-camera-tu-xoa-video-sau-bao-lau.html).
+
+## Đừng mua nhiều hơn mức cần
+Nhà một cửa thường chỉ cần một máy nhìn ra lối vào. Mua thêm khi có sân sau, chỗ để xe hoặc cửa phụ bị khuất.
+
+Chưa biết chọn máy trong nhà hay ngoài trời, bạn đọc [Play 4 hay IQ4S](tin-camera-fpt-play-4-hay-iq4s.html).
+
+Xem [giá camera trên trang](./#ftm-group-43) hoặc [gửi đăng ký](./#dang-ky) để nhân viên tính đủ các khoản cho nhà bạn.
+
+**Nguồn:** [Bảng giá camera FPT](https://fpt.vn/tin-tuc/gia-camera-10509.html) và [giá Cloud](https://fpt.vn/tin-tuc/camera-bi-hack-16217.html), fpt.vn, xem ngày 25/12/2026. Giá máy theo bảng giá của trang.

@@ -1,0 +1,53 @@
+﻿Tiêu đề: Phí hòa mạng là gì? Vì sao đăng ký Internet lần đầu phải đóng
+Chuyên mục: Viễn thông công nghệ
+Ngày: 25/12/2026
+Tác giả:
+Mở đầu: Phí hòa mạng là khoản thu một lần khi bạn đăng ký đường Internet mới. Các nhà mạng lớn ở Việt Nam đều thu, mức phổ biến quanh 300.000đ. Tại FPT, mức thường gặp là 299.000đ.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Phí này trả cho việc gì?
+Một ngôi nhà chưa có mạng cần được đưa đường truyền tới tận nơi, đấu nối vào hệ thống của nhà mạng rồi kích hoạt dịch vụ. Phí hòa mạng thu cho phần việc ban đầu đó, nên bạn chỉ đóng một lần.
+
+Khoản này dễ bị nhầm với ba thứ khác:
+- **Không phải cước tháng**: cước trả cho việc sử dụng, tính theo từng kỳ.
+- **Không phải tiền modem**: modem WiFi đã có trong gói Internet FPT.
+- **Không phải phí tư vấn**: FPT Telecom thu khoản này, nhân viên tư vấn không thu.
+
+## Có phải chỉ FPT thu không?
+Không. Báo Hải Phòng đưa tin từ ngày 01/7/2023, cả ba nhà mạng lớn đều thu 300.000đ cho đường cáp quang mới. Đến năm 2026, Vietnambiz vẫn ghi mức 300.000đ cho lần đăng ký đầu tiên.
+
+Mỗi nhà mạng tự công bố mức của mình và có thể giảm theo từng đợt khuyến mãi. Vì vậy con số bạn được báo có thể khác với người quen đăng ký ở tỉnh khác hoặc vào tháng khác.
+
+## Khi nào phải đóng?
+Bạn đóng sau khi kỹ thuật viên bàn giao thiết bị và bạn ký hợp đồng, biên bản điện tử. Số tiền lúc đó tùy cách trả cước:
+- **Trả sau**: chỉ đóng phí hòa mạng. Cước tháng trả theo kỳ, sau khi đã dùng.
+- **Trả trước 3, 6 hoặc 12 tháng**: đóng phí hòa mạng cùng cước của cả kỳ.
+
+Ví dụ với gói Giga 195.000đ/tháng, giá Toàn quốc:
+- Trả sau: 299.000đ.
+- Trả trước 3 tháng: 884.000đ.
+- Trả trước 6 tháng: 1.469.000đ.
+- Trả trước 12 tháng: 2.639.000đ.
+
+Chính sách trả trước khác nhau theo khu vực và có nơi không áp dụng. Bài [trả trước hay trả hằng tháng](tin-tra-truoc-hay-tra-hang-thang-wifi-fpt.html) so sánh kỹ hơn.
+
+## Đóng cho ai, bằng cách nào?
+Bạn trả kỹ thuật viên của FPT Telecom khi nhận bàn giao, hoặc tự thanh toán qua ứng dụng Hi FPT, Zalo. Đơn vị nhận phải là FPT Telecom. Đừng chuyển tiền vào tài khoản cá nhân, kể cả khi người gọi tự xưng là nhân viên.
+
+## Khi nào số tiền khác 299.000đ?
+- **Gói SpeedX**: có nơi thu cao hơn các gói thông thường.
+- **Khuyến mãi theo khu vực**: có đợt giảm hoặc miễn phí hòa mạng.
+- **Nhà ở xa điểm đấu nối**: phần dây kéo thêm tính riêng, từ 5.000đ đến 10.000đ mỗi mét.
+
+## Ba câu nên hỏi trước khi ký
+1. Phí hòa mạng tại địa chỉ của tôi là bao nhiêu, đã gồm VAT chưa?
+2. Nhà tôi có phải trả thêm tiền dây không?
+3. Tổng số tiền tôi đóng lúc bàn giao là bao nhiêu?
+
+Bạn có thể thử từng gói trong [bảng tính ở trang chủ](./#chi-phi-mang-fpt). Đó là số tạm tính, nên hãy [để lại số điện thoại](./#dang-ky) để nhân viên báo đúng cho địa chỉ của bạn.
+
+**Nguồn:** [Chi phí lắp đặt WiFi](https://fpt.vn/tin-tuc/chi-phi-lap-dat-wifi-10141.html) và [Ưu đãi Internet FPT](https://fpt.vn/uu-dai-internet), fpt.vn; [Báo Hải Phòng](https://baohaiphong.vn/3-nha-mang-thu-phi-lap-dat-internet-cap-quang-347075.html), 04/7/2023; [Vietnambiz](https://vietnambiz.vn/internet-cap-quang-tang-gia-toi-thieu-len-gan-200000-dong-20263692251196.htm), 2026. Xem ngày 25/12/2026.

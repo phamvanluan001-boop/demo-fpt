@@ -82,6 +82,13 @@
   --chu-xanh: #a9c2ff;
   --vet-xanh: linear-gradient(110deg, transparent 42%, rgba(146, 178, 255, .22) 50%, transparent 58%);
   --ftm-location-text: var(--t-phu);
+  /* hiệu ứng rê chuột, xem css/effects.css */
+  --re-nen: var(--t-re);
+  --the-nen: #1b2540;
+  --bong-the: 0 16px 34px rgba(0, 0, 0, .5), 0 0 30px rgba(91, 134, 255, .14);
+  --quang-vien: 146, 178, 255;
+  --quang-nen: 110, 150, 255;
+  --quang-manh: .2;
 }
 
 :root[data-mau="toi"] :is(body, #wrapper, #main) { background-color: var(--t-nen); color: var(--t-chu); }
@@ -151,7 +158,6 @@
 }
 :root[data-mau="toi"] .ftm-group:has(> .ftm-carousel) { --the-chu: var(--t-chu); --the-chu-phu: var(--t-phu); --the-xanh: var(--t-xanh); --the-vien: var(--t-vien); }
 :root[data-mau="toi"] .ftm-group .ftm-grid > .ftm-card.ftm-layout-banner { background: #1b2540; }
-:root[data-mau="toi"] .ftm-group .ftm-grid > .ftm-card.ftm-layout-banner:hover { border-color: #5a6c98; }
 :root[data-mau="toi"] .ftm-group .ftm-grid > .ftm-layout-banner > .ftm-banner .ftm-badge { background: #14275c !important; }
 :root[data-mau="toi"] .ftm-group .ftm-grid > .ftm-layout-banner:not(.ftm-layout-specs) > .ftm-card-bandwidth { background: var(--t-noi); }
 :root[data-mau="toi"] .ftm-group .ftm-grid > .ftm-layout-banner .ftm-speed-track { stroke: #45547a; }
@@ -192,11 +198,11 @@
 :root[data-mau="toi"] .bai-viet .bv-nha { --chu: #14275c; --chu-phu: #4a5876; --xanh: #1f4fd8; --nen: #eef3ff; --ke: #d5dff5; }
 :root[data-mau="toi"] .bai-viet mark { background-image: linear-gradient(#7a4413, #7a4413); color: inherit; }
 :root[data-mau="toi"] .bai-viet .bv-nut-vien { background: var(--t-noi); }
-:root[data-mau="toi"] .bai-viet .bv-tinh label:hover { background: var(--t-re); }
-:root[data-mau="toi"] .bai-viet .bv-tinh label:has(:checked) { background: var(--t-khoi); }
-:root[data-mau="toi"] .bv-hoa-don { background: var(--t-khoi); }
+:root[data-mau="toi"] .bv-tinh { --o: var(--t-khoi); --o-vien: #43527a; }
+:root[data-mau="toi"] :is(.bv-hoi-truoc, .bai-viet .bv-hoa-don .bv-luu-y) { background: #3a2a18; color: #f8dfc0; }
+:root[data-mau="toi"] .bai-viet .bv-dem button { background: var(--t-noi); }
 :root[data-mau="toi"] .bv-hoa-don dl > div::before { border-color: var(--t-vien); }
-:root[data-mau="toi"] .bai-viet .bv-loc button:hover { background: var(--t-re); }
+:root[data-mau="toi"] .bai-viet :is(.bv-loc, .bv-noi, .bv-tinh .bv-noi) button:hover { background: var(--t-re); }
 :root[data-mau="toi"] .bai-viet .bv-loc button[aria-pressed="true"] { background: #2f5fe0; color: #fff; }
 :root[data-mau="toi"] .bv-buoc li::before { border-color: #2f5fe0; background: #2f5fe0; }
 :root[data-mau="toi"] .bv-dong .bv-buoc li:not(.da-toi)::before { background: var(--t-khoi); }
@@ -215,8 +221,8 @@
 /* Tin tức: thẻ, danh sách, trang bài viết */
 :root[data-mau="toi"] .tin-tuc { color: var(--t-chu); }
 :root[data-mau="toi"] .col > .col-inner.tin-tuc-khung { background: var(--t-khoi); }
-:root[data-mau="toi"] .tin-tuc a.tin-tuc__the { background: #1b2540; box-shadow: 0 0 0 1px var(--t-vien); color: var(--t-chu); }
-:root[data-mau="toi"] .tin-tuc a.tin-tuc__the:hover { box-shadow: 0 0 0 1px #5a6c98, 0 8px 24px rgba(0, 0, 0, .4); }
+:root[data-mau="toi"] .tin-tuc a.tin-tuc__the { background-color: #1b2540; box-shadow: 0 0 0 1px var(--t-vien); color: var(--t-chu); }
+:root[data-mau="toi"] .tin-tuc a.tin-tuc__the:hover { box-shadow: 0 0 0 1px #7f95cb, var(--bong-the); }
 :root[data-mau="toi"] :is(.tin-tuc__them, .tin-tuc a.tin-tuc__tat-ca, .danh-sach__trong a, .bai-viet__noi-dung a, .san-pham-lien-quan__the strong) { color: var(--t-xanh); }
 :root[data-mau="toi"] :is(.tin-tuc__the img, .bai-viet__anh, .bai-viet__noi-dung img, .lien-quan__the img) { background: var(--t-noi); }
 :root[data-mau="toi"] :is(.duong-dan, .san-pham-hot) { background: var(--t-khoi); }

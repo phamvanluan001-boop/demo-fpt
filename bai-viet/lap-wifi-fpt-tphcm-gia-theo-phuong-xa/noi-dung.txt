@@ -46,7 +46,7 @@ Nếu địa chỉ trước đây thuộc Bình Dương hoặc Bà Rịa - Vũng
 2. Chọn TP. Hồ Chí Minh, rồi chọn phường hoặc xã.
 3. Xem lại [các gói Internet](./#net) và [các gói combo](./#combo), giá đã đổi theo nơi bạn chọn.
 
-Số tiền tháng đầu còn có phí hòa mạng, bạn xem ở [phần chi phí lắp mạng](./#chi-phi-lap-mang-fpt).
+Khi nhận bàn giao, bạn đóng thêm phí hòa mạng một lần. Trang chủ có [bảng tính trả sau, trả trước](./#chi-phi-mang-fpt) cho từng gói.
 
 [Gửi địa chỉ của bạn](./#dang-ky) để nhân viên kiểm tra nơi lắp đã có cáp FPT chưa và báo giá chính xác.
 

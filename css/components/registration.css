@@ -97,6 +97,11 @@ dialog.ftm-registration {
   font-size: 20px;
 }
 
+.ftm-registration .ftm-reg-note {
+  display: block;
+  margin-top: 2px;
+}
+
 /* ---------- Các ô nhập ---------- */
 .ftm-registration form {
   display: grid;

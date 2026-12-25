@@ -8,13 +8,13 @@
   function openDialog(button){
     if(state.rule.locked||dialog)return;
     const box=dialog=node('dialog','ftm-region-dialog');box.setAttribute('aria-labelledby','ftm-region-title');box.tabIndex=-1;box.autofocus=true;
-    const header=node('header'),title=node('h2','','Chọn địa chỉ lắp đặt');title.id='ftm-region-title';
+    const header=node('header'),title=node('h2','','Chọn khu vực của bạn');title.id='ftm-region-title';
     const close=node('button','ftm-region-close');close.type='button';close.setAttribute('aria-label','Đóng chọn địa chỉ');close.onclick=()=>box.close();
     close.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg>';
     header.append(title,close);
     const notice=node('p','ftm-region-notice');
-    notice.innerHTML='<span aria-hidden="true">📍</span><span>Tỉnh/Thành phố đã cập nhật theo địa giới sau sáp nhập. Bạn chọn thêm <strong>phường/xã</strong> để được hỗ trợ đúng nơi lắp đặt.</span>';
-    const lead=node('p','ftm-region-lead','Bạn vui lòng xác nhận vị trí lắp đặt để cập nhật giá cước và ưu đãi chính xác nhất');
+    notice.innerHTML='<span aria-hidden="true">📍</span><span>Tỉnh/Thành phố đã cập nhật theo địa giới sau sáp nhập. Bạn chọn thêm <strong>phường/xã</strong> để xem đúng giá nơi bạn ở.</span>';
+    const lead=node('p','ftm-region-lead','Bạn chọn nơi sẽ dùng mạng để cập nhật giá cước và ưu đãi của khu vực');
     const province=node('select'),ward=node('select');province.setAttribute('aria-label','Tỉnh/Thành phố');ward.setAttribute('aria-label','Phường/Xã');
     const status=node('p','ftm-region-status');status.setAttribute('role','status');status.hidden=true;
     const retry=node('button','ftm-region-retry','Tải lại danh sách phường/xã');retry.type='button';retry.hidden=true;
