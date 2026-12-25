@@ -40,7 +40,6 @@ js/
   hover.js               Ghi vị trí chuột để quầng sáng trên thẻ đi theo (màu ở css/effects.css)
   signup.js              Giá theo khu vực ở khối đăng ký dưới banner (style ở css/signup.css)
   cards.js               Mũi tên lướt thẻ sản phẩm (giao diện thẻ ở css/cards.css)
-  footer.js              Cảnh linh vật Cáo, Cóc, Ong, Kiến phía trên chân trang (style ở css/footer.css)
   bottom-nav.js          Thanh điều hướng dưới cùng trên điện thoại (style ở css/bottom-nav.css)
   promo.js               Popup ưu đãi, hiện sau 25 giây hoặc khi cuộn 35% trang (style ở css/promo.css)
   tracking.js            Đo lượt gọi, nhắn Zalo, gửi form

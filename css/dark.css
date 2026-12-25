@@ -268,8 +268,7 @@
 :root[data-mau="toi"] .promo .vang { color: #14275c; }
 
 /* Chân trang, trang chính sách */
-:root[data-mau="toi"] .site-footer { --troi-tren: #0e1424; --troi-duoi: #24386f; --co: #2a4fa8; --co-dam: #17306f; --duong: #8a7a7c; --duong-vien: #5d4f5e; background: #0b1020; }
-:root[data-mau="toi"] .canh__troi { opacity: .22; }
+:root[data-mau="toi"] .site-footer { background: #0b1020; }
 :root[data-mau="toi"] .site-footer__bottom { background: #080c18; }
 :root[data-mau="toi"] .policy a { color: #ffb074; }
 :root[data-mau="toi"] .todo { background: #ffe58a; color: #3d2f00; }
