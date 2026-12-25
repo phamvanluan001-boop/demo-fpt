@@ -15,13 +15,18 @@
     return node;
   }
 
-  function picture(path, width, height) {
+  // thumb: ảnh nhỏ rộng 480px (nếu có), để điện thoại không phải tải ảnh lớn.
+  function picture(path, width, height, thumb, full = 1200) {
     const image = el('img');
     image.loading = 'lazy';
     image.decoding = 'async';
     image.width = width;
     image.height = height;
     image.alt = '';
+    if (thumb) {
+      image.sizes = 'auto, (max-width: 549px) 50vw, 300px';
+      image.srcset = `${thumb} 480w, ${path} ${full}w`;
+    }
     image.src = path;
     return image;
   }
@@ -41,8 +46,11 @@
     return `${weekday}, ngày ${shortDate(date)}${time ? ', ' + time : ''}`;
   }
 
-  const card = article => link(article.file, 'tin-tuc__the',
-    picture(article.image, 1200, 720),
+  // Địa chỉ bài viết không có đuôi .html, trùng với địa chỉ khai báo cho Google.
+  const address = article => article.file.replace(/\.html$/, '');
+
+  const card = article => link(address(article), 'tin-tuc__the',
+    picture(article.image, 1200, 720, article.thumb, article.width),
     el('div', 'tin-tuc__chu', el('h3', '', article.title), el('span', 'tin-tuc__them', 'Xem thêm')));
 
   // Trang chủ
@@ -95,8 +103,8 @@
     const others = articles.filter(article => article !== current);
     const same = others.filter(article => article.category === current.category);
     const rest = others.filter(article => article.category !== current.category);
-    related.append(...[...same, ...rest].slice(0, 8).map(article => link(article.file, 'lien-quan__the',
-      picture(article.image, 1200, 720),
+    related.append(...[...same, ...rest].slice(0, 8).map(article => link(address(article), 'lien-quan__the',
+      picture(article.image, 1200, 720, article.thumb, article.width),
       el('span', 'lien-quan__ngay', article.date ? shortDate(article.date) : categories[article.category] || 'Tin tức'),
       el('h3', '', article.title))));
 

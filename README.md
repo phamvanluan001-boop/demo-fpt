@@ -6,9 +6,14 @@ Trang giới thiệu và đăng ký dịch vụ Internet, truyền hình, camera
 
 ```
 index.html               Nội dung trang và dữ liệu gói cước (JSON)
-chinh-sach-bao-mat.html  Chính sách bảo mật (bản nháp, còn chỗ cần điền)
+chinh-sach-bao-mat.html  Chính sách bảo mật
 tin-tuc.html             Danh sách tin tức
 tin-*.html               Từng bài viết (do công cụ tạo ra)
+404.html                 Trang báo lỗi khi địa chỉ không tồn tại
+sitemap.xml              Danh sách trang cho Google (do công cụ tạo ra)
+robots.txt               Chỉ dẫn cho Google
+.htaccess                Cấu hình cho hosting (Mắt Bão...): https, bỏ www, bỏ đuôi .html
+_headers                 Cấu hình khi đặt web ở Cloudflare Pages
 tao-bai-viet.cmd         Công cụ viết bài: tạo bài mới, cập nhật trang
 bai-viet/                Nội dung và ảnh của từng bài
 cong-cu/                 Mã của công cụ và khuôn trang bài viết
@@ -34,7 +39,9 @@ js/
   signup.js              Giá theo khu vực ở khối đăng ký dưới banner (style ở css/signup.css)
   cards.js               Mũi tên lướt thẻ sản phẩm (giao diện thẻ ở css/cards.css)
   bottom-nav.js          Thanh điều hướng dưới cùng trên điện thoại (style ở css/bottom-nav.css)
-  promo.js               Popup ưu đãi (style ở css/promo.css)
+  promo.js               Popup ưu đãi, hiện sau 25 giây hoặc khi cuộn 35% trang (style ở css/promo.css)
+  tracking.js            Đo lượt gọi, nhắn Zalo, gửi form
+  config/tracking.js     Mã Google Tag Manager
   news.js                Thẻ tin, bài liên quan, chuyên mục, nút chia sẻ
   config/news.js         Chuyên mục và sản phẩm ở các trang tin
   config/news-articles.js Danh sách bài viết (do công cụ tạo ra)
@@ -109,6 +116,7 @@ Trang chủ là trang khách mở ra khi bấm quảng cáo. Trang do nhân viê
 - **Liên kết quảng cáo**: trỏ về trang chủ hoặc các mục ở bảng trên, không trỏ về từng bài tin tức.
 
 Kiểm tra nhanh: tìm chữ `lắp` trong `index.html`, kết quả phải bằng 0.
+
 ## Tin tức
 
 Mỗi bài là một thư mục trong `bai-viet/`, gồm `noi-dung.txt` và ảnh. Chạy `tao-bai-viet.cmd` (Windows) để tạo bài mới hoặc dựng lại trang. Công cụ tạo ra các file `tin-*.html` và `js/config/news-articles.js`, đừng sửa thẳng các file này. Cách làm từng bước: `bai-viet/HUONG-DAN.txt`.
@@ -123,16 +131,37 @@ Dùng tiện ích Live Server trong VS Code. Không nên mở thẳng `index.htm
 
 Hiện tại form gửi thẳng về email trong `js/config/forms.js` qua dịch vụ FormSubmit. Lần gửi đầu tiên phải mở hộp thư đó và bấm xác nhận. Khi bật được Google Sheet thì làm như sau, form sẽ tự chuyển sang Sheet. Bảng tính có cột trạng thái và ngày gọi lại, mỗi sáng có email nhắc khách cần gọi. Làm theo `google-apps-script/HUONG-DAN.md`, rồi dán URL vào `endpoint` trong `js/config/forms.js`. Khi `endpoint` và `email` đều trống, form không gửi dữ liệu đi đâu.
 
+## Đo lường (Google Tag Manager)
+
+Dán mã `GTM-XXXXXXX` vào `gtmId` trong `js/config/tracking.js`. Mã Google Analytics và Google Ads cài bên trong Tag Manager, không dán vào mã nguồn.
+
+Trang gửi 4 sự kiện, xử lý trong `js/tracking.js`:
+
+| Sự kiện | Khi nào |
+|---|---|
+| `goi_dien` | Khách bấm số điện thoại hoặc nút gọi |
+| `nhan_zalo` | Khách bấm Zalo |
+| `mo_form` | Khách mở hộp đăng ký |
+| `gui_form` | Google Sheet (hoặc FormSubmit) xác nhận đã nhận đăng ký |
+
+Trên máy của bạn và ở địa chỉ tạm (`github.io`, `pages.dev`), Tag Manager không chạy, để số liệu không lẫn lượt xem thử. Mở Console của trình duyệt sẽ thấy dòng `[Đo lường]`.
+
+## Google Search
+
+- Địa chỉ trang không có đuôi `.html` (`/tin-tuc`, `/tin-ten-bai`). Đừng đổi tên thư mục bài viết sau khi đã đăng, vì Google sẽ coi là trang mới.
+- `sitemap.xml` và danh sách bài trong `tin-tuc.html` do `tao-bai-viet.cmd` tạo ra. `robots.txt`, `404.html`, `_headers`, `.htaccess` sửa tay.
+- Bài không liên quan tới dịch vụ FPT ghi `Google: ẩn` trong `noi-dung.txt`. Khách vẫn đọc được, nhưng bài không vào sitemap và Google không đưa lên tìm kiếm.
+- Dữ liệu có cấu trúc của trang chủ nằm trong phần `<head>` của `index.html`. Khi đổi giá thấp nhất hoặc số điện thoại thì sửa cả ở đó.
+- Địa chỉ tạm tự chặn Google, chỉ `fptservice.vn` được đưa lên tìm kiếm.
+
 ## Kết nối bên ngoài
 
-Trang không dùng cookie. Khu vực khách chọn được nhớ trong thẻ trình duyệt đang mở (`sessionStorage`) để dùng chung giữa trang chủ và trang tin. Lựa chọn giao diện sáng/tối được nhớ trong `localStorage`. Kết nối ra ngoài duy nhất là tới FormSubmit (hoặc Google, khi đã bật Sheet), khi khách bấm gửi form. Liên kết Zalo và nút chia sẻ Facebook chỉ mở khi khách bấm vào.
-
-## Trước khi công khai
-
-Tìm `class="todo"` trong `chinh-sach-bao-mat.html`, thay các chỗ `[...]` bằng thông tin thật rồi bỏ thẻ `<mark>`.
-
-Bản demo đang chặn Google. Khi chạy chính thức, xóa dòng `<meta name="robots" content="noindex, nofollow"/>` trong `index.html`, `tin-tuc.html`, `chinh-sach-bao-mat.html` và `cong-cu/mau-bai-viet.html`, rồi chạy lại `tao-bai-viet.cmd` để cập nhật các bài viết.
+Khi đã dán mã Tag Manager, trang tải công cụ đo lường của Google và các công cụ đó có thể đặt cookie. Nội dung này đã ghi ở mục 5 của `chinh-sach-bao-mat.html`; thêm công cụ khác (Facebook Pixel, TikTok...) thì phải cập nhật mục đó. Khu vực khách chọn và nguồn quảng cáo được nhớ trong thẻ trình duyệt đang mở (`sessionStorage`). Lựa chọn giao diện sáng/tối được nhớ trong `localStorage`. Form gửi dữ liệu tới FormSubmit, hoặc Google Apps Script khi đã bật Sheet. Liên kết Zalo và nút chia sẻ Facebook chỉ mở khi khách bấm vào.
 
 ## Ảnh khi chia sẻ link
 
-Trang chủ dùng `assets/images/chia-se-trang-chu.jpg` (1200x630, theo chương trình đến 31/01/2027). Mỗi bài viết dùng ảnh chính của bài. Khi đổi tên miền, thay địa chỉ trong các thẻ `og:url`, `og:image` ở `index.html`, `tin-tuc.html`, `chinh-sach-bao-mat.html`, rồi chạy lại `tao-bai-viet.cmd` để cập nhật các bài viết.
+Trang chủ dùng `assets/images/chia-se-trang-chu.jpg` (1200x630, theo chương trình đến 31/01/2027). Mỗi bài viết dùng ảnh chính của bài.
+
+## Đổi tên miền
+
+Tránh đổi khi web đã chạy. Nếu buộc phải đổi: thay `https://fptservice.vn/` trong `index.html`, `tin-tuc.html`, `chinh-sach-bao-mat.html`, `robots.txt`, chạy lại `tao-bai-viet.cmd`, rồi chuyển hướng 301 từ tên miền cũ.

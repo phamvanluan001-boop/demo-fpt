@@ -50,4 +50,5 @@ Sau mỗi cuộc gọi, chọn lại ô **Trạng thái**. Bảng tự ghi giờ
 - Sau khi sửa `Code.gs`, vào **Triển khai → Quản lý các tùy chọn triển khai**, bấm sửa và chọn **Phiên bản mới**. URL giữ nguyên.
 - Đừng đổi tên trang tính "Đăng ký" hay thứ tự các cột. Có thể lọc, sắp xếp và thêm cột ở bên phải.
 - Google giới hạn số email gửi mỗi ngày. Khi vượt giới hạn, khách vẫn được ghi vào Sheet, cột Ghi chú hiện "Chưa gửi được email báo".
+- Cột **Nguồn quảng cáo** cho biết khách đến từ chiến dịch, từ khóa nào. Cột này trống khi khách không đến từ quảng cáo.
 - Bảng chứa thông tin cá nhân của khách. Chỉ chia sẻ đích danh cho đồng nghiệp cùng phụ trách, không bật "Bất kỳ ai có đường liên kết".

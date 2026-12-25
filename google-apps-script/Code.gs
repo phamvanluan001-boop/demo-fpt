@@ -12,7 +12,7 @@ var COLD_DAYS = 7;                               // số ngày không liên hệ
 var TIME_ZONE = 'Asia/Ho_Chi_Minh';
 
 var SHEET_NAME = 'Đăng ký';
-var HEADERS = ['Thời gian', 'Trạng thái', 'Họ tên', 'Số điện thoại', 'Dịch vụ / Gói cước', 'Địa chỉ', 'Gọi lại ngày', 'Ghi chú', 'Liên hệ lần cuối', 'Loại yêu cầu', 'Khu vực giá', 'Đồng ý chính sách', 'Trang gửi'];
+var HEADERS = ['Thời gian', 'Trạng thái', 'Họ tên', 'Số điện thoại', 'Dịch vụ / Gói cước', 'Địa chỉ', 'Gọi lại ngày', 'Ghi chú', 'Liên hệ lần cuối', 'Loại yêu cầu', 'Khu vực giá', 'Đồng ý chính sách', 'Trang gửi', 'Nguồn quảng cáo'];
 var COL = { time: 1, status: 2, name: 3, phone: 4, service: 5, address: 6, next: 7, note: 8, last: 9 };
 
 // next: số ngày tự hẹn gọi lại khi chọn trạng thái. null: không tự hẹn. closed: ngừng nhắc.
@@ -80,7 +80,7 @@ function doPost(e) {
       sheet.appendRow([
         new Date(), 'Mới', safeCell_(lead.name), "'" + lead.phone, safeCell_(lead.service), safeCell_(lead.address),
         '', [lead.before ? 'Khách đã gửi ' + lead.before + ' lần trước đó' : '', suspect ? 'Nghi spam' : ''].filter(Boolean).join('. '), '',
-        lead.type, safeCell_(lead.region), 'Có', safeCell_(lead.page)
+        lead.type, safeCell_(lead.region), 'Có', safeCell_(lead.page), safeCell_(lead.ads)
       ]);
       row = sheet.getLastRow();
       SpreadsheetApp.flush();
@@ -183,6 +183,7 @@ function notify_(lead) {
     ['Dịch vụ / Gói cước', lead.service],
     ['Địa chỉ', lead.address],
     ['Khu vực giá', lead.region],
+    ['Nguồn quảng cáo', lead.ads],
     ['Lưu ý', lead.before ? 'Khách đã gửi ' + lead.before + ' lần trước đó' : '']
   ].filter(function (line) { return line[1]; });
   var text = ['Số điện thoại: ' + lead.phone].concat(lines.map(function (line) { return line.join(': '); }), ['', 'Bảng khách hàng: ' + url]).join('\n');
@@ -203,7 +204,8 @@ function normalize_(data) {
     service: text_(data.packageName || (Array.isArray(services) ? services.join(', ') : ''), 200),
     address: text_(data.address || [values.street, values.ward, values.province].filter(Boolean).join(', '), 300),
     region: text_(data.region, 60),
-    page: text_(data.pageUrl, 300)
+    page: text_(data.pageUrl, 500),
+    ads: text_(data.ads, 500)
   };
 }
 
@@ -232,7 +234,7 @@ function formatSheet_(sheet) {
     return SpreadsheetApp.newConditionalFormatRule().whenTextEqualTo(name).setBackground(STATUSES[name].color)
       .setRanges([sheet.getRange(2, COL.status, count, 1)]).build();
   }));
-  [130, 130, 160, 120, 230, 260, 110, 240, 130, 160, 110, 130, 220].forEach(function (width, index) { sheet.setColumnWidth(index + 1, width); });
+  [130, 130, 160, 120, 230, 260, 110, 240, 130, 160, 110, 130, 220, 260].forEach(function (width, index) { sheet.setColumnWidth(index + 1, width); });
 }
 
 function countPhone_(sheet, phone) {

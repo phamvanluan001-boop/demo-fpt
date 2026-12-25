@@ -11,17 +11,31 @@ window.SITE_FORMS = {
   offlineMessage: 'Chưa gửi được yêu cầu. Vui lòng gọi 0908 047 460 để được tư vấn.'
 };
 
+// Báo cho Google đã có khách gửi form. Không gửi tên, số điện thoại hay địa chỉ của khách.
+function trackLead(payload) {
+  if (payload.website) return; // ô ẩn bị điền: nhiều khả năng là bot, không tính là chuyển đổi
+  window.siteTrack?.('gui_form', {
+    vi_tri: payload.source || 'form-tu-van',
+    goi_cuoc: payload.packageName || (payload.values?.services || payload.services || []).join(', ')
+  });
+}
+
 window.sendForm = async (payload, signal) => {
   const { endpoint, email, offlineMessage } = window.SITE_FORMS;
   // Khách đồng ý bằng cách bấm nút gửi, theo ghi chú hiện ngay dưới nút ở mọi form.
-  if (endpoint) return fetch(endpoint, {
-    method: 'POST',
-    credentials: 'omit',
-    // Apps Script không trả lời yêu cầu preflight, nên phải gửi JSON dưới dạng text/plain.
-    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-    body: JSON.stringify({ ...payload, consent: true }),
-    signal
-  });
+  if (endpoint) {
+    const saved = await fetch(endpoint, {
+      method: 'POST',
+      credentials: 'omit',
+      // Apps Script không trả lời yêu cầu preflight, nên phải gửi JSON dưới dạng text/plain.
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ ...payload, ads: window.siteAdSource?.() || '', consent: true }),
+      signal
+    });
+    // Chỉ tính là chuyển đổi khi Google Sheet xác nhận đã lưu.
+    saved.clone().json().then(result => { if (saved.ok && result.success === true) trackLead(payload); }).catch(() => {});
+    return saved;
+  }
   if (!email) throw new Error(offlineMessage);
 
   const v = payload.values || payload;
@@ -39,7 +53,8 @@ window.sendForm = async (payload, signal) => {
     'Dịch vụ / Gói cước': goi,
     'Địa chỉ': payload.address || [v.street, v.ward, v.province].filter(Boolean).join(', '),
     'Khu vực giá': window.FTM_CONFIG?.regions?.[payload.region]?.label,
-    'Trang gửi': payload.pageUrl
+    'Trang gửi': payload.pageUrl,
+    'Nguồn quảng cáo': window.siteAdSource?.()
   };
   Object.keys(thu).forEach(ten => { if (!thu[ten]) delete thu[ten]; });
 
@@ -56,5 +71,6 @@ window.sendForm = async (payload, signal) => {
     console.warn('FormSubmit:', response.status, result.message);
     throw new Error(offlineMessage);
   }
+  trackLead(payload);
   return { ok: true, json: async () => ({ success: true, message: 'Đã nhận yêu cầu. Chúng tôi sẽ gọi lại để tư vấn.' }) };
 };

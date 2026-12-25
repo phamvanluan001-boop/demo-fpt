@@ -4,6 +4,7 @@ Ngày: 07/10/2026
 Tác giả:
 Mở đầu: Một tấm biển chỉ khiến người ta chú ý. Muốn thành thói quen, lời nhắc cần gần gũi, được lặp lại và có người làm trước.
 Trạng thái:
+Google: ẩn
 
 // Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
 // Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.

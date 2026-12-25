@@ -4,6 +4,7 @@ Ngày: 05/10/2026
 Tác giả:
 Mở đầu: GTEL đổi tên thành Tổng công ty Công nghệ Công nghiệp Toàn cầu, viết tắt là GTINX. Doanh nghiệp trực thuộc Bộ Công an này chuyển trọng tâm sang công nghệ và công nghiệp an ninh.
 Trạng thái:
+Google: ẩn
 
 // Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
 // Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.

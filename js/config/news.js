@@ -17,8 +17,8 @@ window.FTM_NEWS = {
   // Giá là giá Toàn quốc; khi đổi giá trong index.html thì sửa cả ở đây.
   // related: true thì hiện ở cột "Sản phẩm liên quan".
   products: [
-    { name: 'Internet Giga', image: 'internet-giga.jpg', link: './#net', price: '195.000đ/tháng' },
-    { name: 'Internet Sky', image: 'internet-sky.jpg', link: './#net', price: '195.000đ/tháng' },
+    { name: 'Internet Giga', image: 'internet-giga.webp', link: './#net', price: '195.000đ/tháng' },
+    { name: 'Internet Sky', image: 'internet-sky.webp', link: './#net', price: '195.000đ/tháng' },
     { name: 'Combo Giga V.VIP', image: 'combo-giga-vvip-768.webp', link: './#combo', price: '220.000đ/tháng', related: true },
     { name: 'Combo Sky V.VIP', image: 'combo-sky-vvip-768.webp', link: './#combo', price: '239.000đ/tháng', related: true }
   ]

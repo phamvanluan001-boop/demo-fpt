@@ -4,6 +4,7 @@ Ngày: 24/12/2026
 Tác giả:
 Mở đầu: Hang băng là khu vực mới trong bản cập nhật ngày 08/12/2026, có trên Bedrock 26.70 và Java 26.4. Nhanh nhất là dùng lệnh locate, còn muốn giữ kiểu sinh tồn thì tìm dưới các vùng lạnh.
 Trạng thái:
+Google: ẩn
 
 // Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
 // Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.

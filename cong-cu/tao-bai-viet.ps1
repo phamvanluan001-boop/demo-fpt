@@ -24,6 +24,9 @@ function Canh-Bao([string]$Bai, [string]$Loi) {
 
 function Ma-Html([string]$Chu) { $Chu.Replace('&', '&amp;').Replace('<', '&lt;').Replace('>', '&gt;').Replace('"', '&quot;') }
 
+# Chữ đặt trong dữ liệu có cấu trúc (JSON-LD) của trang
+function Ma-Json([string]$Chu) { '"' + $Chu.Replace('\', '\\').Replace('"', '\"').Replace('<', '\u003c').Replace("`t", ' ') + '"' }
+
 # "Đăng ký WiFi 7" -> "dang-ky-wifi-7"
 function Ten-KhongDau([string]$Chu) {
   $tach = $Chu.ToLowerInvariant().Replace([string][char]0x111, 'd').Normalize([Text.NormalizationForm]::FormD)
@@ -60,8 +63,9 @@ function Dinh-Dang([string]$Chu) {
   $h = [regex]::Replace($h, '\*\*(.+?)\*\*', '<strong>$1</strong>')
   [regex]::Replace($h, '\[([^\]]+)\]\(((?:https?://|tel:|mailto:|\./|#|[\w-]+\.html)[^\s)]*)\)', {
     param($m)
-    $ngoai = if ($m.Groups[2].Value -match '^https?:') { ' target="_blank" rel="noopener noreferrer"' } else { '' }
-    '<a href="' + $m.Groups[2].Value + '"' + $ngoai + '>' + $m.Groups[1].Value + '</a>'
+    $dich = $m.Groups[2].Value
+    $ngoai = if ($dich -match '^https?:') { ' target="_blank" rel="noopener noreferrer"' } else { $dich = $dich -replace '^([\w-]+)\.html', '$1'; '' }
+    '<a href="' + $dich + '"' + $ngoai + '>' + $m.Groups[1].Value + '</a>'
   })
 }
 
@@ -117,7 +121,7 @@ function Doi-NoiDung([string]$Ma, [string[]]$Dong) {
 function Doc-Bai($ThuMuc, $ChuyenMuc) {
   $ma = $ThuMuc.Name
   $dong = [IO.File]::ReadAllText((Join-Path $ThuMuc.FullName 'noi-dung.txt')).Normalize() -split "`r?`n"
-  $truong = @{}; $than = @(); $biet = 'tiêu đề', 'chuyên mục', 'ngày', 'tác giả', 'mở đầu', 'trạng thái'
+  $truong = @{}; $than = @(); $biet = 'tiêu đề', 'chuyên mục', 'ngày', 'tác giả', 'mở đầu', 'trạng thái', 'google'
   for ($i = 0; $i -lt $dong.Count; $i++) {
     $c = $dong[$i].Trim()
     if ($c -match '^-{3,}$') { if ($i + 1 -lt $dong.Count) { $than = $dong[($i + 1)..($dong.Count - 1)] }; break }
@@ -152,6 +156,8 @@ function Doc-Bai($ThuMuc, $ChuyenMuc) {
     ma = $ma; file = "tin-$ma.html"; tieuDe = $truong['tiêu đề']; muc = $muc; ngay = $ngay
     tacGia = "$($truong['tác giả'])"; moDau = "$($truong['mở đầu'])"; anh = (Lay-Anh $ma "$($anhChinh.Name)"); html = $html
     nhap = "$($truong['trạng thái'])".ToLower() -eq 'nháp'; trong = $trong
+    anGoogle = "$($truong['google'])".ToLower() -eq 'ẩn'
+    anhNho = $(if (Test-Path -LiteralPath (Join-Path $ThuMuc.FullName 'anh-nho.webp')) { "bai-viet/$ma/anh-nho.webp" } else { '' })
   }
 }
 
@@ -176,18 +182,42 @@ function Cap-NhatTrang($ChuyenMuc) {
 
   foreach ($b in $bai) {
     $theDau = if ($b.moDau) { '  <meta name="description" content="' + (Ma-Html ($b.moDau -replace '\*\*', '')) + "`"/>`n" } else { '' }
-    if ($b.nhap -or $b.trong) { $theDau += "  <meta name=`"robots`" content=`"noindex`"/>`n" }
+    $b.hienGoogle = -not ($b.nhap -or $b.trong -or $b.anGoogle)
+    $theDau += '  <meta name="robots" content="' + $(if ($b.hienGoogle) { 'max-image-preview:large' } else { 'noindex' }) + "`"/>`n"
+    $b.duong = $b.file -replace '\.html$', ''
+    $schema = ''
     if ($diaChi) {
+      $theDau += "  <link rel=`"canonical`" href=`"$diaChi$($b.duong)`"/>`n"
       $the = [ordered]@{ 'og:type' = 'article'; 'og:locale' = 'vi_VN'; 'og:site_name' = 'WiFi FPT'; 'og:title' = Ma-Html $b.tieuDe }
       if ($b.moDau) { $the['og:description'] = Ma-Html ($b.moDau -replace '\*\*', '') }
-      $the['og:url'] = $diaChi + $b.file; $the['og:image'] = $diaChi + $b.anh.src; $the['og:image:width'] = $b.anh.w; $the['og:image:height'] = $b.anh.h
+      $the['og:url'] = $diaChi + $b.duong; $the['og:image'] = $diaChi + $b.anh.src; $the['og:image:width'] = $b.anh.w; $the['og:image:height'] = $b.anh.h
       foreach ($k in $the.Keys) { $theDau += "  <meta property=`"$k`" content=`"$($the[$k])`"/>`n" }
       $theDau += "  <meta name=`"twitter:card`" content=`"summary_large_image`"/>`n"
+
+      # Dữ liệu có cấu trúc: bài viết và đường dẫn Trang chủ > Tin tức > bài.
+      $tacGia = if ($b.tacGia) { '{"@type":"Person","name":' + (Ma-Json $b.tacGia) + '}' } else { '{"@type":"Organization","name":"WiFi FPT","url":' + (Ma-Json $diaChi) + '}' }
+      $phan = @('"@type":"Article"', ('"headline":' + (Ma-Json $b.tieuDe)))
+      if ($b.moDau) { $phan += '"description":' + (Ma-Json ($b.moDau -replace '\*\*', '')) }
+      $phan += '"image":[' + (Ma-Json ($diaChi + $b.anh.src)) + ']'
+      if ($b.ngay) { $phan += '"datePublished":' + (Ma-Json $(if ($b.ngay.Contains('T')) { $b.ngay + ':00+07:00' } else { $b.ngay })) }
+      $phan += '"author":' + $tacGia
+      $phan += '"publisher":{"@type":"Organization","name":"WiFi FPT","url":' + (Ma-Json $diaChi) + '}'
+      $phan += '"mainEntityOfPage":' + (Ma-Json ($diaChi + $b.duong)) + ',"inLanguage":"vi-VN"'
+      $buoc = @()
+      $viTri = 0
+      foreach ($o in @(@('Trang chủ', $diaChi), @('Tin tức', ($diaChi + 'tin-tuc')), @($b.tieuDe, ($diaChi + $b.duong)))) {
+        $viTri++
+        $buoc += '{"@type":"ListItem","position":' + $viTri + ',"name":' + (Ma-Json $o[0]) + ',"item":' + (Ma-Json $o[1]) + '}'
+      }
+      $schema = '  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{' + ($phan -join ',') + '},{"@type":"BreadcrumbList","itemListElement":[' + ($buoc -join ',') + "]}]}</script>`n"
     }
     $thay = @{
       NGUON = "$NhanDien bai-viet/$($b.ma)/noi-dung.txt. Đừng sửa file này: sửa noi-dung.txt rồi chạy tao-bai-viet.cmd."
       TIEU_DE = Ma-Html $b.tieuDe
+      # Google cắt tiêu đề dài, nên chỉ thêm tên trang khi còn chỗ.
+      TIEU_DE_THE = (Ma-Html $b.tieuDe) + $(if ($b.tieuDe.Length -le 50) { ' | WiFi FPT' } else { '' })
       DAU_TRANG = $theDau
+      SCHEMA = $schema
       MO_DAU = $(if ($b.moDau) { '        <p class="bai-viet__sapo">' + (Dinh-Dang $b.moDau) + "</p>`n" } else { '' })
       ANH = $b.anh.src; RONG = "$($b.anh.w)"; CAO = "$($b.anh.h)"
       NOI_DUNG = ($b.html | ForEach-Object { "          $_" }) -join "`n"
@@ -197,13 +227,39 @@ function Cap-NhatTrang($ChuyenMuc) {
   }
 
   $muc = foreach ($b in $bai) {
-    [ordered]@{ file = $b.file; title = $b.tieuDe; image = $b.anh.src; category = $b.muc; date = $b.ngay; author = $b.tacGia; draft = $b.nhap } | ConvertTo-Json -Compress
+    [ordered]@{ file = $b.file; title = $b.tieuDe; image = $b.anh.src; width = $b.anh.w; thumb = $b.anhNho; category = $b.muc; date = $b.ngay; author = $b.tacGia; draft = $b.nhap } | ConvertTo-Json -Compress
   }
   $js = "// $NhanDien bai-viet/. Đừng sửa file này: sửa noi-dung.txt của từng bài rồi chạy tao-bai-viet.cmd.`nwindow.FTM_ARTICLES = [`n  " + (@($muc) -join ",`n  ") + "`n];`n"
   if (Ghi-NeuKhac (Join-Path $Goc 'js\config\news-articles.js') $js) { $doi += 'js/config/news-articles.js' }
 
+  # Danh sách bài có sẵn trong tin-tuc.html, để máy tìm kiếm thấy đủ liên kết mà không cần chạy script.
+  $trangTin = Join-Path $Goc 'tin-tuc.html'
+  $chuTin = [IO.File]::ReadAllText($trangTin) -replace "`r`n", "`n"
+  $dau = '<!--DANH-SACH-->'; $cuoi = '<!--/DANH-SACH-->'
+  $i = $chuTin.IndexOf($dau); $j = $chuTin.IndexOf($cuoi)
+  if ($i -ge 0 -and $j -gt $i) {
+    $the = foreach ($b in $bai) {
+      if ($b.nhap) { continue }
+      $anhThe = if ($b.anhNho) { $b.anhNho } else { $b.anh.src }
+      '<a class="tin-tuc__the" href="' + $b.duong + '"><img loading="lazy" decoding="async" src="' + $anhThe + '" width="1200" height="720" alt=""><div class="tin-tuc__chu"><h3>' + (Ma-Html $b.tieuDe) + '</h3><span class="tin-tuc__them">Xem thêm</span></div></a>'
+    }
+    $chuTin = $chuTin.Substring(0, $i + $dau.Length) + "`n        " + (@($the) -join "`n        ") + "`n      " + $chuTin.Substring($j)
+    if (Ghi-NeuKhac $trangTin $chuTin) { $doi += 'tin-tuc.html' }
+  } else { Canh-Bao 'tin-tuc.html' 'không thấy chỗ đặt danh sách bài (DANH-SACH), bỏ qua bước này.' }
+
+  # Sơ đồ trang cho Google Search Console. Không gồm bài nháp, bài chưa có nội dung và bài ghi "Google: ẩn".
+  if ($diaChi) {
+    $hien = @($bai | Where-Object { $_.hienGoogle })
+    $moiNhat = @($hien | Where-Object { $_.ngay } | ForEach-Object { $_.ngay.Substring(0, 10) })[0]
+    $muc = @("  <url><loc>$diaChi</loc></url>")
+    $muc += "  <url><loc>${diaChi}tin-tuc</loc>" + $(if ($moiNhat) { "<lastmod>$moiNhat</lastmod>" } else { '' }) + '</url>'
+    foreach ($b in $hien) { $muc += "  <url><loc>$diaChi$($b.duong)</loc>" + $(if ($b.ngay) { "<lastmod>$($b.ngay.Substring(0, 10))</lastmod>" } else { '' }) + '</url>' }
+    $xml = "<?xml version=`"1.0`" encoding=`"UTF-8`"?>`n<urlset xmlns=`"http://www.sitemaps.org/schemas/sitemap/0.9`">`n" + ($muc -join "`n") + "`n</urlset>`n"
+    if (Ghi-NeuKhac (Join-Path $Goc 'sitemap.xml') $xml) { $doi += 'sitemap.xml' }
+  }
+
   Write-Host "`nCó $($bai.Count) bài. Trang chủ hiện 4 bài đầu, không tính bài nháp:"
-  foreach ($b in $bai) { Write-Host ("  {0,-10}  {1}{2}" -f $(if ($b.ngay) { $b.ngay.Substring(0, 10) } else { '(chưa có)' }), $b.tieuDe, $(if ($b.trong) { '  [chưa có nội dung]' } elseif ($b.nhap) { '  [nháp, đang ẩn]' } else { '' })) }
+  foreach ($b in $bai) { Write-Host ("  {0,-10}  {1}{2}" -f $(if ($b.ngay) { $b.ngay.Substring(0, 10) } else { '(chưa có)' }), $b.tieuDe, $(if ($b.trong) { '  [chưa có nội dung]' } elseif ($b.nhap) { '  [nháp, đang ẩn]' } elseif ($b.anGoogle) { '  [không đưa lên Google]' } else { '' })) }
 
   # Chỉ báo, không tự xóa.
   Get-ChildItem -LiteralPath $Goc -Filter 'tin-*.html' -File | Where-Object { ($bai | ForEach-Object { $_.file }) -notcontains $_.Name -and [IO.File]::ReadAllText($_.FullName).Contains("$NhanDien bai-viet/") } | ForEach-Object {

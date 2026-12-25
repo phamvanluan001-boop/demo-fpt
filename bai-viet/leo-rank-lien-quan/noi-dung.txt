@@ -4,6 +4,7 @@ Ngày: 23/04/2026
 Tác giả:
 Mở đầu: Bạn cần đạt cấp 6 và có ít nhất 5 tướng để chơi xếp hạng. Sau đó, nhìn bản đồ và giữ tướng tủ giúp ích nhiều hơn là đổi tướng liên tục.
 Trạng thái:
+Google: ẩn
 
 // Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
 // Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.

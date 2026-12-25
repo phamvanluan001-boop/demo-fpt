@@ -27,4 +27,7 @@ LƯU Ý
 - Bài ghi "Trạng thái: nháp" không hiện ở đâu trên website, chỉ xem được khi mở thẳng file tin-*.html.
 - Bài chưa có nội dung vẫn hiện trên website, nhưng Google chưa đưa vào kết quả tìm kiếm.
 - Nên dùng ảnh ngang, rộng khoảng 1200px, nhẹ hơn 700 KB.
+- Không bắt buộc: thêm ảnh nhỏ tên anh-nho.webp (rộng 480px) để thẻ tin mở nhanh hơn trên điện thoại.
+- Bài không liên quan tới dịch vụ FPT: ghi "Google: ẩn". Khách vẫn đọc được, nhưng Google không đưa bài vào tìm kiếm.
+- Bài khuyến mãi đã hết hạn: cập nhật ưu đãi mới vào chính bài đó, hoặc ghi "Trạng thái: nháp". Đừng đổi tên thư mục của bài đã đăng.
 - Mọi thứ trong thư mục bai-viet đều công khai khi tải lên GitHub, kể cả noi-dung.txt.
