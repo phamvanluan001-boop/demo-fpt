@@ -121,11 +121,11 @@ Dùng tiện ích Live Server trong VS Code. Không nên mở thẳng `index.htm
 
 ## Form đăng ký
 
-Form gửi về Google Sheet và Gmail qua Google Apps Script. Làm theo `google-apps-script/HUONG-DAN.md`, rồi dán URL vào `endpoint` trong `js/config/forms.js`. Khi `endpoint` còn trống, form không gửi dữ liệu đi đâu.
+Hiện tại form gửi thẳng về email trong `js/config/forms.js` qua dịch vụ FormSubmit. Lần gửi đầu tiên phải mở hộp thư đó và bấm xác nhận. Khi bật được Google Sheet thì làm như sau, form sẽ tự chuyển sang Sheet. Bảng tính có cột trạng thái và ngày gọi lại, mỗi sáng có email nhắc khách cần gọi. Làm theo `google-apps-script/HUONG-DAN.md`, rồi dán URL vào `endpoint` trong `js/config/forms.js`. Khi `endpoint` và `email` đều trống, form không gửi dữ liệu đi đâu.
 
 ## Kết nối bên ngoài
 
-Trang không dùng cookie. Khu vực khách chọn được nhớ trong thẻ trình duyệt đang mở (`sessionStorage`) để dùng chung giữa trang chủ và trang tin. Lựa chọn giao diện sáng/tối được nhớ trong `localStorage`. Kết nối ra ngoài duy nhất là tới Google, khi khách bấm gửi form. Liên kết Zalo và nút chia sẻ Facebook chỉ mở khi khách bấm vào.
+Trang không dùng cookie. Khu vực khách chọn được nhớ trong thẻ trình duyệt đang mở (`sessionStorage`) để dùng chung giữa trang chủ và trang tin. Lựa chọn giao diện sáng/tối được nhớ trong `localStorage`. Kết nối ra ngoài duy nhất là tới FormSubmit (hoặc Google, khi đã bật Sheet), khi khách bấm gửi form. Liên kết Zalo và nút chia sẻ Facebook chỉ mở khi khách bấm vào.
 
 ## Trước khi công khai
 
