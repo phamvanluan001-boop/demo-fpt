@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Xem thử hero banner</title>
+<script src="js/theme.js"></script>
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/page.css">
+<link rel="stylesheet" href="css/effects.css">
+<link rel="stylesheet" href="css/dark.css">
+<!-- ===== Dòng 1: thêm vào index.html, ngay sau css/page.css ===== -->
+<link rel="stylesheet" href="css/hero-slider.css">
+</head>
+<body>
+
+<!-- ===== CHÉP TỪ ĐÂY: thay cho thẻ <a class="hero-banner" ...>...</a> trong index.html =====
+     Không muốn dùng banner nào thì xóa cả thẻ <a> của banner đó.
+     Muốn thêm banner dự phòng thì chép thẻ <a> ở cuối trang này vào đây và thêm chữ hidden. -->
+<div class="hero-chieu" role="region" aria-label="Ưu đãi và dịch vụ nổi bật">
+    <a class="hero-banner dang-hien" href="#dang-ky" data-ten="Giảm 30% cước" data-het="2027-01-31">
+        <picture>
+            <source media="(max-width: 549px)" srcset="assets/images/hero/giam-30-cuoc-dien-thoai.webp 780w, assets/images/hero/giam-30-cuoc-dien-thoai-net.webp 1170w" sizes="100vw" width="780" height="1240">
+            <source media="(max-width: 849px)" srcset="assets/images/hero/giam-30-cuoc-may-tinh-bang.webp" width="1536" height="1024">
+            <img src="assets/images/hero/giam-30-cuoc-may-tinh.webp" srcset="assets/images/hero/giam-30-cuoc-may-tinh.webp 1920w, assets/images/hero/giam-30-cuoc-may-tinh-2x.webp 3840w" sizes="100vw" width="1920" height="720" fetchpriority="high" alt="Giảm 30% cước 3 tháng đầu khi đăng ký combo, đến 31/01/2027. Không cộng dồn với quà 30K FGold.">
+        </picture>
+        <span class="hero-mo" aria-hidden="true"></span>
+    </a>
+    <a class="hero-banner" href="#dang-ky" data-ten="Tặng 30K FGold" data-het="2027-01-31" hidden>
+        <picture>
+            <source media="(max-width: 549px)" srcset="assets/images/hero/tang-30k-fgold-dien-thoai.webp 780w, assets/images/hero/tang-30k-fgold-dien-thoai-net.webp 1170w" sizes="100vw" width="780" height="1240">
+            <source media="(max-width: 849px)" srcset="assets/images/hero/tang-30k-fgold-may-tinh-bang.webp" width="1536" height="1024">
+            <img src="assets/images/hero/tang-30k-fgold-may-tinh.webp" srcset="assets/images/hero/tang-30k-fgold-may-tinh.webp 1920w, assets/images/hero/tang-30k-fgold-may-tinh-2x.webp 3840w" sizes="100vw" width="1920" height="720" loading="lazy" decoding="async" alt="Tặng 30K FGold đổi ngàn quà tặng trên Hi FPT khi đăng ký mới, đến 31/01/2027. Không cộng dồn với giảm 30% cước.">
+        </picture>
+        <span class="hero-mo" aria-hidden="true"></span>
+    </a>
+    <a class="hero-banner" href="#dang-ky" data-ten="Tặng camera" hidden>
+        <picture>
+            <source media="(max-width: 549px)" srcset="assets/images/hero/tang-camera-dien-thoai.webp 780w, assets/images/hero/tang-camera-dien-thoai-net.webp 1170w" sizes="100vw" width="780" height="1240">
+            <source media="(max-width: 849px)" srcset="assets/images/hero/tang-camera-may-tinh-bang.webp" width="1536" height="1024">
+            <img src="assets/images/hero/tang-camera-may-tinh.webp" srcset="assets/images/hero/tang-camera-may-tinh.webp 1920w, assets/images/hero/tang-camera-may-tinh-2x.webp 3840w" sizes="100vw" width="1920" height="720" loading="lazy" decoding="async" alt="Tặng FPT Camera và 12 tháng lưu trữ Cloud khi trả trước từ 3 tháng, áp dụng tùy khu vực.">
+        </picture>
+        <span class="hero-mo" aria-hidden="true"></span>
+    </a>
+    <a class="hero-banner" href="#dang-ky" data-ten="Trúng TV Samsung" data-het="2027-01-31" hidden>
+        <picture>
+            <source media="(max-width: 549px)" srcset="assets/images/hero/trung-tv-samsung-dien-thoai.webp 780w, assets/images/hero/trung-tv-samsung-dien-thoai-net.webp 1170w" sizes="100vw" width="780" height="1240">
+            <source media="(max-width: 849px)" srcset="assets/images/hero/trung-tv-samsung-may-tinh-bang.webp" width="1536" height="1024">
+            <img src="assets/images/hero/trung-tv-samsung-may-tinh.webp" srcset="assets/images/hero/trung-tv-samsung-may-tinh.webp 1920w, assets/images/hero/trung-tv-samsung-may-tinh-2x.webp 3840w" sizes="100vw" width="1920" height="720" loading="lazy" decoding="async" alt="Cơ hội trúng Samsung AI Smart TV 55 inch 4K khi đăng ký combo có V.VIP, đến 31/01/2027.">
+        </picture>
+        <span class="hero-mo" aria-hidden="true"></span>
+    </a>
+    <a class="hero-banner" href="#dang-ky" data-ten="WiFi khắp nhà" hidden>
+        <picture>
+            <source media="(max-width: 549px)" srcset="assets/images/hero/wifi-khap-nha-dien-thoai.webp 780w, assets/images/hero/wifi-khap-nha-dien-thoai-net.webp 1170w" sizes="100vw" width="780" height="1240">
+            <source media="(max-width: 849px)" srcset="assets/images/hero/wifi-khap-nha-may-tinh-bang.webp" width="1536" height="1024">
+            <img src="assets/images/hero/wifi-khap-nha-may-tinh.webp" srcset="assets/images/hero/wifi-khap-nha-may-tinh.webp 1920w, assets/images/hero/wifi-khap-nha-may-tinh-2x.webp 3840w" sizes="100vw" width="1920" height="720" loading="lazy" decoding="async" alt="WiFi FPT phủ sóng khắp nhà. Nhà nhiều tầng có gói kèm Mesh.">
+        </picture>
+        <span class="hero-mo" aria-hidden="true"></span>
+    </a>
+    <a class="hero-banner" href="#dang-ky" data-ten="FPT Play" hidden>
+        <picture>
+            <source media="(max-width: 549px)" srcset="assets/images/hero/fpt-play-dien-thoai.webp 780w, assets/images/hero/fpt-play-dien-thoai-net.webp 1170w" sizes="100vw" width="780" height="1240">
+            <source media="(max-width: 849px)" srcset="assets/images/hero/fpt-play-may-tinh-bang.webp" width="1536" height="1024">
+            <img src="assets/images/hero/fpt-play-may-tinh.webp" srcset="assets/images/hero/fpt-play-may-tinh.webp 1920w, assets/images/hero/fpt-play-may-tinh-2x.webp 3840w" sizes="100vw" width="1920" height="720" loading="lazy" decoding="async" alt="Internet kèm truyền hình FPT Play. Xem phim, thể thao trên TV và điện thoại.">
+        </picture>
+        <span class="hero-mo" aria-hidden="true"></span>
+    </a>
+    <a class="hero-banner" href="#dang-ky" data-ten="Internet 195K" hidden>
+        <picture>
+            <source media="(max-width: 549px)" srcset="assets/images/hero/internet-195k-dien-thoai.webp 780w, assets/images/hero/internet-195k-dien-thoai-net.webp 1170w" sizes="100vw" width="780" height="1240">
+            <source media="(max-width: 849px)" srcset="assets/images/hero/internet-195k-may-tinh-bang.webp" width="1536" height="1024">
+            <img src="assets/images/hero/internet-195k-may-tinh.webp" srcset="assets/images/hero/internet-195k-may-tinh.webp 1920w, assets/images/hero/internet-195k-may-tinh-2x.webp 3840w" sizes="100vw" width="1920" height="720" loading="lazy" decoding="async" alt="Internet FPT chỉ từ 195K/tháng, modem WiFi 6 hoặc WiFi 7 theo từng gói.">
+        </picture>
+        <span class="hero-mo" aria-hidden="true"></span>
+    </a>
+    <!-- Banner có data-het tự ẩn sau 23:59 ngày đó, các banner còn lại vẫn chạy -->
+    <script>
+    (() => {
+        const khung = document.currentScript.parentElement;
+        khung.querySelectorAll('[data-het]').forEach(b => {
+            if (Date.now() > Date.parse(b.dataset.het + 'T23:59:59+07:00')) b.remove();
+        });
+        const dau = khung.querySelector('.hero-banner');
+        if (dau) { dau.hidden = false; dau.classList.add('dang-hien'); dau.querySelector('img').loading = 'eager'; }
+    })();
+    </script>
+</div>
+<!-- ===== ĐẾN ĐÂY ===== -->
+
+<!-- ===== BANNER DỰ PHÒNG: phần này chỉ để xem, không chép cả khối ===== -->
+<div style="position: relative; z-index: 2; display: grid; gap: 28px; margin-top: 120px; padding: 48px 0; background: #fff; color: #14275C">
+<h2 style="margin: 0; text-align: center; font-size: 28px; font-weight: 700">Banner dự phòng</h2>
+    <a class="hero-banner" href="#dang-ky" data-ten="WiFi 7">
+        <picture>
+            <source media="(max-width: 549px)" srcset="assets/images/hero/wifi-7-dien-thoai.webp 780w, assets/images/hero/wifi-7-dien-thoai-net.webp 1170w" sizes="100vw" width="780" height="1240">
+            <source media="(max-width: 849px)" srcset="assets/images/hero/wifi-7-may-tinh-bang.webp" width="1536" height="1024">
+            <img src="assets/images/hero/wifi-7-may-tinh.webp" srcset="assets/images/hero/wifi-7-may-tinh.webp 1920w, assets/images/hero/wifi-7-may-tinh-2x.webp 3840w" sizes="100vw" width="1920" height="720" loading="lazy" decoding="async" alt="Internet SpeedX dùng WiFi 7, kết nối đến 100 thiết bị.">
+        </picture>
+        <span class="hero-mo" aria-hidden="true"></span>
+    </a>
+    <a class="hero-banner" href="#dang-ky" data-ten="Chơi game">
+        <picture>
+            <source media="(max-width: 549px)" srcset="assets/images/hero/choi-game-muot-dien-thoai.webp 780w, assets/images/hero/choi-game-muot-dien-thoai-net.webp 1170w" sizes="100vw" width="780" height="1240">
+            <source media="(max-width: 849px)" srcset="assets/images/hero/choi-game-muot-may-tinh-bang.webp" width="1536" height="1024">
+            <img src="assets/images/hero/choi-game-muot-may-tinh.webp" srcset="assets/images/hero/choi-game-muot-may-tinh.webp 1920w, assets/images/hero/choi-game-muot-may-tinh-2x.webp 3840w" sizes="100vw" width="1920" height="720" loading="lazy" decoding="async" alt="Internet F-Game chơi mượt. Ultra Fast giảm độ trễ cho hơn 50 tựa game.">
+        </picture>
+        <span class="hero-mo" aria-hidden="true"></span>
+    </a>
+    <a class="hero-banner" href="#dang-ky" data-ten="FPT Camera">
+        <picture>
+            <source media="(max-width: 549px)" srcset="assets/images/hero/fpt-camera-dien-thoai.webp 780w, assets/images/hero/fpt-camera-dien-thoai-net.webp 1170w" sizes="100vw" width="780" height="1240">
+            <source media="(max-width: 849px)" srcset="assets/images/hero/fpt-camera-may-tinh-bang.webp" width="1536" height="1024">
+            <img src="assets/images/hero/fpt-camera-may-tinh.webp" srcset="assets/images/hero/fpt-camera-may-tinh.webp 1920w, assets/images/hero/fpt-camera-may-tinh-2x.webp 3840w" sizes="100vw" width="1920" height="720" loading="lazy" decoding="async" alt="Đi xa vẫn thấy nhà. FPT Camera nhận diện người, nói chuyện hai chiều.">
+        </picture>
+        <span class="hero-mo" aria-hidden="true"></span>
+    </a>
+    <a class="hero-banner" href="#dang-ky" data-ten="Lắp mạng tận nhà">
+        <picture>
+            <source media="(max-width: 549px)" srcset="assets/images/hero/lap-mang-tan-nha-dien-thoai.webp 780w, assets/images/hero/lap-mang-tan-nha-dien-thoai-net.webp 1170w" sizes="100vw" width="780" height="1240">
+            <source media="(max-width: 849px)" srcset="assets/images/hero/lap-mang-tan-nha-may-tinh-bang.webp" width="1536" height="1024">
+            <img src="assets/images/hero/lap-mang-tan-nha-may-tinh.webp" srcset="assets/images/hero/lap-mang-tan-nha-may-tinh.webp 1920w, assets/images/hero/lap-mang-tan-nha-may-tinh-2x.webp 3840w" sizes="100vw" width="1920" height="720" loading="lazy" decoding="async" alt="Lắp mạng WiFi FPT. Kỹ thuật viên đến tận nhà kéo cáp, đặt modem, cài WiFi.">
+        </picture>
+        <span class="hero-mo" aria-hidden="true"></span>
+    </a>
+    <a class="hero-banner" href="#dang-ky" data-ten="Hỗ trợ 24/7">
+        <picture>
+            <source media="(max-width: 549px)" srcset="assets/images/hero/ho-tro-24-7-dien-thoai.webp 780w, assets/images/hero/ho-tro-24-7-dien-thoai-net.webp 1170w" sizes="100vw" width="780" height="1240">
+            <source media="(max-width: 849px)" srcset="assets/images/hero/ho-tro-24-7-may-tinh-bang.webp" width="1536" height="1024">
+            <img src="assets/images/hero/ho-tro-24-7-may-tinh.webp" srcset="assets/images/hero/ho-tro-24-7-may-tinh.webp 1920w, assets/images/hero/ho-tro-24-7-may-tinh-2x.webp 3840w" sizes="100vw" width="1920" height="720" loading="lazy" decoding="async" alt="Hỗ trợ kỹ thuật 24/7. Cần tư vấn hay báo sự cố, gọi lúc nào cũng được.">
+        </picture>
+        <span class="hero-mo" aria-hidden="true"></span>
+    </a>
+</div>
+
+<!-- ===== Dòng 2: thêm vào index.html, trước thẻ </body> ===== -->
+<script src="js/hero-slider.js" defer></script>
+</body>
+</html>
