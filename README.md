@@ -149,6 +149,17 @@ Trang gửi 4 sự kiện, xử lý trong `js/tracking.js`:
 
 Trên máy của bạn và ở địa chỉ tạm (`github.io`, `pages.dev`), Tag Manager không chạy, để số liệu không lẫn lượt xem thử. Mở Console của trình duyệt sẽ thấy dòng `[Đo lường]`.
 
+## Tự động cập nhật (GitHub Actions)
+
+Mỗi lần Push lên nhánh `main`, GitHub chạy `.github/workflows/dua-len-web.yml`: gom tệp của web, kiểm tra liên kết và ảnh bằng `cong-cu/dong-goi.ps1`, rồi chép tệp đã đổi lên hosting qua FTP có mã hóa. Có lỗi thì dừng, web thật giữ nguyên.
+
+- Cài một lần: GitHub, Settings, Environments, tạo môi trường `web-that`, thêm 3 secret `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`. `FTP_SERVER` là tên máy chủ hosting đuôi `.azdigihost.com`, không phải tên miền.
+- Tài khoản FTP chỉ được vào đúng thư mục web của fptservice.vn.
+- Chạy thử hoặc chạy tay: tab Actions, "Đưa lên fptservice.vn", Run workflow. Ô "Chỉ chạy thử" đang chọn thì không chép gì.
+- Bật tự động: Settings, Secrets and variables, Actions, tab Variables, thêm biến `TU_DONG` với giá trị `co`. Xóa biến này để tắt.
+- Muốn bấm duyệt trước khi lên web: trong môi trường `web-that`, bật Required reviewers.
+- Đừng sửa tệp trực tiếp trên hosting, lần cập nhật sau có thể ghi đè. Thêm thư mục mới cho web thì thêm tên vào `ThuMuc` trong `cong-cu/dong-goi.ps1`.
+
 ## Google Search
 
 - Địa chỉ trang không có đuôi `.html` (`/tin-tuc`, `/tin-ten-bai`). Đừng đổi tên thư mục bài viết sau khi đã đăng, vì Google sẽ coi là trang mới.

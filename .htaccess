@@ -29,7 +29,7 @@ AddDefaultCharset utf-8
   RewriteRule ^([\w-]+)$ $1.html [L]
 </IfModule>
 
-<FilesMatch "(\.(md|ps1|cmd|gs)|^noi-dung\.txt|^HUONG-DAN\.txt|^_headers)$">
+<FilesMatch "(\.(md|ps1|cmd|gs)|^noi-dung\.txt|^HUONG-DAN\.txt|^_headers|^\.ftp-deploy-sync-state\.json)$">
   Require all denied
 </FilesMatch>
 

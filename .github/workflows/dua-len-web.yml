@@ -1,0 +1,76 @@
+# Tự đưa web lên fptservice.vn sau mỗi lần Push. Cách cài và dùng: mục "Tự động cập nhật" trong README.md.
+name: Đưa lên fptservice.vn
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      chay_thu:
+        description: Chỉ chạy thử (liệt kê tệp, không chép gì lên web)
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+# Hai lần Push sát nhau thì làm lần lượt, không chép chồng lên nhau.
+concurrency:
+  group: dua-len-web
+  cancel-in-progress: false
+
+jobs:
+  kiem-tra:
+    name: Kiểm tra web
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Đóng gói và kiểm tra liên kết, ảnh
+        shell: pwsh
+        run: ./cong-cu/dong-goi.ps1 -Ra "$env:RUNNER_TEMP/web"
+
+  dua-len:
+    name: Chép lên hosting
+    needs: kiem-tra
+    # Khi Push: chỉ chạy nếu đã đặt biến TU_DONG = co. Bấm Run workflow: luôn chạy.
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.TU_DONG == 'co')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # Tài khoản FTP nằm trong môi trường này. Thêm người duyệt ở đây nếu muốn bấm duyệt trước khi lên web.
+    environment:
+      name: web-that
+      url: https://fptservice.vn/
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Đóng gói
+        shell: pwsh
+        run: ./cong-cu/dong-goi.ps1 -Ra "$env:GITHUB_WORKSPACE/_dang"
+      # Chỉ chép tệp đã đổi, chỉ xóa tệp do chính nó từng chép. Tệp khác trên hosting được giữ nguyên.
+      - name: Chép qua FTP
+        uses: SamKirkland/FTP-Deploy-Action@110f9186c050f71550953127052e77650219c287 # v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          security: strict
+          local-dir: ./_dang/
+          server-dir: ./
+          timeout: 60000
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.chay_thu }}
+      - name: Xem web thật đã là bản mới chưa
+        if: github.event_name == 'push' || !inputs.chay_thu
+        run: |
+          for lan in 1 2 3 4 5; do
+            if curl -sSf --compressed -m 20 "https://fptservice.vn/?ban=$GITHUB_SHA" -o "$RUNNER_TEMP/web.html" && cmp -s "$RUNNER_TEMP/web.html" _dang/index.html; then
+              echo "Web thật đã cập nhật."; exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::Đã chép xong nhưng fptservice.vn chưa trả về bản mới. Kiểm tra thư mục của tài khoản FTP hoặc bộ nhớ tạm của hosting."
+          exit 1
