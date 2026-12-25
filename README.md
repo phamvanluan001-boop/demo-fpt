@@ -22,6 +22,7 @@ css/
   main.css               Style nền: lưới, menu, slider, tab
   ui-controls.css        Biến màu, tab, slider
   page.css               Style riêng cho từng khối trên trang
+  hero.css               Bốn ô nổi trên banner đầu trang, phóng to riêng khi rê chuột (kèm js/hero.js)
   header.css             Thanh header của trang chủ và trang tin (ô vị trí, nút đăng ký)
   article.css            Bài viết "Gói cước WiFi FPT" và bảng tính ở trang chủ
   buttons.css            Màu nút dùng chung mọi trang (đổi màu ở đầu file)
@@ -56,7 +57,7 @@ data/                    Danh sách tỉnh thành, phường xã
 assets/images, assets/fonts
 ```
 
-Banner đầu trang có 4 ảnh `assets/images/hero-*.webp`: điện thoại (dưới 550px), máy tính bảng (550–849px), máy tính và máy tính màn hình nét cao (2x). Muốn đổi banner thì thay các file này, giữ nguyên tên và kích thước.
+Banner đầu trang có 4 ảnh `assets/images/hero-*.webp`: điện thoại (dưới 550px), máy tính bảng (550–849px), máy tính và máy tính màn hình nét cao (2x). Muốn đổi banner thì thay các file này, giữ nguyên tên và kích thước. Nếu ảnh mới có bố cục khác, sửa vị trí bốn ô trong `css/hero.css`, hoặc bỏ lớp `hero-tach` ở thẻ banner trong `index.html` để tắt phần này.
 
 ## Bài viết "Gói cước WiFi FPT" ở trang chủ
 

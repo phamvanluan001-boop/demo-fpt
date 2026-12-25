@@ -1,0 +1,150 @@
+/* Banner đầu trang: ảnh gốc là nền, js/hero.js đặt bốn ô nhỏ lên trên. Rê chuột vào ô nào thì chỉ ô đó phóng to.
+   Mỗi ô dùng lại chính ảnh banner, cắt theo đường viền của ô. Vị trí tính theo ảnh trong assets/images/hero-*.webp,
+   nên thay ảnh có bố cục khác thì phải sửa lại vị trí và đường viền, hoặc bỏ lớp hero-tach ở thẻ banner trong index.html. */
+.hero-o {
+  position: absolute;
+  transition: scale .25s ease-out, filter .25s;
+}
+
+.hero-o i {
+  position: absolute;
+  inset: var(--nho-len) 0 0;
+  background: var(--anh-hero) var(--cho) / var(--co) no-repeat;
+  -webkit-mask: var(--hinh) 0 0 / 100% 100% no-repeat;
+  mask: var(--hinh) 0 0 / 100% 100% no-repeat;
+  pointer-events: none; /* phần modem, camera nhô lên không nhận chuột */
+}
+
+.hero-o i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--vet-sang) 100% 0 / 250% 100% no-repeat;
+  opacity: 0; /* chỉ hiện trong lúc vệt sáng lướt qua */
+}
+
+@keyframes hero-vet-sang {
+  from { background-position: 100% 0; opacity: 1; }
+  85% { opacity: 1; }
+  to { background-position: 0 0; opacity: 0; }
+}
+
+/* Giữ dải mờ ở đáy banner nằm trên các ô */
+.hero-tach::before {
+  z-index: 2;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .hero-o:hover {
+    z-index: 1;
+    scale: var(--phong-the);
+    filter: drop-shadow(0 10px 16px rgba(20, 39, 92, .3));
+  }
+
+  .hero-o:hover i::after {
+    animation: hero-vet-sang .9s ease-out;
+  }
+}
+
+/* ---------- Máy tính ---------- */
+.hero-o--ve {
+  inset: 20.556% 55% 8.889% 6.25%;
+  --nho-len: 0%;
+  --co: 258.065% 141.732%;
+  --cho: 10.204% 69.811%;
+  --hinh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='120 148 744 508' preserveAspectRatio='none'%3E%3Cpath d='M152 149H832A31 31 0 0 1 863 180V486A20 20 0 0 0 863 526V624A31 31 0 0 1 832 655H152A31 31 0 0 1 121 624V526A20 20 0 0 0 121 486V180A31 31 0 0 1 152 149Z'/%3E%3C/svg%3E");
+}
+
+.hero-o--modem {
+  inset: 20.556% 30.312% 35.556% 46.875%;
+  --nho-len: -27.215%;
+  --co: 438.356% 179.104%;
+  --cho: 60.729% 19.497%;
+  --hinh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='900 62 438 402' preserveAspectRatio='none'%3E%3Cpath d='M932 149H1306A31 31 0 0 1 1337 180V432A31 31 0 0 1 1306 463H932A31 31 0 0 1 901 432V180A31 31 0 0 1 932 149ZM1159 200V92Q1160 68 1186 66L1284 71Q1297 72 1297 86V200Z'/%3E%3C/svg%3E");
+}
+
+.hero-o--camera {
+  inset: 20.556% 6.25% 35.556% 70.938%;
+  --nho-len: -11.392%;
+  --co: 438.356% 204.545%;
+  --cho: 91.903% 30.435%;
+  --hinh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='1362 112 438 352' preserveAspectRatio='none'%3E%3Cpath d='M1394 149H1768A31 31 0 0 1 1799 180V432A31 31 0 0 1 1768 463H1394A31 31 0 0 1 1363 432V180A31 31 0 0 1 1394 149ZM1632 193A78 78 0 1 1 1788 193A78 78 0 1 1 1632 193Z'/%3E%3C/svg%3E");
+}
+
+.hero-o--chon {
+  inset: 67.778% 6.25% 8.889% 46.875%;
+  --nho-len: 0%;
+  --co: 213.333% 428.571%;
+  --cho: 88.235% 88.406%;
+  --hinh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='900 488 900 168' preserveAspectRatio='none'%3E%3Cpath d='M928 489H1086A14 14 0 0 0 1114 489H1772A27 27 0 0 1 1799 516V628A27 27 0 0 1 1772 655H1114A14 14 0 0 0 1086 655H928A27 27 0 0 1 901 628V516A27 27 0 0 1 928 489Z'/%3E%3C/svg%3E");
+}
+
+/* ---------- Máy tính bảng ---------- */
+@media (max-width: 849px) {
+  .hero-o--ve {
+    inset: 12.305% 4.167% 56.836% 4.167%;
+    --nho-len: 0%;
+    --co: 109.091% 324.051%;
+    --cho: 50% 17.797%;
+    --hinh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='64 126 1408 316' preserveAspectRatio='none'%3E%3Cpath d='M96 127H800A22 22 0 0 0 844 127H1440A31 31 0 0 1 1471 158V410A31 31 0 0 1 1440 441H844A22 22 0 0 0 800 441H96A31 31 0 0 1 65 410V158A31 31 0 0 1 96 127Z'/%3E%3C/svg%3E");
+  }
+
+  .hero-o--modem {
+    inset: 49.609% 50.781% 26.563% 4.167%;
+    --nho-len: -19.672%;
+    --co: 221.965% 350.685%;
+    --cho: 7.583% 62.842%;
+    --hinh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='64 460 692 292' preserveAspectRatio='none'%3E%3Cpath d='M92 509H728A27 27 0 0 1 755 536V724A27 27 0 0 1 728 751H92A27 27 0 0 1 65 724V536A27 27 0 0 1 92 509ZM586 560V490Q587 466 613 464L697 469Q710 470 710 484V560Z'/%3E%3C/svg%3E");
+  }
+
+  .hero-o--camera {
+    inset: 49.609% 4.167% 26.563% 50.781%;
+    --nho-len: -14.754%;
+    --co: 221.965% 365.714%;
+    --cho: 92.417% 63.441%;
+    --hinh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='780 472 692 280' preserveAspectRatio='none'%3E%3Cpath d='M808 509H1444A27 27 0 0 1 1471 536V724A27 27 0 0 1 1444 751H808A27 27 0 0 1 781 724V536A27 27 0 0 1 808 509ZM1280.5 555A80 80 0 1 1 1440.5 555A80 80 0 1 1 1280.5 555Z'/%3E%3C/svg%3E");
+  }
+
+  .hero-o--chon {
+    inset: 75.781% 4.167% 7.031% 4.167%;
+    --nho-len: 0%;
+    --co: 109.091% 581.818%;
+    --cho: 50% 91.509%;
+    --hinh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='64 776 1408 176' preserveAspectRatio='none'%3E%3Cpath d='M92 777H350A16 16 0 0 0 382 777H1444A27 27 0 0 1 1471 804V924A27 27 0 0 1 1444 951H382A16 16 0 0 0 350 951H92A27 27 0 0 1 65 924V804A27 27 0 0 1 92 777Z'/%3E%3C/svg%3E");
+  }
+}
+
+/* ---------- Điện thoại ---------- */
+@media (max-width: 549px) {
+  .hero-o--ve {
+    inset: 11.129% 5.128% 51.935% 5.128%;
+    --nho-len: 0%;
+    --co: 111.429% 270.742%;
+    --cho: 50% 17.647%;
+    --hinh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='40 138 700 458' preserveAspectRatio='none'%3E%3Cpath d='M70 139H710A29 29 0 0 1 739 168V450A20 20 0 0 0 739 490V566A29 29 0 0 1 710 595H70A29 29 0 0 1 41 566V490A20 20 0 0 0 41 450V168A29 29 0 0 1 70 139Z'/%3E%3C/svg%3E");
+  }
+
+  .hero-o--modem {
+    inset: 53.387% 51.538% 23.226% 5.128%;
+    --nho-len: -15.172%;
+    --co: 230.769% 371.257%;
+    --cho: 9.05% 68.212%;
+    --hinh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='40 618 338 334' preserveAspectRatio='none'%3E%3Cpath d='M68 663H350A27 27 0 0 1 377 690V924A27 27 0 0 1 350 951H68A27 27 0 0 1 41 924V690A27 27 0 0 1 68 663ZM245 710V647Q246 623 272 621L338 626Q351 627 351 641V710Z'/%3E%3C/svg%3E");
+  }
+
+  .hero-o--camera {
+    inset: 53.387% 5.128% 23.226% 51.538%;
+    --nho-len: 0%;
+    --co: 230.769% 427.586%;
+    --cho: 90.95% 69.684%;
+    --hinh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='402 662 338 290' preserveAspectRatio='none'%3E%3Cpath d='M430 663H712A27 27 0 0 1 739 690V924A27 27 0 0 1 712 951H430A27 27 0 0 1 403 924V690A27 27 0 0 1 430 663Z'/%3E%3C/svg%3E");
+  }
+
+  .hero-o--chon {
+    inset: 78.71% 5.128% 6.774% 5.128%;
+    --nho-len: 0%;
+    --co: 111.429% 688.889%;
+    --cho: 50% 92.075%;
+    --hinh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='40 976 700 180' preserveAspectRatio='none'%3E%3Cpath d='M68 977H184A14 14 0 0 0 212 977H712A27 27 0 0 1 739 1004V1128A27 27 0 0 1 712 1155H212A14 14 0 0 0 184 1155H68A27 27 0 0 1 41 1128V1004A27 27 0 0 1 68 977Z'/%3E%3C/svg%3E");
+  }
+}

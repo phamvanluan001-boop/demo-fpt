@@ -5,7 +5,6 @@
 :root {
   --phong-nut: 1.04;
   --phong-the: 1.02;
-  --phong-banner: 1.015;
   --vet-sang: linear-gradient(110deg, transparent 42%, rgba(255, 255, 255, .5) 50%, transparent 58%);
   --vet-sang-nut: linear-gradient(110deg, transparent 38%, rgba(255, 255, 255, .6) 50%, transparent 62%);
   --vet-xanh: linear-gradient(110deg, transparent 42%, rgba(31, 79, 216, .16) 50%, transparent 58%); /* cho nút nền trắng */
@@ -17,7 +16,6 @@
   --quang-vien: 31, 79, 216; /* màu quầng sáng ở viền thẻ */
   --quang-nen: 47, 111, 255; /* màu quầng sáng trong thẻ */
   --quang-manh: .1;
-  --sao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M12 0Q13 11 24 12Q13 13 12 24Q11 13 0 12Q11 11 12 0Z'/%3E%3C/svg%3E");
 }
 
 /* Độ sáng của quầng, khai báo kiểu số để hiện ra và tắt đi từ từ */
@@ -36,11 +34,6 @@
 @keyframes vet-sang-cho {
   0%, 82% { background-position: 100% 0; }
   100% { background-position: 0 0; }
-}
-
-@keyframes sao-nhay {
-  0%, 100% { opacity: 0; }
-  50% { opacity: .95; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -214,7 +207,7 @@
   }
 
   /* ---------- Vệt sáng trên ảnh ---------- */
-  :is(.ftm-layout-banner > .ftm-banner:has(img), .hero-banner picture, .fpt-ud .the a, .tin-tuc a.tin-tuc__the)::after {
+  :is(.ftm-layout-banner > .ftm-banner:has(img), .fpt-ud .the a, .tin-tuc a.tin-tuc__the)::after {
     content: "";
     position: absolute;
     inset: 0;
@@ -316,46 +309,5 @@
 
   :is(.site-footer a, .bai-viet__noi-dung a, .hoi-dap p a):hover {
     text-underline-offset: 6px;
-  }
-
-  /* ---------- Banner đầu trang: ảnh phóng nhẹ trong khung, vệt sáng và vài ngôi sao nhỏ ---------- */
-  .hero-banner picture {
-    position: relative;
-    display: block;
-    overflow: hidden;
-  }
-
-  .hero-banner::before {
-    z-index: 1; /* giữ dải mờ nằm trên ảnh */
-  }
-
-  .hero-banner img {
-    transition: scale .6s ease-out;
-  }
-
-  .hero-banner:hover img {
-    scale: var(--phong-banner);
-  }
-
-  .hero-banner:hover picture::after {
-    animation: vet-sang 1.3s ease-out both;
-  }
-
-  .hero-banner picture::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    background:
-      var(--sao) 45.5% 16% / 22px no-repeat,
-      var(--sao) 72% 12% / 16px no-repeat,
-      var(--sao) 5% 72% / 16px no-repeat,
-      var(--sao) 96% 60% / 20px no-repeat;
-    opacity: 0;
-    pointer-events: none;
-  }
-
-  .hero-banner:hover picture::before {
-    animation: sao-nhay 2.2s ease-in-out infinite;
   }
 }
