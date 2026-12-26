@@ -85,4 +85,12 @@ function Sua-DuongDan([string]$Ten, [string]$Mau) {
 Sua-DuongDan 'js/config/runtime.js' '(")((?:css|js)/[^"?]+\.(?:css|js))(")'
 foreach ($ten in $co) { if ($ten -match '\.html$') { Sua-DuongDan $ten '(\s(?:href|src)="/?)((?:css|js)/[^"?]+\.(?:css|js))(")' } }
 
+# Bỏ khoảng trắng đầu dòng của trang chủ cho nhẹ. Chỉ sửa trong bản đóng gói, vẫn giữ chỗ xuống dòng.
+# Ghi chú và nội dung thẻ script, style, pre, textarea được giữ nguyên từng ký tự.
+$duong = Join-Path $Ra 'index.html'
+$chu = $Latin.GetString([IO.File]::ReadAllBytes($duong))
+$moi = [regex]::Replace($chu, '(?ims)<!--.*?-->|<(script|style|pre|textarea)\b.*?</\1\s*>|^[ \t]+', { param($m) if ($m.Value[0] -eq '<') { $m.Value } else { '' } })
+if (($moi -replace '[ \t]', '') -cne ($chu -replace '[ \t]', '')) { Write-Host 'DỪNG: bỏ khoảng trắng làm đổi nội dung index.html.'; exit 1 }
+[IO.File]::WriteAllBytes($duong, $Latin.GetBytes($moi))
+
 Write-Host "ĐẠT: $($co.Count) tệp sẵn sàng đưa lên web, $($ma.Count) tệp CSS/JS có mã phiên bản."
