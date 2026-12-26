@@ -1,0 +1,43 @@
+﻿Tiêu đề: XGS-PON là gì? Công nghệ phía sau gói SpeedX
+Chuyên mục: Viễn thông công nghệ
+Ngày: 26/06/2026
+Tác giả:
+Mở đầu: XGS-PON là công nghệ cáp quang cho tốc độ tới 10Gbps ở cả chiều tải xuống lẫn tải lên. FPT dùng nó cho các gói SpeedX, đi cùng modem WiFi 7.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Khác công nghệ cũ ở đâu?
+- **GPON, công nghệ cũ hơn**: tải xuống 2,5Gbps, tải lên 1,25Gbps.
+- **XGS-PON**: 10Gbps ở cả hai chiều.
+
+Đây là sức chứa của công nghệ, không phải tốc độ mỗi nhà nhận được. Tốc độ ở nhà bạn vẫn theo gói đã đăng ký.
+
+## Bạn được lợi gì?
+- Gửi file, sao lưu, livestream nhanh ngang với tải xuống, vì hai chiều bằng nhau.
+- Theo FPT, sức chịu tải gấp 4 lần công nghệ cũ và nối được gần 100 thiết bị cùng lúc.
+
+## Các gói SpeedX trên trang
+- **SpeedX1**: 1Gbps hai chiều, modem WiFi 7, giá 350.000đ/tháng.
+- **SpeedX1 F1**: thêm một Access Point WiFi 7, giá 380.000đ/tháng.
+- **Combo SpeedX1 V.VIP**: thêm truyền hình FPT Play, giá 369.000đ/tháng.
+- **Combo SpeedX2 V.VIP**: 2Gbps hai chiều, giá 1.084.000đ/tháng.
+- **Combo SpeedX10 V.VIP**: 10Gbps hai chiều, giá 1.684.000đ/tháng.
+
+Đây là giá Toàn quốc ngày 26/12/2026, đã gồm VAT, chưa gồm phí hòa mạng.
+
+## Nhà nào nên nghĩ tới SpeedX?
+- Nhiều người, nhiều thiết bị dùng cùng lúc.
+- Có người livestream, dựng video hoặc gửi file nặng mỗi ngày.
+- Đã có điện thoại, laptop hỗ trợ WiFi 7.
+
+Máy đời cũ vẫn vào mạng được nhưng chạy theo chuẩn cũ của máy. Bài [WiFi 7 khác gì WiFi 6](tin-wifi-7-khac-wifi-6-co-nen-lap-speedx1.html) giúp bạn kiểm tra máy mình.
+
+## Địa chỉ của bạn đã có chưa?
+XGS-PON cần hạ tầng riêng nên chưa có ở mọi nơi. FPT Telecom cho biết đến giữa năm 2026 đã sẵn sàng khoảng 1,8 triệu cổng và dự kiến gần 3 triệu cổng vào cuối năm. Nhân viên sẽ kiểm tra theo địa chỉ trước khi bạn ký hợp đồng.
+
+Xem [các gói WiFi 7](./#wifi7) hoặc [gửi đăng ký](./#dang-ky) để hỏi nơi bạn ở.
+
+**Nguồn:** [Công nghệ XGSPON là gì?](https://fpt.vn/tin-tuc/cong-nghe-xgspon-tuong-lai-cua-internet-toc-do-cao-12090.html), đăng ngày 30/06/2025, [FPT ra mắt gói cước SpeedX](https://fpt.vn/tin-tuc/fpt-ra-mat-goi-cuoc-speedx-wi-fi-7-tren-ha-tang-xgs-pon-12720.html), đăng ngày 22/08/2025 và [Bằng khen về IPv6](https://fpt.vn/tin-tuc/fpt-telecom-nhan-bang-khen-cua-bo-khoa-hoc-va-cong-nghe-cho-dong-gop-phat-trien-ipv6-tai-viet-nam-14702.html), đăng ngày 26/06/2026, fpt.vn. Giá theo bảng giá của trang. Ảnh: fpt.vn.

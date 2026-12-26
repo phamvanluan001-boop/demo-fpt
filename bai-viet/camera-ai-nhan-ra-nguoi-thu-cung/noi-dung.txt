@@ -1,0 +1,44 @@
+﻿Tiêu đề: Camera AI nhận ra người, thú cưng thế nào?
+Chuyên mục: Camera
+Ngày: 27/07/2026
+Tác giả:
+Mở đầu: Camera thường báo mỗi khi có gì đó chuyển động. Camera AI xét xem đó là người, chó mèo hay lá cây rồi mới báo, nên bạn bớt nhận thông báo vô ích.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Camera AI làm gì trước khi báo?
+1. Thu hình liên tục.
+2. Xét xem vật đang chuyển động là người, vật nuôi hay thứ khác.
+3. So với vùng bạn muốn canh, ví dụ cửa chính hoặc chỗ để xe.
+4. Gửi thông báo kèm hình về điện thoại.
+
+anh-2.jpg | Camera AI tách riêng người và vật nuôi trong cùng một khung hình.
+
+## Nhận ra thú cưng để làm gì?
+Camera AI của FPT nhận ra chó và mèo, rồi lưu thành sự kiện riêng trong ứng dụng FPT Life. Nhờ đó bạn có thể:
+- Tìm lại lúc mèo đi qua cửa mà không phải tua cả ngày.
+- Biết khi chó mèo vào bếp hoặc phòng em bé.
+- Gọi chúng qua loa của camera, nếu máy có đàm thoại hai chiều.
+
+## Những điều camera không làm được
+- Không thay thiết bị định vị. Ra khỏi khung hình là camera không biết thú cưng ở đâu.
+- Không đúng trong mọi trường hợp. Ánh sáng, góc đặt và đồ vật che khuất đều ảnh hưởng.
+- Mất Internet thì không gửi được thông báo.
+
+## Đặt ở đâu để nhận rõ?
+- Nơi người hoặc thú cưng hay đi qua.
+- Đủ sáng, không bị đèn hay cửa sổ chiếu thẳng vào ống kính.
+- Không bị đồ đạc che mất.
+
+## Hai camera trên trang
+- **Play 4**: dùng trong nhà, xoay được, báo khi có người và khi trẻ khóc.
+- **IQ4S**: dùng ngoài trời, chống nước IP67, có đèn rọi và còi hú, nhìn đêm đến 30m.
+
+Giá trên trang ngày 26/12/2026 là 400.000đ mỗi chiếc. Tính năng có thể khác theo mẫu và phiên bản phần mềm, nên hãy hỏi trước mẫu bạn chọn có nhận ra chó mèo không.
+
+Đọc thêm bài [Play 4 hay IQ4S](tin-camera-fpt-play-4-hay-iq4s.html), hoặc [gửi đăng ký](./#dang-ky) để được tư vấn.
+
+**Nguồn:** [Camera AI là gì?](https://fpt.vn/tin-tuc/camera-ai-la-gi-tat-tan-tat-ve-cong-nghe-camera-thong-minh-14711.html), đăng ngày 29/06/2026 và [Tính năng nhận diện thú cưng](https://fpt.vn/tin-tuc/tinh-nang-nhan-dien-thu-cung-tren-camera-ai-fpt-14931.html), đăng ngày 27/07/2026, fpt.vn. Giá theo bảng giá của trang. Ảnh: fpt.vn.

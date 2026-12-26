@@ -42,7 +42,7 @@
       const payload={values,website:form.elements.namedItem('website').value,pageUrl:location.href};
       pending=true;submit.disabled=true;form.setAttribute('aria-busy','true');message('Đang gửi thông tin…');const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),25000);
       try{const response=await window.sendForm(payload,controller.signal);const result=await response.json();if(!response.ok||result.success!==true)throw Error(result.message||'Chưa gửi được thông tin.');form.dataset.submitted='1';const success=document.createElement('p');success.className='ftm-form-success';success.tabIndex=-1;success.setAttribute('role','status');success.textContent=result.message;form.replaceChildren(success);success.focus({preventScroll:true});}
-      catch(error){message(error.name==='AbortError'?'Chưa xác nhận được kết quả. Vui lòng chờ một phút hoặc liên hệ hotline.':error.message,true);submit.disabled=false;}
+      catch(error){message(error.name==='AbortError'?'Chưa xác nhận được kết quả. Vui lòng chờ một phút hoặc gọi số điện thoại ở cuối trang.':error.message,true);submit.disabled=false;}
       finally{clearTimeout(timer);pending=false;form.removeAttribute('aria-busy');}
     });
   }

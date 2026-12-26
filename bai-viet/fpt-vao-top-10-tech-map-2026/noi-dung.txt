@@ -1,0 +1,33 @@
+﻿Tiêu đề: Wi-Fi 7, Camera Brain, FPT Play vào Top 10 Tech & Map 2026
+Chuyên mục: Tin FPT
+Ngày: 18/11/2026
+Tác giả:
+Mở đầu: Ngày 18/11/2026, FPT Telecom được xếp vào Top 10 Doanh nghiệp Công nghệ số Việt Nam ở ba lĩnh vực, gắn với WiFi 7, FPT Camera Brain và FPT Play.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Ba lĩnh vực
+- **Hạ tầng số, trung tâm dữ liệu và kết nối**: FPT Wi-Fi 7.
+- **IoT, điện toán biên và thiết bị thông minh**: FPT Camera Brain.
+- **Truyền thông số và kinh tế sáng tạo**: ứng dụng FPT Play.
+
+Chương trình do Hiệp hội Phần mềm và Dịch vụ CNTT Việt Nam (VINASA) tổ chức.
+
+## Mỗi sản phẩm làm được gì?
+**FPT Wi-Fi 7** có trong các gói SpeedX, chạy trên đường cáp XGS-PON, tốc độ đến 10Gbps hai chiều và nối gần 100 thiết bị cùng lúc.
+
+**FPT Camera Brain** là phần mềm AI chạy ngay trên camera, xử lý hơn 20 bài toán như nhận khuôn mặt, đọc biển số, đếm người. Hình được phân tích tại chỗ nên camera phản hồi nhanh hơn.
+
+**FPT Play** có hơn 35 triệu người dùng, giữ bản quyền Ngoại hạng Anh đến hết mùa 2030/31 và V.League giai đoạn 2023 - 2027.
+
+Đây là số liệu FPT công bố.
+
+## Danh sách này giúp gì khi chọn gói?
+Đây là đánh giá của hiệp hội ngành về doanh nghiệp, không phải phép đo mạng tại nhà bạn. Khi chọn gói, hãy xem hạ tầng ở địa chỉ của mình, số thiết bị và diện tích nhà. Số đo tốc độ thực tế có trong bài [nPerf 2026](tin-fpt-telecom-dan-dau-nperf-2026.html).
+
+Đọc tiếp: [XGS-PON là gì](tin-xgs-pon-la-gi-goi-speedx.html), [FPT Camera nhận hai giải công nghệ](tin-fpt-camera-hai-giai-cong-nghe-2026.html), [gói V.VIP xem được gì](tin-goi-fpt-play-v-vip-xem-duoc-gi.html).
+
+**Nguồn:** [Wi-Fi 7, FPT Camera Brain và FPT Play được vinh danh](https://fpt.vn/tin-tuc/wi-fi-7-fpt-camera-brain-va-fpt-play-duoc-vinh-danh-tai-vietnam-top-10-tech-map-2026-15899.html), fpt.vn, đăng ngày 18/11/2026. Ảnh: fpt.vn.

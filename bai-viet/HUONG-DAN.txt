@@ -22,12 +22,48 @@ Sửa noi-dung.txt hoặc thay ảnh trong thư mục của bài, rồi làm bư
 XÓA BÀI
 Xóa thư mục của bài và file tin-(tên thư mục).html, rồi làm bước 3 và 4.
 
+CHỌN BÀI TỪ FPT.VN ĐỂ DIỄN GIẢI LẠI
+
+Trang này do nhân viên kinh doanh phụ trách, chỉ tư vấn và nhận đăng ký gói mới. Google hạn chế trang
+không phải của hãng mà hướng dẫn sửa lỗi, nhận cuộc gọi tổng đài hoặc tự nhận là trang hỗ trợ của hãng.
+Vì vậy trước khi viết, hãy xem bài gốc thuộc nhóm nào dưới đây.
+
+Nên viết
+- Chọn gói Internet, WiFi, combo, FPT Play, camera theo kiểu nhà, số người, cách dùng.
+- Giải thích từ ngữ: Mbps, tải lên, băng tần, Mesh, phí hòa mạng, trả trước, Cloud.
+- Thủ tục đăng ký, giấy tờ, thời gian chờ.
+- Tin FPT Telecom: hạ tầng, giải thưởng, hoạt động cộng đồng, bản quyền thể thao.
+- Khuyến mãi của FPT còn hạn, ghi rõ ngày kết thúc.
+
+Không viết
+- Sửa lỗi mạng, khởi động lại, đưa modem về mặc định, cấu hình modem, nâng cấp phần mềm thiết bị.
+- Đổi hoặc tìm lại mật khẩu, khôi phục tài khoản, khôi phục video đã mất.
+- Sửa chữa, bảo trì, bảo hành, đổi trả thiết bị.
+- Dịch vụ, voucher, ví điện tử, cửa hàng của hãng khác. So sánh với nhà mạng khác.
+- Phim, game, lễ Tết, sự kiện không liên quan tới gói cước hay FPT.
+- Bài mà phần chính là mời gọi số 1800, 1900.
+
+Khách đang dùng mạng cần hỗ trợ: chỉ viết một câu "vui lòng liên hệ FPT Telecom tại fpt.vn",
+không hướng dẫn cách xử lý và không ghi số tổng đài.
+
+Cách viết lại
+1. Đọc hết bài gốc, ghi lại ngày đăng và những con số sẽ dùng.
+2. Viết bằng lời của mình, không chép nguyên câu. Câu trả lời đặt ngay ở "Mở đầu".
+3. Chỉ dùng số liệu có trong bài gốc. Giá gói lấy từ bảng giá của trang này và ghi ngày xem giá.
+4. Bỏ ưu đãi đã hết hạn, lời hứa quà tặng và các chữ "nhanh nhất", "rẻ nhất", "tốt nhất".
+5. "Ngày" là ngày đăng bài gốc. Dùng nhiều bài gốc thì lấy ngày của bài mới nhất.
+6. Dòng cuối ghi nguồn, ví dụ:
+       **Nguồn:** [Tên bài gốc](https://fpt.vn/tin-tuc/...html), fpt.vn, đăng ngày 29/05/2026. Ảnh: fpt.vn.
+7. Mở xem từng ảnh trước khi dùng. Bỏ ảnh có logo hãng khác, số tổng đài, khuyến mãi cũ, hoặc ảnh chụp thật rõ mặt trẻ em.
+8. Bốn bài mới nhất hiện ở trang chủ, nên tiêu đề của chúng không có chữ "lắp".
+9. Chạy tao-bai-viet.cmd. Dòng có dấu ! là chỗ cần xem lại.
+
 LƯU Ý
 - Bài có ngày mới nhất đứng đầu. Trang chủ hiện 4 bài đầu.
 - Bài ghi "Trạng thái: nháp" không hiện ở đâu trên website, chỉ xem được khi mở thẳng file tin-*.html.
 - Bài chưa có nội dung vẫn hiện trên website, nhưng Google chưa đưa vào kết quả tìm kiếm.
 - Nên dùng ảnh ngang, rộng khoảng 1200px, nhẹ hơn 700 KB.
 - Không bắt buộc: thêm ảnh nhỏ tên anh-nho.webp (rộng 480px) để thẻ tin mở nhanh hơn trên điện thoại.
-- Bài không liên quan tới dịch vụ FPT: ghi "Google: ẩn". Khách vẫn đọc được, nhưng Google không đưa bài vào tìm kiếm.
+- Bài chưa muốn đưa lên Google: ghi "Google: ẩn". Khách vẫn đọc được, nhưng Google không đưa bài vào tìm kiếm.
 - Bài khuyến mãi đã hết hạn: cập nhật ưu đãi mới vào chính bài đó, hoặc ghi "Trạng thái: nháp". Đừng đổi tên thư mục của bài đã đăng.
 - Mọi thứ trong thư mục bai-viet đều công khai khi tải lên GitHub, kể cả noi-dung.txt.

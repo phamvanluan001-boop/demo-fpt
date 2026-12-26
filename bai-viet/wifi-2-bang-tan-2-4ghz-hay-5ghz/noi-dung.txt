@@ -1,0 +1,36 @@
+﻿Tiêu đề: WiFi 2 băng tần: khi nào dùng 2,4GHz, khi nào 5GHz?
+Chuyên mục: Viễn thông công nghệ
+Ngày: 31/03/2026
+Tác giả:
+Mở đầu: Ngồi gần modem và cần nhanh thì chọn 5GHz. Ở phòng xa, cách nhiều bức tường hoặc dùng máy đời cũ thì chọn 2,4GHz.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Hai băng tần khác nhau ở đâu?
+- **2,4GHz**: đi xa hơn, qua tường tốt hơn, nhưng chậm hơn và dễ bị Bluetooth, lò vi sóng gây nhiễu.
+- **5GHz**: nhanh hơn và ít nhiễu hơn, nhưng vùng phủ hẹp hơn.
+
+anh-2.jpg | 2,4GHz phủ rộng hơn, 5GHz nhanh hơn khi ở gần modem.
+
+## Chọn 5GHz khi
+- TV, laptop đặt gần modem và ít vật cản.
+- Bạn xem phim 4K, họp online hoặc chơi game.
+- Nhiều máy cùng vào mạng một lúc.
+
+## Chọn 2,4GHz khi
+- Phòng ở xa hoặc cách nhiều bức tường.
+- Máy đời cũ không có 5GHz.
+- Thiết bị nhà thông minh chỉ dùng băng tần này, ví dụ camera Play 4.
+
+## Modem của bạn có hai băng tần không?
+Hãy xem nhãn ở mặt dưới hoặc mặt sau modem. Có chữ "Dual Band" hoặc "2.4GHz & 5GHz" là modem phát cả hai. Modem WiFi 6 đi kèm các gói Internet FPT có sẵn hai băng tần.
+
+## Khi cả hai đều yếu
+Nhà rộng hoặc nhiều tầng thì một modem khó phủ hết, dù bạn chọn băng tần nào. Hãy xem lại [chỗ đặt modem](tin-dat-modem-wifi-o-dau.html) trước, rồi mới tính đến [gói có thêm Mesh](tin-goi-wifi-fpt-co-mesh-cho-nha-nhieu-tang.html).
+
+Đang chọn gói mới? Xem [các gói Internet](./#net) hoặc [gửi đăng ký](./#dang-ky), ghi số phòng và số tầng để được tư vấn.
+
+**Nguồn:** [Wifi 2 băng tần là gì?](https://fpt.vn/tin-tuc/wifi-2-bang-tan-la-gi-giai-phap-wifi-6-bang-tan-kep-fpt-14146.html), fpt.vn, đăng ngày 31/03/2026. Ảnh: fpt.vn.

@@ -1,0 +1,31 @@
+﻿Tiêu đề: FPT Telecom nhận Bằng khen của Bộ Khoa học và Công nghệ về IPv6
+Chuyên mục: Tin FPT
+Ngày: 26/06/2026
+Tác giả:
+Mở đầu: FPT Telecom được Bộ trưởng Bộ Khoa học và Công nghệ tặng Bằng khen vì thành tích triển khai IPv6. Theo doanh nghiệp, 93% thuê bao Internet cố định của họ đã dùng IPv6.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## IPv6 là gì?
+Mỗi thiết bị vào mạng cần một địa chỉ. IPv4 là chuẩn cũ, số địa chỉ có hạn. IPv6 là chuẩn mới, nhiều địa chỉ hơn rất nhiều, nên hợp với lúc nhà nào cũng có hàng chục thiết bị.
+
+Mạng FPT hỗ trợ song song cả hai chuẩn, nên bạn vẫn vào mạng như bình thường.
+
+## Bằng khen ghi nhận điều gì?
+Quyết định số 2675/QĐ-BKHCN ngày 05/06/2026 khen FPT Telecom vì công tác triển khai, thúc đẩy phát triển và ứng dụng IPv6, gồm Chương trình IPv6 For Gov giai đoạn 2021 - 2025.
+
+## Những con số FPT Telecom công bố
+- 93% thuê bao Internet băng rộng cố định dùng IPv6, mức doanh nghiệp cho biết là cao nhất Việt Nam.
+- Thử nghiệm chuyển 30.000 khách hàng sang mạng chỉ dùng IPv6.
+- Chuyển 2.300 hệ thống tại Hà Nội và TP.HCM từ GPON sang XGS-PON.
+- Khoảng 1,8 triệu cổng XGS-PON sẵn sàng vào giữa năm 2026, dự kiến gần 3 triệu cổng vào cuối năm.
+
+## Liên quan gì tới gói cước?
+XGS-PON là công nghệ phía sau các gói SpeedX, bạn đọc thêm bài [XGS-PON là gì](tin-xgs-pon-la-gi-goi-speedx.html). FPT Telecom cũng đã nâng tốc độ thấp nhất của các gói lên 300Mbps trên toàn quốc. Đây là lần nâng thứ năm liên tiếp kể từ năm 2018.
+
+Xem [các gói Internet](./#net) theo khu vực của bạn.
+
+**Nguồn:** [FPT Telecom nhận Bằng khen về phát triển IPv6](https://fpt.vn/tin-tuc/fpt-telecom-nhan-bang-khen-cua-bo-khoa-hoc-va-cong-nghe-cho-dong-gop-phat-trien-ipv6-tai-viet-nam-14702.html), fpt.vn, đăng ngày 26/06/2026. Ảnh: fpt.vn.

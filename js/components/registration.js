@@ -41,7 +41,7 @@
   function close() { dismiss?.(); }
 
   // item, quote: gói cước được bấm và hàm lấy giá của gói theo khu vực. note: cách trả cước và thiết bị khách chọn ở bảng tính.
-  function open({ trigger, source = 'home', callback = false, upgrade = false, item = null, quote = null, note = '' } = {}) {
+  function open({ trigger, source = 'home', callback = false, item = null, quote = null, note = '' } = {}) {
     close();
     const dialog = document.createElement('dialog');
     const titleId = 'ftm-registration-' + (++sequence);
@@ -51,9 +51,9 @@
     const $ = selector => dialog.querySelector(selector);
     const form = $('form'), { name, phone, province, product, website } = form.elements;
     const title = $('h2'), quoteLine = $('.ftm-reg-quote'), submit = $('.ftm-reg-submit'), status = $('.ftm-reg-status');
-    const action = upgrade ? 'Yêu cầu nâng cấp' : callback ? 'Yêu cầu gọi lại' : 'Đăng ký ngay';
+    const action = callback ? 'Yêu cầu gọi lại' : 'Đăng ký ngay';
     title.id = titleId;
-    title.textContent = item ? 'Đăng ký ' + item.packageName : upgrade ? 'Nâng cấp gói FPT đang dùng' : 'Bạn cần hỗ trợ tư vấn sản phẩm dịch vụ';
+    title.textContent = item ? 'Đăng ký ' + item.packageName : 'Bạn cần tư vấn gói cước nào?';
     submit.textContent = $('.ftm-reg-consent span').textContent = action;
 
     const region = window.FTMRegion, regions = window.FTM_CONFIG.regions;
@@ -103,7 +103,7 @@
         region: province.value, website: website.value, pageUrl: location.href, source,
         ...(product.value === 'package'
           ? { product: item.packageId, packageName: item.packageName + (note && ` (${note})`) }
-          : { leadType: upgrade ? 'upgrade_request' : callback ? 'callback_request' : 'quick_register', services: [product.value] })
+          : { leadType: callback ? 'callback_request' : 'quick_register', services: [product.value] })
       };
       pending = submit.disabled = true;
       submit.textContent = 'Đang gửi…';
@@ -120,7 +120,7 @@
         form.replaceWith(done);
         done.focus({ preventScroll: true });
       } catch (error) {
-        message(error.name === 'AbortError' ? 'Chưa xác nhận được kết quả. Vui lòng chờ một phút hoặc liên hệ hotline.' : error.message);
+        message(error.name === 'AbortError' ? 'Chưa xác nhận được kết quả. Vui lòng chờ một phút hoặc gọi số điện thoại ở cuối trang.' : error.message);
         submit.disabled = false;
         submit.textContent = action;
       } finally {
@@ -157,7 +157,6 @@
     active = dialog;
     page.style.overflow = 'hidden';
     dialog.showModal();
-    window.siteTrack?.('mo_form', { vi_tri: source, goi_cuoc: item ? item.packageName : '' });
     syncViewport();
     // Trên điện thoại không đặt sẵn con trỏ, tránh bật bàn phím ngay.
     if (matchMedia('(hover: hover) and (pointer: fine)').matches) name.focus({ preventScroll: true });

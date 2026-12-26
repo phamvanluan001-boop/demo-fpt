@@ -17,6 +17,17 @@ $NhanDien = 'Tạo tự động từ'
 $Utf8 = New-Object Text.UTF8Encoding($false)
 $script:SoCanhBao = 0
 
+# Chữ không nên có trong bài, kèm lý do. Công cụ chỉ nhắc, không chặn. Dòng "Nguồn" ở cuối bài được bỏ qua.
+# Cách chọn bài và viết lại: bai-viet/HUONG-DAN.txt, mục "CHỌN BÀI TỪ FPT.VN".
+$KhongNen = [ordered]@{
+  '(?<!\d)1[89]00[ .]?\d{3,4}(?!\d)' = 'trang không nghe số tổng đài. Khách cần hỗ trợ thì chỉ sang fpt.vn.'
+  'tổng đài|hotline|trung tâm bảo hành' = 'dễ bị hiểu là trang hỗ trợ của FPT. Khách cần hỗ trợ thì chỉ sang fpt.vn.'
+  'sửa lỗi|báo lỗi|khắc phục|khởi động lại|khôi phục|về mặc định|quên mật khẩu|cấu hình modem|192\.168\.|mở port|firmware|sửa chữa|bảo trì|bảo dưỡng' = 'giống bài hỗ trợ kỹ thuật, trang này không viết loại bài đó.'
+  '\b(?:viettel|vnpt|vinaphone|mobifone|sctv|starlink|netflix|chromecast|tp-?link|tenda|momo|zalopay|vnpay|shopeepay)\b' = 'tên hãng hoặc dịch vụ khác. Chỉ viết về dịch vụ FPT.'
+  'rẻ nhất|nhanh nhất|tốt nhất|mạnh nhất|số 1 việt nam|mọi vật cản' = 'lời khẳng định khó chứng minh.'
+  '(?<=\]\()https?://(?!(?:[\w-]+\.)*fpt\.vn[/)])[^)\s]+' = 'liên kết ra ngoài fpt.vn.'
+}
+
 function Canh-Bao([string]$Bai, [string]$Loi) {
   $script:SoCanhBao++
   Write-Host "  ! ${Bai}: $Loi" -ForegroundColor Yellow
@@ -118,6 +129,14 @@ function Doi-NoiDung([string]$Ma, [string[]]$Dong) {
   , $ra.ToArray()
 }
 
+function Soat-Chu([string]$Ma, [string[]]$Dong) {
+  $chu = @($Dong | Where-Object { "$_".Trim() -notmatch '^(?://|\*\*Nguồn)' }) -join "`n"
+  foreach ($mau in $KhongNen.Keys) {
+    $thay = @([regex]::Matches($chu, $mau, 'IgnoreCase') | ForEach-Object { $_.Value } | Select-Object -Unique)
+    if ($thay.Count) { Canh-Bao $Ma ('có "' + ($thay -join '", "') + '": ' + $KhongNen[$mau]) }
+  }
+}
+
 function Doc-Bai($ThuMuc, $ChuyenMuc) {
   $ma = $ThuMuc.Name
   $dong = [IO.File]::ReadAllText((Join-Path $ThuMuc.FullName 'noi-dung.txt')).Normalize() -split "`r?`n"
@@ -130,6 +149,7 @@ function Doc-Bai($ThuMuc, $ChuyenMuc) {
     else { Canh-Bao $ma "dòng $($i + 1) không hiểu, bỏ qua: $c" }
   }
   if (-not $truong['tiêu đề']) { Canh-Bao $ma 'chưa có "Tiêu đề", bỏ qua bài này.'; return }
+  Soat-Chu $ma (@($truong['tiêu đề'], "$($truong['mở đầu'])") + $than)
 
   $muc = ''
   if ($truong['chuyên mục']) {
@@ -260,6 +280,11 @@ function Cap-NhatTrang($ChuyenMuc) {
 
   Write-Host "`nCó $($bai.Count) bài. Trang chủ hiện 4 bài đầu, không tính bài nháp:"
   foreach ($b in $bai) { Write-Host ("  {0,-10}  {1}{2}" -f $(if ($b.ngay) { $b.ngay.Substring(0, 10) } else { '(chưa có)' }), $b.tieuDe, $(if ($b.trong) { '  [chưa có nội dung]' } elseif ($b.nhap) { '  [nháp, đang ẩn]' } elseif ($b.anGoogle) { '  [không đưa lên Google]' } else { '' })) }
+
+  # Trang chủ là trang đích quảng cáo, không dùng chữ "lắp" (xem README.md, mục "Trang đích quảng cáo").
+  foreach ($b in @($bai | Where-Object { -not $_.nhap } | Select-Object -First 4)) {
+    if ($b.tieuDe -match 'lắp') { Canh-Bao $b.ma 'tiêu đề có chữ "lắp" mà đang nằm trong 4 bài đầu, sẽ hiện ở trang chủ. Đổi tiêu đề hoặc để ngày cũ hơn.' }
+  }
 
   # Chỉ báo, không tự xóa.
   Get-ChildItem -LiteralPath $Goc -Filter 'tin-*.html' -File | Where-Object { ($bai | ForEach-Object { $_.file }) -notcontains $_.Name -and [IO.File]::ReadAllText($_.FullName).Contains("$NhanDien bai-viet/") } | ForEach-Object {

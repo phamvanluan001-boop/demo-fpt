@@ -1,0 +1,46 @@
+﻿Tiêu đề: Lưu video camera bằng thẻ nhớ hay Cloud?
+Chuyên mục: Camera
+Ngày: 27/11/2026
+Tác giả:
+Mở đầu: Thẻ nhớ mua một lần, hợp với chỗ chỉ cần xem lại vài ngày. Cloud tốn phí hằng tháng, nhưng video đã tải lên vẫn còn khi camera bị lấy mất.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Khác nhau ở chỗ video nằm đâu
+Thẻ nhớ nằm ngay trong camera. Camera bị tháo hoặc đập hỏng thì video có thể mất theo. Với Cloud, video được gửi lên máy chủ qua Internet, nên phần đã tải lên vẫn xem lại được.
+
+Đổi lại, khi mất Internet, một số camera vẫn ghi tiếp vào thẻ, còn việc gửi lên Cloud có thể bị gián đoạn.
+
+anh-2.jpg | Với Cloud, nhiều camera xem chung trên một ứng dụng.
+
+## Thẻ nhớ giữ được bao lâu?
+FPT tính cho camera ghi liên tục ngày đêm ở mức 4.096kbps, tức khoảng 4Mbps:
+- **64GB**: khoảng 36 giờ.
+- **128GB**: khoảng 73 giờ, tức ba ngày.
+- **256GB**: khoảng 146 giờ, tức sáu ngày.
+- **512GB**: khoảng 291 giờ, tức 12 ngày.
+
+Ghi ở mức nhẹ hơn hoặc chỉ ghi khi có chuyển động thì giữ được lâu hơn. Bài [camera tự xóa video sau bao lâu](tin-camera-tu-xoa-video-sau-bao-lau.html) tính ở mức 2Mbps nên số ngày gấp đôi.
+
+Không phải camera nào cũng có khe thẻ. Hãy hỏi mẫu định mua nhận thẻ tối đa bao nhiêu GB.
+
+## Chọn theo chỗ đặt
+- **Phòng khách, phòng trọ, góc ít quan trọng**: thẻ nhớ là đủ.
+- **Cổng, sân, chỗ để xe**: nên dùng Cloud, vì camera ngoài trời dễ bị tháo hoặc phá.
+- **Quầy thu ngân, kho hàng**: nên dùng Cloud, vì hay phải tìm lại hình để đối chiếu.
+- **Nhà có trẻ nhỏ, người lớn tuổi**: Cloud tiện hơn khi xem lại từ xa.
+
+Chỗ thật sự quan trọng có thể dùng cả hai, nếu camera hỗ trợ.
+
+## Tốn bao nhiêu?
+- **Cloud**: trên fpt.vn, gói lưu 7 ngày giá 35.000đ/tháng, 15 ngày giá 50.000đ/tháng cho một camera.
+- **Thẻ nhớ**: mua một lần, thay khi hỏng. Nên chọn loại ghi "High Endurance", vì camera ghi và xóa liên tục nên thẻ điện thoại thường mau hỏng.
+
+FPT còn có gói Cloud An Tâm, lưu theo sự kiện như có người, xe, thú cưng hay tiếng trẻ khóc. Một gói dùng chung được cho nhiều camera tại cùng một địa điểm, với các mức 7, 15 hoặc 30 ngày. Hãy hỏi giá tại thời điểm đăng ký.
+
+Tổng tiền năm đầu có trong bài [mua camera tốn bao nhiêu](tin-mua-camera-gia-dinh-ton-bao-nhieu-mot-nam.html). Xem [camera trên trang](./#ftm-group-43) hoặc [gửi đăng ký](./#dang-ky) để được tư vấn.
+
+**Nguồn:** [Camera thẻ nhớ hay camera Cloud?](https://fpt.vn/tin-tuc/nen-dung-camera-the-nho-hay-camera-cloud-14819.html), đăng ngày 13/07/2026, [Gói An Tâm](https://fpt.vn/tin-tuc/fpt-camera-ra-mat-goi-an-tam-khi-cam-viet-hieu-nguoi-viet-14991.html), đăng ngày 06/08/2026, [Thẻ nhớ camera](https://fpt.vn/tin-tuc/the-nho-camera-15999.html), đăng ngày 27/11/2026 và [giá Cloud](https://fpt.vn/tin-tuc/camera-bi-hack-16217.html), xem ngày 25/12/2026, fpt.vn. Ảnh: fpt.vn.

@@ -30,11 +30,11 @@ TV đời cũ không cài được ứng dụng thì dùng FPT Play Box.
 ## Lỡ trận thì sao?
 Bạn có thể xem lại trận đã phát, tua nhanh hoặc xem đoạn tóm tắt.
 
-## Báo quá số thiết bị?
-Gói V.VIP xem Ngoại hạng Anh trên hai thiết bị cùng lúc, nội dung khác trên năm thiết bị. Nếu bị báo vượt giới hạn, hãy tắt trận đấu ở máy không dùng.
+## Xem được mấy thiết bị?
+Combo V.VIP xem Ngoại hạng Anh trên [hai thiết bị cùng lúc](tin-xem-ngoai-hang-anh-tren-2-thiet-bi.html), nội dung khác trên năm thiết bị. Muốn mở thêm máy, hãy tắt trận đấu ở máy không dùng.
 
-## Hình bị giật?
-Hãy cắm dây mạng cho TV, hoặc chuyển sang WiFi 5GHz nếu TV gần modem. Tạm dừng các máy đang tải file. Nếu cả nhà đều chậm, xem lại [chỗ đặt modem](tin-dat-modem-wifi-o-dau.html).
+## Để hình ổn định
+Cắm dây mạng cho TV, hoặc dùng [WiFi 5GHz](tin-wifi-2-bang-tan-2-4ghz-hay-5ghz.html) nếu TV gần modem. Nếu TV ở xa, xem lại [chỗ đặt modem](tin-dat-modem-wifi-o-dau.html) trước giờ bóng lăn.
 
 Chưa có gói? Xem [combo Internet và truyền hình](./#combo).
 

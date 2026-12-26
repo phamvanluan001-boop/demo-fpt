@@ -2,7 +2,7 @@
 Chuyên mục: Khách hàng thân thiết
 Ngày: 24/12/2026
 Tác giả:
-Mở đầu: FGold là điểm thưởng dành cho khách hàng thân thiết của FPT Telecom. Bạn dùng điểm đổi voucher mua sắm, ăn uống và dịch vụ FPT ngay trên Hi FPT.
+Mở đầu: FGold là điểm thưởng dành cho khách hàng thân thiết của FPT Telecom. Bạn dùng điểm đổi quà và dịch vụ FPT ngay trên ứng dụng Hi FPT.
 Trạng thái:
 
 // Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
@@ -22,8 +22,8 @@ Một số đợt tặng điểm khác, như trả trước cước hồi tháng
 3. Bấm "Đổi quà", rồi "Xác nhận".
 4. Vào "Quà của tôi" để lấy mã khi cần dùng.
 
-## 100 FGold đổi được gì?
-Nhiều voucher đối tác chỉ cần 100 FGold, như [Watsons](tin-doi-fgold-lay-voucher-watsons.html) hay một số ưu đãi [Highlands Coffee](tin-doi-fgold-uong-highlands-coffee.html). Với 700 FGold, bạn đổi được [một tháng Ultra Fast cho game](tin-doi-700-fgold-lay-ultra-fast.html).
+## FGold đổi được gì?
+Danh sách quà thay đổi theo từng đợt, số điểm cần đổi ghi ngay trên từng món. Ví dụ với 700 FGold, bạn đổi được [một tháng Ultra Fast cho game](tin-doi-700-fgold-lay-ultra-fast.html).
 
 ## Đừng để điểm hết hạn
 Trong đợt tặng điểm tháng 11/2026, FGold có hạn dùng 12 tháng từ khi nhận. Các đợt khác có thể khác, nên hãy xem hạn trong ứng dụng.

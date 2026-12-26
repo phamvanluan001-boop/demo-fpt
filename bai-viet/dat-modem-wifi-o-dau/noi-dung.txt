@@ -32,7 +32,7 @@ Lò vi sóng khi đang chạy có thể gây nhiễu băng tần 2.4GHz. Hãy đ
 ## Báo kỹ thuật viên trước khi đi dây
 Dây cáp quang thường vào nhà từ phía trước, nên modem hay bị đặt ngay cạnh cửa. Nếu bạn muốn đặt sâu hơn, hãy nói trước khi kỹ thuật viên cố định dây. Bạn cũng nên hỏi việc đi thêm dây trong nhà có mất phí không.
 
-Cáp quang dễ hỏng khi bị gập mạnh. Đừng tự kéo hoặc bẻ dây để chuyển modem. Muốn dời xa, hãy gọi tổng đài 1900 6600.
+Cáp quang dễ hỏng khi bị gập mạnh. Đừng tự kéo hoặc bẻ dây để chuyển modem.
 
 ## Kiểm tra vị trí mới trong năm phút
 1. Đo tốc độ cạnh modem.

@@ -113,8 +113,9 @@ Trang chủ là trang khách mở ra khi bấm quảng cáo. Trang do nhân viê
 
 - **Từ dùng trên trang chủ và trong quảng cáo**: tư vấn, đăng ký gói cước, bảng giá, chọn gói.
 - **Từ cần tránh**: lắp đặt, lắp mạng, sửa chữa, cài đặt, hỗ trợ kỹ thuật, chính thức, tổng đài hỗ trợ. Google hạn chế quảng cáo dịch vụ hỗ trợ kỹ thuật của bên thứ ba.
-- **Phải giữ**: dòng ghi chú dưới form, chân trang ghi rõ ai phụ trách, số 1900 6600 dành cho khách đang dùng mạng.
-- **Tin tức**: trang chủ tự hiện 4 bài mới nhất. Bài có chữ "lắp" trong tiêu đề nên để ngày cũ hơn 4 bài đầu. Không viết bài hướng dẫn sửa lỗi mạng, đổi mật khẩu, xử lý thiết bị.
+- **Phải giữ**: dòng ghi chú dưới form, chân trang ghi rõ ai phụ trách, câu chỉ khách đang dùng mạng sang fpt.vn khi cần hỗ trợ.
+- **Không ghi số tổng đài** (1800, 1900) ở bất kỳ trang nào. Trang không nghe tổng đài, và Google không cho quảng cáo dịch vụ chuyển cuộc gọi.
+- **Tin tức**: trang chủ tự hiện 4 bài mới nhất. Bài có chữ "lắp" trong tiêu đề nên để ngày cũ hơn 4 bài đầu. Không viết bài hướng dẫn sửa lỗi mạng, đổi mật khẩu, xử lý thiết bị, hay bài về dịch vụ của hãng khác.
 - **Liên kết quảng cáo**: trỏ về trang chủ hoặc các mục ở bảng trên, không trỏ về từng bài tin tức.
 
 Kiểm tra nhanh: tìm chữ `lắp` trong `index.html`, kết quả phải bằng 0.
@@ -124,6 +125,8 @@ Kiểm tra nhanh: tìm chữ `lắp` trong `index.html`, kết quả phải bằ
 Mỗi bài là một thư mục trong `bai-viet/`, gồm `noi-dung.txt` và ảnh. Chạy `tao-bai-viet.cmd` (Windows) để tạo bài mới hoặc dựng lại trang. Công cụ tạo ra các file `tin-*.html` và `js/config/news-articles.js`, đừng sửa thẳng các file này. Cách làm từng bước: `bai-viet/HUONG-DAN.txt`.
 
 Giao diện trang bài viết sửa trong `cong-cu/mau-bai-viet.html` rồi chạy lại công cụ. Chuyên mục và sản phẩm ở các trang tin nằm trong `js/config/news.js`.
+
+Bài diễn giải lại từ fpt.vn phải theo mục "CHỌN BÀI TỪ FPT.VN" trong `bai-viet/HUONG-DAN.txt`. Khi chạy, công cụ soát từng bài và báo dòng có dấu `!` nếu thấy số tổng đài, cách sửa lỗi, tên hãng khác, liên kết ra ngoài fpt.vn hoặc lời khẳng định khó chứng minh. Muốn thêm bớt chữ cần soát thì sửa `$KhongNen` ở đầu `cong-cu/tao-bai-viet.ps1`.
 
 ## Chạy thử
 
@@ -137,14 +140,31 @@ Hiện tại form gửi thẳng về email trong `js/config/forms.js` qua dịch
 
 Dán mã `GTM-XXXXXXX` vào `gtmId` trong `js/config/tracking.js`. Mã Google Analytics và Google Ads cài bên trong Tag Manager, không dán vào mã nguồn.
 
-Trang gửi 4 sự kiện, xử lý trong `js/tracking.js`:
+Trang gửi 3 sự kiện, xử lý trong `js/tracking.js`. Mở rồi đóng form mà không gửi thì không ghi nhận gì.
 
 | Sự kiện | Khi nào |
 |---|---|
-| `goi_dien` | Khách bấm số điện thoại hoặc nút gọi |
+| `goi_dien` | Khách bấm số điện thoại hoặc nút gọi, không tính số 1800, 1900 |
 | `nhan_zalo` | Khách bấm Zalo |
-| `mo_form` | Khách mở hộp đăng ký |
 | `gui_form` | Google Sheet (hoặc FormSubmit) xác nhận đã nhận đăng ký |
+
+`gui_form` kèm `vi_tri`, cho biết khách gửi từ đâu:
+
+| `vi_tri` | Chỗ khách bấm |
+|---|---|
+| `yeu-cau-goi-lai` | Nút "Yêu cầu gọi lại" trên máy tính |
+| `tu-van-goi` | Nút "Tư vấn gói" trên điện thoại |
+| `form-tu-van` | Form nhận tư vấn ở trang chủ |
+| `pricecard` | Nút trên thẻ gói cước, camera |
+| `header`, `header-tin-tuc` | Nút đăng ký ở đầu trang chủ, đầu trang tin |
+| `bai-viet` | Bài viết và bảng tính |
+| `signup-block`, `floating_cta`, `promo`, `banner` | Khối đăng ký dưới banner, nút nổi, popup ưu đãi, banner |
+
+Khi nối với Google Ads:
+
+1. Trong Analytics, đánh dấu cả 3 sự kiện là "sự kiện quan trọng". Trong Google Ads, bật tự động gắn thẻ.
+2. Liên kết Analytics với Google Ads, nhập 3 sự kiện này và đặt là hành động chính. Không gắn thêm thẻ chuyển đổi Google Ads cho cùng việc, vì sẽ đếm đôi.
+3. Analytics tự ghi `form_start` khi khách chạm vào ô đầu tiên của form. Mã của trang không tắt được sự kiện này. Muốn tắt: Quản trị, Luồng dữ liệu, chọn luồng web, Tính năng đo lường nâng cao, bỏ "Lượt tương tác với biểu mẫu".
 
 Trên máy của bạn và ở địa chỉ tạm (`github.io`, `pages.dev`), Tag Manager không chạy, để số liệu không lẫn lượt xem thử. Mở Console của trình duyệt sẽ thấy dòng `[Đo lường]`.
 
@@ -164,7 +184,7 @@ Mỗi lần Push lên nhánh `main`, GitHub chạy `.github/workflows/dua-len-we
 
 - Địa chỉ trang không có đuôi `.html` (`/tin-tuc`, `/tin-ten-bai`). Đừng đổi tên thư mục bài viết sau khi đã đăng, vì Google sẽ coi là trang mới.
 - `sitemap.xml` và danh sách bài trong `tin-tuc.html` do `tao-bai-viet.cmd` tạo ra. `robots.txt`, `404.html`, `_headers`, `.htaccess` sửa tay.
-- Bài không liên quan tới dịch vụ FPT ghi `Google: ẩn` trong `noi-dung.txt`. Khách vẫn đọc được, nhưng bài không vào sitemap và Google không đưa lên tìm kiếm.
+- Chỉ đăng bài về dịch vụ FPT và tin FPT Telecom. Bài chưa muốn đưa lên Google thì ghi `Google: ẩn` trong `noi-dung.txt`: khách vẫn đọc được, nhưng bài không vào sitemap.
 - Dữ liệu có cấu trúc của trang chủ nằm trong phần `<head>` của `index.html`. Khi đổi giá thấp nhất hoặc số điện thoại thì sửa cả ở đó.
 - Địa chỉ tạm tự chặn Google, chỉ `fptservice.vn` được đưa lên tìm kiếm.
 

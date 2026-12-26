@@ -9,7 +9,8 @@ Google:
 // Chuyên mục là một trong: {{CHUYEN_MUC}}
 // Mở đầu là đoạn in đậm dưới tiêu đề, viết trên một dòng.
 // Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó. Khi ẩn, vẫn xem thử được bằng cách mở thẳng file tin-*.html.
-// Google: ghi "ẩn" nếu bài không liên quan tới dịch vụ FPT. Khách vẫn đọc được, chỉ là Google không đưa bài vào tìm kiếm.
+// Google: ghi "ẩn" nếu chưa muốn Google đưa bài vào tìm kiếm. Khách vẫn đọc được.
+// Chỉ viết về dịch vụ FPT và tin FPT. Bài lấy ý từ fpt.vn: đọc mục CHỌN BÀI TỪ FPT.VN trong bai-viet/HUONG-DAN.txt trước khi viết.
 // Nội dung viết dưới dấu gạch. Các dòng bắt đầu bằng // không hiện trên trang.
 //   Mỗi dòng là một đoạn văn
 //   ## Tiêu đề nhỏ

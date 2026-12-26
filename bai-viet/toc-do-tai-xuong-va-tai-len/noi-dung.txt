@@ -1,0 +1,45 @@
+﻿Tiêu đề: Tốc độ tải xuống và tải lên khác nhau thế nào?
+Chuyên mục: Viễn thông công nghệ
+Ngày: 29/05/2026
+Tác giả:
+Mở đầu: Tải xuống là nhận dữ liệu về máy, như xem phim, lướt web. Tải lên là gửi dữ liệu đi, như họp video, livestream, camera. Nhà hay gửi đi thì nên nhìn kỹ con số thứ hai trên bảng giá.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Hai chiều, hai loại việc
+- **Tải xuống**: xem phim, đọc báo, tải game, nghe nhạc.
+- **Tải lên**: họp video, livestream, gửi file, sao lưu ảnh, camera gửi hình lên mạng.
+
+Chiều xuống yếu thì phim dừng để tải, trang mở chậm. Chiều lên yếu thì người ở đầu kia thấy bạn đứng hình hoặc mất tiếng, gửi file mãi không xong.
+
+## Tải xuống bao nhiêu là đủ?
+Mức FPT gợi ý:
+- **Lướt web, xem Full HD trên một, hai thiết bị**: 15 đến 40Mbps.
+- **Nhà nhiều thiết bị, xem 4K và họp cùng lúc**: 300 đến 500Mbps.
+- **Chơi game, phát trực tiếp chuyên nghiệp**: 500Mbps đến 1Gbps.
+
+## Tải lên bao nhiêu là đủ?
+- **Học, họp online**: 10 đến 20Mbps mỗi thiết bị.
+- **Livestream bán hàng**: 25 đến 50Mbps mỗi thiết bị.
+- **Phát trực tiếp lúc chơi game**: 50 đến 100Mbps mỗi thiết bị.
+- **Camera Full HD**: 2 đến 4Mbps mỗi chiếc, gửi liên tục cả ngày.
+
+anh-2.jpg | Camera gửi hình lên mạng cả ngày nên cần chiều tải lên ổn định.
+
+## Tính thử cho nhà bán hàng online
+Một máy livestream 50Mbps, một máy học online 20Mbps, bốn camera 16Mbps. Cộng lại là 86Mbps tải lên. Gói có tải lên 300Mbps vẫn dư nhiều.
+
+## Đọc hai con số trên bảng giá
+Bảng giá ghi tải xuống trước, tải lên sau:
+- **Giga 300Mbps/300Mbps**: hai chiều bằng nhau.
+- **Sky 1Gbps/300Mbps**: tải xuống nhanh hơn.
+- **Meta 1Gbps/1Gbps**: hợp với người hay gửi file lớn hoặc phát trực tiếp.
+
+Máy đời cũ chỉ có WiFi 4 thường nhận tối đa khoảng 50 đến 70Mbps, dù gói nhanh hơn nhiều.
+
+Các chữ khác trên bảng giá có trong bài [đọc bảng giá Internet](tin-doc-bang-gia-internet.html). Xem [giá tại khu vực của bạn](./#net) hoặc [gửi đăng ký](./#dang-ky) để được tư vấn.
+
+**Nguồn:** [Tốc độ Download và Upload](https://fpt.vn/tin-tuc/toc-do-download-va-upload-14498.html), fpt.vn, đăng ngày 29/05/2026. Ảnh: fpt.vn.

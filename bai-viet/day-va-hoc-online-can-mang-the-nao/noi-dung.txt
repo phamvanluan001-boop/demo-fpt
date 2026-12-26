@@ -1,0 +1,42 @@
+﻿Tiêu đề: Dạy và học online cần mạng thế nào?
+Chuyên mục: Đời sống
+Ngày: 29/05/2026
+Tác giả:
+Mở đầu: Với lớp học qua video, chiều tải lên và độ ổn định quan trọng hơn tốc độ tải xuống. Mỗi máy đang mở camera nên có 10 đến 20Mbps tải lên.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Vì sao phải nhìn chiều tải lên?
+Khi giảng bài, máy của thầy cô gửi hình và tiếng đi liên tục. Chiều này yếu thì học sinh thấy hình nhòe hoặc mất tiếng, dù máy thầy cô vẫn mở web bình thường.
+
+## Cần bao nhiêu?
+Mức FPT gợi ý cho mỗi thiết bị:
+- **Dạy hoặc học qua phòng học video**: 10 đến 20Mbps tải lên.
+- **Phát trực tiếp cho đông người xem**: 25 đến 50Mbps tải lên, lấy theo mức dành cho livestream bán hàng.
+
+Ví dụ nhà có một người dạy và hai con học cùng giờ. Ba máy, mỗi máy 20Mbps, cần khoảng 60Mbps tải lên. Gói có tải lên 300Mbps còn dư nhiều.
+
+anh-2.jpg | Mỗi máy mở camera đều gửi hình đi liên tục.
+
+## Chọn gói nào?
+- **Giga, 300Mbps hai chiều**: đủ cho vài lớp học cùng lúc.
+- **Sky, tải xuống 1Gbps, tải lên 300Mbps**: cùng giá 195.000đ/tháng với Giga theo giá Toàn quốc.
+- **Meta, 1Gbps hai chiều, 295.000đ/tháng**: khi bạn thường xuyên đăng video bài giảng hoặc phát trực tiếp.
+
+Giá trên trang ngày 26/12/2026, đã gồm VAT, chưa gồm phí hòa mạng. Hà Nội và TP.HCM có giá riêng.
+
+## Chuẩn bị góc dạy, góc học
+- Cắm dây mạng cho máy dùng để dạy.
+- Nếu dùng WiFi, ngồi gần modem và chọn [băng tần 5GHz](tin-wifi-2-bang-tan-2-4ghz-hay-5ghz.html).
+- Phòng học ở tầng khác thì xem [gói có Mesh](tin-goi-wifi-fpt-co-mesh-cho-nha-nhieu-tang.html).
+- Tạm dừng tải game và sao lưu ảnh trong giờ học.
+
+## Thử trước buổi đầu tiên
+Mở một phòng học thử, nhờ một người ở nơi khác vào nghe trong năm phút. Nhìn từ phía người học, bạn mới biết hình và tiếng có đều không.
+
+Xem [các gói Internet](./#net) hoặc [gửi đăng ký](./#dang-ky), ghi số người dạy và học cùng giờ để được tư vấn.
+
+**Nguồn:** [Internet FPT cho giáo viên](https://fpt.vn/tin-tuc/internet-fpt-cho-giao-vien-giai-phap-day-online-toc-do-cao-14215.html), đăng ngày 10/04/2026 và [Tốc độ Download và Upload](https://fpt.vn/tin-tuc/toc-do-download-va-upload-14498.html), đăng ngày 29/05/2026, fpt.vn. Giá theo bảng giá của trang. Ảnh: fpt.vn.

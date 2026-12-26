@@ -1,0 +1,36 @@
+﻿Tiêu đề: FPT Telecom góp vốn tuyến cáp biển VTS
+Chuyên mục: Tin FPT
+Ngày: 27/11/2026
+Tác giả:
+Mở đầu: Ngày 26/11/2026, FPT Telecom cùng năm doanh nghiệp viễn thông ký hợp đồng xây tuyến cáp biển nối Việt Nam, Thái Lan và Singapore. Tuyến dài khoảng 2.500km, dự kiến xong vào quý IV/2030.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Thông tin chính
+- **Tên tuyến**: VTS, viết tắt của Vietnam, Thailand, Singapore.
+- **Chiều dài**: khoảng 2.500km.
+- **Dung lượng thiết kế**: 600Tbps.
+- **Góp vốn**: sáu doanh nghiệp viễn thông của Việt Nam, Singapore và Thái Lan, trong đó có FPT Telecom.
+- **Dự kiến hoàn thành**: quý IV/2030.
+
+Toàn tuyến được thiết kế chôn ngầm, để giảm rủi ro từ tàu thuyền, đánh bắt thủy sản và biến động đáy biển.
+
+## Người dùng Internet được gì?
+Khi bạn mở dịch vụ đặt máy chủ ở nước ngoài, dữ liệu phải đi qua các đường kết nối quốc tế, trong đó có cáp biển. Thêm một tuyến, nhà mạng có thêm lối để chia lưu lượng và dự phòng khi tuyến khác gặp sự cố.
+
+Lợi ích này chưa có ngay. Tuyến chỉ hoạt động sau khi xây xong, nên tốc độ gói bạn đang dùng không đổi vì tin này.
+
+## FPT Telecom đã tham gia những tuyến nào?
+- **AAG, năm 2008**: nối Đông Nam Á với Mỹ.
+- **APG, năm 2012**: khu vực châu Á - Thái Bình Dương.
+- **ALC, thông qua chủ trương năm 2023**: nối Việt Nam với Singapore và Hồng Kông, có trạm cập bờ ở Đà Nẵng.
+- **VTS, năm 2026**.
+
+Tháng 10/2026, FPT Telecom cũng mở điểm kết nối mạng tại Thái Lan, nâng tổng số điểm kết nối quốc tế lên 9.
+
+Muốn biết tốc độ mạng FPT đang đo được trong nước, bạn đọc bài [kết quả nPerf 2026](tin-fpt-telecom-dan-dau-nperf-2026.html).
+
+**Nguồn:** [Đầu tư tuyến cáp VTS](https://fpt.vn/tin-tuc/dau-tu-tuyen-cap-vts-fpt-telecom-mo-rong-chien-luoc-dau-tu-ha-tang-ket-noi-quoc-te-15991.html), fpt.vn, đăng ngày 27/11/2026. Ảnh: fpt.vn.

@@ -1,0 +1,32 @@
+﻿Tiêu đề: FPT Telecom tặng phòng học STEM cho điểm trường khó khăn
+Chuyên mục: Tin FPT
+Ngày: 05/09/2026
+Tác giả:
+Mở đầu: Ngày khai giảng 05/09/2026, FPT Telecom cùng Bộ Công an trao phòng thực hành STEM cho các điểm trường còn khó khăn. Học sinh được lắp robot, in 3D và làm phim hoạt hình ngay tại trường.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Trao ở đâu?
+- **Ngày 28/08/2026**: Nghệ An.
+- **Ngày 05/09/2026**: Lào Cai, Thái Nguyên, Đắk Lắk, Cần Thơ và Tây Ninh.
+
+## Trong phòng có gì?
+- Bộ lắp ghép robot và sân thi đấu robot.
+- Máy in 3D.
+- Trạm làm phim hoạt hình.
+- Internet FPT và FPT Play do FPT Telecom tài trợ.
+
+Giáo viên được chuyên gia STEM hướng dẫn để tự tổ chức hoạt động trong phòng học mới.
+
+## Góp từ những bước chân
+Dự án gắn với FoxSteps, chương trình FPT Telecom phát động từ tháng 3/2026. Nhân viên và người thân đi bộ, chạy bộ hướng tới mục tiêu 30 tỷ bước chân, góp vào quỹ xây phòng STEM.
+
+## Tiếp theo
+FPT Telecom cho biết sẽ cùng Bộ Công an trao thêm phòng STEM cho các trường vùng sâu, vùng xa. Đây là một trong những hoạt động hướng tới 30 năm thành lập, ngày 31/01/2027.
+
+Một hoạt động cộng đồng khác của FPT Telecom được nhắc trong bài [hai giải thưởng marketing 2026](tin-fpt-telecom-giai-thuong-marketing-2026.html).
+
+**Nguồn:** [FPT Telecom đồng hành cùng Bộ Công an trao tặng phòng STEM](https://fpt.vn/tin-tuc/fpt-telecom-dong-hanh-cung-bo-cong-an-trao-tang-phong-stem-tai-cac-diem-truong-kho-khan-mo-canh-cua-cong-nghe-cho-the-he-tuong-lai-15229.html), fpt.vn, đăng ngày 05/09/2026. Ảnh: fpt.vn.

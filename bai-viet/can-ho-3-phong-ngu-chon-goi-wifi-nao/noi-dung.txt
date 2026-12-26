@@ -1,0 +1,44 @@
+﻿Tiêu đề: Căn hộ 3 phòng ngủ, khoảng 100m² chọn gói nào?
+Chuyên mục: Đời sống
+Ngày: 29/06/2026
+Tác giả:
+Mở đầu: Phần lớn căn hộ ba phòng ngủ hợp với Sky F1 hoặc Sky F2. Hai gói nhanh như nhau, Sky F2 có thêm một bộ phát Mesh. Nhà hay họp, gửi file lớn thì xem Meta F1.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Nhà ba phòng ngủ dùng mạng ra sao?
+FPT mô tả căn hộ loại này rộng 80 đến 120m², có 4 đến 6 người và 20 đến 30 thiết bị vào mạng. Buổi tối đông nhất, khi TV, điện thoại, laptop và camera cùng chạy.
+
+Chỗ dễ yếu nhất là phòng ngủ xa modem, vì sóng phải qua nhiều bức tường.
+
+## Cần mấy bộ phát Mesh?
+FPT gợi ý dùng Mesh khi nhà trên 90m² hoặc có nhiều phòng, vách ngăn:
+- **Từ 80 đến 100m²**: một hoặc hai Mesh.
+- **Trên 100m²**: hai hoặc ba Mesh.
+
+## Chọn gói theo cách dùng
+Giá Toàn quốc mỗi tháng:
+- **Giga F1, 205.000đ**: 300Mbps hai chiều, một Mesh. Hợp với nhà thoáng, ít vách.
+- **Sky F1, 210.000đ**: tải xuống 1Gbps, tải lên 300Mbps, một Mesh.
+- **Sky F2, 230.000đ**: nhanh như Sky F1, có hai Mesh. Hợp với nhà nhiều tường bê tông hoặc hành lang dài.
+- **Meta F1, 315.000đ**: 1Gbps hai chiều, một Mesh. Hợp khi cả nhà họp, học online và gửi file lớn.
+
+Nhà có người chơi game có thể hỏi thêm F-Game, giá 265.000đ. Gói này không kèm Mesh, nên hãy xem sóng có tới phòng chơi game không.
+
+Giá trên trang ngày 26/12/2026, đã gồm VAT, chưa gồm phí hòa mạng. Hà Nội và TP.HCM có giá riêng.
+
+## Sky F1 hay Sky F2?
+Sky F2 đắt hơn 20.000đ mỗi tháng, tức 240.000đ một năm, để có thêm một Mesh. Nhà thoáng, ít vách có thể chỉ cần Sky F1. Nhà dài, phòng ngủ nằm cuối hành lang thì nên lấy Sky F2.
+
+## Đặt thiết bị ở đâu?
+- **Modem**: phòng khách hoặc chỗ gần giữa nhà, trên kệ thoáng, không nhét vào tủ TV.
+- **Mesh**: hành lang hoặc gần cửa phòng ngủ, nơi còn bắt tốt sóng từ modem.
+
+Cách chọn chỗ kỹ hơn có trong bài [đặt modem ở đâu](tin-dat-modem-wifi-o-dau.html). Nhà trong tòa cao tầng thì đọc thêm bài [đăng ký mạng ở chung cư](tin-dang-ky-mang-o-chung-cu.html).
+
+Xem [giá tại khu vực của bạn](./#net) hoặc [gửi đăng ký](./#dang-ky), ghi diện tích và số phòng để được tư vấn.
+
+**Nguồn:** [Gói mạng cho căn hộ 3 phòng ngủ](https://fpt.vn/tin-tuc/goi-mang-cho-can-ho-3-phong-ngu-14708.html), đăng ngày 29/06/2026 và [Căn hộ 100m² nên lắp mạng gì?](https://fpt.vn/tin-tuc/can-ho-100m-nen-lap-mang-gi-wifi-fpt-cho-can-dien-tich-lon-14701.html), đăng ngày 26/06/2026, fpt.vn. Giá theo bảng giá của trang. Ảnh: fpt.vn.

@@ -1,0 +1,39 @@
+﻿Tiêu đề: Bình luận tiếng Việt Ngoại hạng Anh trên FPT Play
+Chuyên mục: Thể thao
+Ngày: 25/12/2026
+Tác giả:
+Mở đầu: Mọi trận Ngoại hạng Anh phát trên FPT Play đều có bình luận tiếng Việt. Một số trận còn cho chọn phong cách bình luận hoặc nghe tiếng Anh.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Ai bình luận?
+Trong số những người FPT nêu tên có Ngọc Khánh, Huy Phước, Xuân Tín, Hoàng Long, Hải Thanh, Hoàng Hải, Nguyễn Thông, Tuấn Khoa, Xuân Mai, Thạch Oanh và Trung Đàm.
+
+Bạn không chọn được đúng người mình thích, nhưng có thể chọn phong cách ở những trận có nhiều luồng.
+
+## Chọn luồng bình luận
+- **Trung lập**: thiên về chuyên môn.
+- **Cảm xúc**: sôi động hơn.
+- **Tiếng Anh**: chỉ có ở một số trận.
+
+Mở mục âm thanh trên màn hình phát để xem trận đó có những luồng nào.
+
+## Ngoài 90 phút
+- Nhận định trước các trận tâm điểm.
+- Đoạn tóm tắt, phân tích chiến thuật và trận đấu xem lại.
+- Lịch thi đấu, bảng xếp hạng và tin tức.
+- Trò chuyện, bình chọn trong lúc trận đấu đang diễn ra.
+
+## Xem đến mùa nào?
+FPT Play giữ bản quyền từ ngày 01/01/2026 đến hết mùa 2030/31. Bài [FPT Play phát sóng Ngoại hạng Anh đến 2031](tin-fpt-play-phat-song-ngoai-hang-anh-den-2031.html) có số trận từng giai đoạn.
+
+## Nên lấy gói nào?
+- **Đã có Internet, chỉ thêm FPT Play**: V.VIP 1 xem trên một thiết bị, V.VIP 2 xem trên hai thiết bị cùng lúc.
+- **Cần cả Internet**: [combo V.VIP](./#combo) trên trang từ 220.000đ/tháng theo giá Toàn quốc, xem trên hai thiết bị.
+
+Nhà có hai người mê hai đội khác nhau thì đọc thêm bài [xem trên 2 thiết bị cùng lúc](tin-xem-ngoai-hang-anh-tren-2-thiet-bi.html). Cần tư vấn combo, bạn [gửi đăng ký](./#dang-ky).
+
+**Nguồn:** [FPT Play có bình luận tiếng Việt không?](https://fpt.vn/tin-tuc/fpt-play-co-binh-luan-tieng-viet-khi-xem-ngoai-hang-anh-16367.html), fpt.vn, đăng ngày 25/12/2026. Giá theo bảng giá của trang. Ảnh: fpt.vn.

@@ -1,0 +1,40 @@
+﻿Tiêu đề: 100Mbps nhanh hay chậm, đủ cho nhà mấy người?
+Chuyên mục: Viễn thông công nghệ
+Ngày: 22/12/2026
+Tác giả:
+Mở đầu: 100Mbps đủ để lướt web, học, họp và xem phim Full HD. Nó bắt đầu chật khi nhiều màn hình cùng xem 4K hoặc có người tải file lớn, nên hãy đếm số việc chạy cùng lúc thay vì đếm số người.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## 100Mbps tải được bao nhanh?
+Một byte bằng 8 bit, nên 100Mbps tương đương tối đa 12,5MB mỗi giây. File 1GB mất khoảng 80 giây trong điều kiện lý tưởng. Thực tế thường lâu hơn, vì còn tùy máy chủ, thiết bị và sóng WiFi.
+
+## Cộng thử một buổi tối ở nhà bạn
+Mỗi luồng phim 4K cần khoảng 15 đến 20Mbps:
+- Một TV xem 4K: khoảng 20Mbps.
+- Ba màn hình cùng xem 4K: khoảng 60Mbps.
+- Phần còn lại, khoảng 40Mbps, chia cho điện thoại, máy tính, camera và những việc chạy nền.
+
+Nếu đúng lúc đó có người tải game hoặc gửi video nặng, cả nhà có thể thấy chậm.
+
+## Vậy đủ cho mấy người?
+Không có con số cố định. Nhà bốn người chỉ lướt web, học online có thể dùng thoải mái. Nhà hai người vừa xem 4K vừa tải file lớn lại dễ thấy chật.
+
+anh-2.jpg | Học online cần đường truyền ổn định, nhất là chiều tải lên.
+
+## Khi số Mbps không phải vấn đề
+- **Chơi game**: độ trễ, máy chủ game và WiFi ảnh hưởng nhiều hơn. Nên cắm dây mạng cho máy chơi game.
+- **Họp, livestream**: cần chiều tải lên ổn định. Xem bài [tải xuống và tải lên khác nhau thế nào](tin-toc-do-tai-xuong-va-tai-len.html).
+- **Phòng xa modem**: tường dày và khoảng cách làm tốc độ giảm. [Gói có Mesh](tin-goi-wifi-fpt-co-mesh-cho-nha-nhieu-tang.html) giúp sóng tới nơi, nhưng không làm gói nhanh hơn.
+
+## So với các gói đang bán
+Gói thấp nhất trên trang này là Giga 300Mbps cả hai chiều, gấp ba lần 100Mbps. Theo giá Toàn quốc, Giga và Sky (1Gbps/300Mbps) cùng giá 195.000đ/tháng, đã gồm VAT, chưa gồm phí hòa mạng. Hà Nội và TP.HCM có giá riêng.
+
+Không phải nhà nào cũng cần 1Gbps. Bạn chỉ thấy rõ khác biệt khi hay tải dữ liệu lớn hoặc nhiều thiết bị chạy cùng lúc. Bài [chọn Giga, Sky hay Meta](tin-nen-chon-internet-giga-sky-hay-meta-cho-gia-dinh.html) so kỹ từng gói.
+
+Xem [giá tại khu vực của bạn](./#net) hoặc [gửi đăng ký](./#dang-ky), ghi số người và số TV để được tư vấn.
+
+**Nguồn:** [100 Mbps là nhanh hay chậm?](https://fpt.vn/tin-tuc/100-mbps-la-nhanh-hay-cham-16295.html), fpt.vn, đăng ngày 22/12/2026. Giá theo bảng giá của trang ngày 26/12/2026. Ảnh: fpt.vn.

@@ -1,0 +1,49 @@
+﻿Tiêu đề: Đăng ký mạng ở chung cư cần biết gì?
+Chuyên mục: Đời sống
+Ngày: 29/06/2026
+Tác giả:
+Mở đầu: Hãy báo đúng số căn hộ, tầng và tòa nhà để được kiểm tra hạ tầng, đồng thời hỏi Ban quản lý khung giờ được thi công. Thường có mạng trong 24 đến 48 giờ sau khi ký hợp đồng.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Chung cư khác nhà riêng ở điểm nào?
+Dây mạng phải đi qua hộp kỹ thuật của tòa nhà, và mỗi tòa có quy định riêng về giờ làm, lối đi dây. Vì vậy nhân viên cần kiểm tra theo từng tòa, từng tầng trước khi hẹn ngày.
+
+anh-2.jpg | Kỹ thuật viên FPT Telecom làm việc tại hộp kỹ thuật của tòa nhà.
+
+## Thông tin cần gửi
+- Họ tên và số điện thoại.
+- Tên chung cư, tòa, tầng và số căn hộ.
+- Diện tích, số phòng ngủ và số thiết bị hay dùng, để biết có cần Mesh không.
+
+## Giấy tờ
+- **Chủ căn hộ**: CCCD hoặc tài khoản VNeID mức 2.
+- **Người thuê**: có thể cần thêm hợp đồng thuê và xác nhận đồng ý của chủ nhà.
+- **Người nước ngoài**: hộ chiếu và giấy tạm trú hoặc thường trú còn hạn.
+- **Doanh nghiệp**: giấy phép kinh doanh, CCCD của người đại diện, con dấu hoặc chữ ký số.
+
+## Hỏi Ban quản lý ba câu
+1. Có phải đăng ký trước cho kỹ thuật viên vào tòa nhà không?
+2. Được thi công vào khung giờ nào?
+3. Dây đi theo lối nào, có được khoan không?
+
+## Mất bao lâu?
+Thường từ 24 đến 48 giờ sau khi ký hợp đồng điện tử, tùy khung giờ của tòa nhà. Khi kỹ thuật viên đã vào căn hộ, việc kéo cáp và cài đặt mất khoảng 30 đến 45 phút.
+
+## Chọn gói theo số phòng
+- **Studio, căn hộ nhỏ**: Internet Sky.
+- **Một, hai phòng ngủ, nhiều thiết bị**: Sky F1, có thêm một Mesh.
+- **Từ ba phòng ngủ**: Sky F1 hoặc Sky F2. Bài [căn hộ 3 phòng ngủ chọn gói nào](tin-can-ho-3-phong-ngu-chon-goi-wifi-nao.html) so hai gói này.
+
+## Trước khi ký nhận bàn giao
+- Đo tốc độ ở từng phòng, nhất là phòng ngủ trong cùng.
+- Đối chiếu modem, Mesh nhận được với hợp đồng.
+
+Các bước chung và khoản phải trả lần đầu có trong bài [thủ tục đăng ký WiFi FPT](tin-thu-tuc-lap-wifi-fpt.html).
+
+[Gửi đăng ký](./#dang-ky) kèm tên chung cư để nhân viên kiểm tra hạ tầng tại tòa nhà của bạn.
+
+**Nguồn:** [Quy trình lắp Internet chung cư](https://fpt.vn/tin-tuc/quy-trinh-lap-internet-chung-cu-thu-tuc-va-dieu-can-luu-y-14709.html), fpt.vn, đăng ngày 29/06/2026. Ảnh: fpt.vn.

@@ -1,0 +1,40 @@
+﻿Tiêu đề: Cửa hàng nên đặt mấy camera, ở đâu?
+Chuyên mục: Camera
+Ngày: 01/07/2026
+Tác giả:
+Mở đầu: Không có con số chung cho mọi cửa hàng. Hãy lo đủ bốn chỗ trước: quầy thu ngân, cửa ra vào, khu trưng bày và kho.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Bốn chỗ nên có camera
+- **Quầy thu ngân**: thấy được màn hình tính tiền, tay nhân viên và khách đang trả tiền.
+- **Cửa ra vào**: biết ai vào, ai ra, lúc nào. Bán tới khuya thì chọn máy nhìn đêm tốt.
+- **Khu trưng bày**: tránh góc khuất. Mặt bằng thoáng có thể chỉ cần một, hai máy, kệ cao thì thêm máy ở chỗ giáp nhau.
+- **Kho hàng**: hướng về cửa kho và nơi để hàng giá trị.
+
+anh-2.jpg | Bốn vị trí cần ưu tiên trong một cửa hàng.
+
+## Đếm thử cho một cửa hàng nhỏ
+Cửa hàng một tầng, kệ thấp, có kho phía sau: mỗi chỗ một máy, tổng cộng bốn. Nếu kho không để hàng giá trị, bạn có thể bắt đầu với ba máy rồi thêm sau.
+
+## Trong nhà hay ngoài trời?
+- **Play 4**: dùng trong nhà, xoay được, hợp với quầy và khu trưng bày.
+- **IQ4S**: chống nước IP67, nhìn đêm có màu đến 30m, hợp với cửa ra vào và mái hiên.
+
+Giá trên trang ngày 26/12/2026 là 400.000đ mỗi chiếc, combo 3 camera 999.000đ. Giá này chưa gồm công triển khai tại chỗ và gói lưu hình.
+
+## Những chỗ không được đặt
+Không đặt camera trong phòng thử đồ hoặc nhà vệ sinh. Nên để bảng báo có camera ở cửa ra vào, để khách và nhân viên đều biết. Bài [đặt camera mà vẫn tôn trọng riêng tư](tin-vi-tri-lap-camera-gia-dinh.html) nói kỹ hơn về góc quay.
+
+## Lưu hình thế nào?
+Cửa hàng hay phải tìm lại hình sau vài ngày, nên Cloud tiện hơn thẻ nhớ. Xem bài [thẻ nhớ hay Cloud](tin-luu-video-camera-the-nho-hay-cloud.html).
+
+## Từ khảo sát đến khi dùng
+FPT khảo sát mặt bằng, báo giá, ký hợp đồng rồi mới thi công. Cửa hàng vừa và nhỏ thường xong trong một đến hai ngày làm việc.
+
+[Gửi đăng ký](./#dang-ky), ghi diện tích và số kệ hàng để được tư vấn. Cửa hàng cần cả WiFi cho khách thì đọc bài [chọn Internet cho quán, cửa hàng](tin-internet-fpt-cho-quan-ca-phe-cua-hang.html).
+
+**Nguồn:** [Camera cho cửa hàng](https://fpt.vn/tin-tuc/lap-camera-cua-hang-tron-goi-gia-tot-giam-sat-24-7-14745.html), fpt.vn, đăng ngày 01/07/2026. Giá theo bảng giá của trang. Ảnh: fpt.vn.

@@ -40,7 +40,7 @@ window.sendForm = async (payload, signal) => {
 
   const v = payload.values || payload;
   const goi = payload.packageName || (v.services || []).join(', ');
-  const loai = { callback_request: 'Yêu cầu gọi lại', upgrade_request: 'Nâng cấp gói đang dùng' }[payload.leadType] || 'Đăng ký tư vấn';
+  const loai = payload.leadType === 'callback_request' ? 'Yêu cầu gọi lại' : 'Đăng ký tư vấn';
   const thu = {
     // Ô ẩn thường chỉ bot điền, nhưng trình duyệt cũng có thể tự điền: vẫn gửi, chỉ đánh dấu.
     _subject: `${payload.website ? '[Nghi spam] ' : ''}Khách mới: ${[v.name, v.phone, goi].filter(Boolean).join(', ')}`,

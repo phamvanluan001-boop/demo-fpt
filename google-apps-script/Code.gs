@@ -30,7 +30,6 @@ var STATUSES = {
 var TYPES = {
   quick_register: 'Đăng ký nhanh',
   callback_request: 'Yêu cầu gọi lại',
-  upgrade_request: 'Nâng cấp gói đang dùng',
   consult: 'Đăng ký tư vấn',
   package: 'Đăng ký gói cước'
 };

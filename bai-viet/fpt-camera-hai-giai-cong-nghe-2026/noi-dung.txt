@@ -1,0 +1,35 @@
+﻿Tiêu đề: FPT Camera nhận hai giải công nghệ năm 2026
+Chuyên mục: Tin FPT
+Ngày: 23/11/2026
+Tác giả:
+Mở đầu: Tháng 10, phần mềm AI FPT Camera Brain nhận giải tại Vietnam Digital Awards. Tháng 11, hệ sinh thái FPT Camera vào Top 10 Doanh nghiệp Công nghệ số Việt Nam.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Hai giải, hai phần khác nhau
+- **Vietnam Digital Awards 2026, tháng 10**: FPT Camera Brain, hạng mục Sản phẩm, dịch vụ, giải pháp công nghệ số xuất sắc.
+- **Top 10 Doanh nghiệp Công nghệ số Việt Nam 2026, tháng 11**: hệ sinh thái FPT Camera, hạng mục Nhà cung cấp IoT, AIoT, Edge và thiết bị thông minh. Chương trình do VINASA tổ chức.
+
+Trước đó, FPT Camera Brain vào Top 10 Giải thưởng Sao Khuê 2026, lĩnh vực Trí tuệ nhân tạo.
+
+## AI chạy trên camera khác gì?
+Camera tự phân tích hình thay vì gửi hết lên máy chủ. Theo kết quả FPT công bố:
+- Cảnh báo sau khoảng 0,1 đến 0,5 giây.
+- Tỷ lệ cảnh báo sai giảm hơn 50%.
+- Tốc độ xử lý tăng 6 lần.
+
+Ở nhà bạn, kết quả còn tùy ánh sáng và góc đặt. Cách camera tách người và vật nuôi có trong bài [camera AI nhận ra gì](tin-camera-ai-nhan-ra-nguoi-thu-cung.html).
+
+## Đang dùng rộng đến đâu?
+FPT cho biết Camera Brain đã có trên hơn 350.000 camera, phục vụ hơn 200.000 người dùng. Video trên Cloud được lưu tại trung tâm dữ liệu của FPT ở Việt Nam.
+
+## Có gì mới cho người mua?
+- **Gói Cloud An Tâm**: ưu tiên lưu đoạn có chuyển động và tăng gấp đôi thời gian lưu.
+- **Cover và Charm**: vỏ bọc, hình trang trí để đổi vẻ ngoài camera. Xem [điều kiện nhận quà này](tin-mua-camera-fpt-tang-cover-charm.html).
+
+Đang chọn camera? Đọc bài [Play 4 hay IQ4S](tin-camera-fpt-play-4-hay-iq4s.html) hoặc [gửi đăng ký](./#dang-ky) để được tư vấn.
+
+**Nguồn:** [FPT Camera lập cú đúp giải thưởng](https://fpt.vn/tin-tuc/fpt-camera-lap-cu-dup-giai-thuong-cong-nghe-nam-2026-15950.html), fpt.vn, đăng ngày 23/11/2026. Ảnh: fpt.vn.

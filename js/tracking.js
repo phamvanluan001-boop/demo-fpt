@@ -1,5 +1,5 @@
-// Đo lường: tải Google Tag Manager và báo khi khách gọi điện, nhắn Zalo, mở form, gửi form.
-// Tên sự kiện gửi vào Tag Manager: goi_dien, nhan_zalo, mo_form, gui_form.
+// Đo lường: tải Google Tag Manager và báo khi khách gọi điện, nhắn Zalo, gửi form.
+// Tên sự kiện gửi vào Tag Manager: goi_dien, nhan_zalo, gui_form. Mở hay đóng form thì không báo gì.
 (() => {
   'use strict';
   const host = location.hostname;
@@ -25,7 +25,7 @@
   } catch (_) { /* trình duyệt chặn lưu: chỉ biết nguồn ở trang đầu tiên */ }
   window.siteAdSource = () => adSource;
 
-  // Cùng một việc lặp lại trong 1 giây (bấm đúp, form được mở lại ngay) chỉ tính một lần.
+  // Cùng một việc lặp lại trong 1 giây (ví dụ bấm đúp) chỉ tính một lần.
   const lastSent = new Map();
   window.siteTrack = (event, details = {}) => {
     const key = event + '|' + (details.vi_tri || '');
@@ -42,7 +42,8 @@
     if (!link) return;
     const href = link.getAttribute('href');
     const place = link.closest('.ftm-cta') ? 'nut-noi' : link.closest('footer') ? 'chan-trang' : 'noi-dung';
-    if (href.startsWith('tel:')) window.siteTrack('goi_dien', { vi_tri: place });
+    // Số 1800, 1900 là tổng đài, không phải khách gọi để đăng ký gói mới, nên không đếm.
+    if (/^tel:(?!1[89]00)/.test(href)) window.siteTrack('goi_dien', { vi_tri: place });
     else if (/^https?:\/\/zalo\.me\//.test(href)) window.siteTrack('nhan_zalo', { vi_tri: place });
     else if (local && link.origin === location.origin && /\/[^/.]+$/.test(link.pathname) && !link.pathname.endsWith('.html')) {
       // Live Server không tự hiểu địa chỉ thiếu đuôi .html như máy chủ thật.

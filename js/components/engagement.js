@@ -41,14 +41,14 @@
   }
   function close(){window.FTMRegistration?.close();}
   document.addEventListener('click',event=>{const button=event.target.closest('[data-ftm-cta-action]');if(!button||button.closest('.ftm-cta-preview,.ftm-basic-preview'))return;const action=button.dataset.ftmCtaAction;if(button.getAttribute('aria-disabled')==='true'){event.preventDefault();return;}if(action==='register'){event.preventDefault();open({trigger:button,source:'floating_cta'});}});
-  // Buttons that open the quick-register, callback or upgrade dialog.
+  // Buttons that open the quick-register or callback dialog.
   document.addEventListener('click',function(event){
     var trigger = event.target.closest('[data-fpt-lead-action]');
     if(!trigger)return;
     var action = trigger.dataset.fptLeadAction;
-    if(!['quick-register','callback','upgrade'].includes(action))return;
+    if(!['quick-register','callback'].includes(action))return;
     event.preventDefault();
-    open({trigger,callback:action==='callback',upgrade:action==='upgrade',source:trigger.dataset.fptLeadSource||'signup-block'});
+    open({trigger,callback:action==='callback',source:trigger.dataset.fptLeadSource||'signup-block'});
   });
   function cleanup(){
     barBindings.forEach((controller,bar)=>{if(!bar.isConnected){controller.abort();barBindings.delete(bar);}});bars=[...barBindings.keys()];

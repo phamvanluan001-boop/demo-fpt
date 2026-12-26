@@ -1,0 +1,44 @@
+﻿Tiêu đề: Xem Ngoại hạng Anh trên 2 thiết bị cùng lúc
+Chuyên mục: Thể thao
+Ngày: 15/01/2026
+Tác giả:
+Mở đầu: Các combo V.VIP cho xem Ngoại hạng Anh trên hai thiết bị cùng lúc. TV mở trận này, điện thoại mở trận khác, không ai phải nhường ai.
+Trạng thái:
+
+// Trạng thái: ghi "nháp" để ẩn bài, viết xong thì xóa chữ đó.
+// Ảnh chính: đặt file anh-chinh.jpg (khoảng 1200x720) vào thư mục này rồi chạy tao-bai-viet.cmd.
+// Bài diễn giải lại từ fpt.vn: giữ dòng Nguồn ở cuối bài.
+---
+## Một tài khoản xem được bao nhiêu máy?
+- **Ngoại hạng Anh**: hai thiết bị cùng lúc.
+- **Phim, kênh và nội dung khác**: năm thiết bị cùng lúc.
+- **Đăng nhập**: không giới hạn số máy, chỉ giới hạn lúc xem.
+
+## Khi nào thấy tiện?
+- Hai trận bạn thích đá cùng giờ.
+- Một người xem bóng đá, người khác muốn xem phim.
+
+Bận đúng giờ đá thì bạn vẫn xem lại được cả trận hoặc đoạn tóm tắt.
+
+## Xem trên máy nào?
+- Smart TV có ứng dụng FPT Play, hoặc TV thường nối với FPT Play Box.
+- Điện thoại, máy tính bảng qua ứng dụng.
+- Máy tính qua trang web FPT Play.
+
+Các bước mở trận đấu có trong bài [xem Ngoại hạng Anh trên từng thiết bị](tin-cach-xem-ngoai-hang-anh-tren-fpt-play.html).
+
+## Hai màn hình cần mạng bao nhiêu?
+Nếu cả hai cùng xem 4K, bạn cần khoảng 40Mbps. Gói 300Mbps còn dư nhiều cho những việc khác. Cách tính có trong bài [100Mbps nhanh hay chậm](tin-100mbps-nhanh-hay-cham.html).
+
+## Gói nào có quyền này?
+- **Combo Giga V.VIP**: 300Mbps hai chiều, 220.000đ/tháng.
+- **Combo Sky V.VIP**: tải xuống 1Gbps, tải lên 300Mbps, 239.000đ/tháng.
+- **Combo Meta V.VIP**: 1Gbps hai chiều, 339.000đ/tháng.
+
+Đây là giá Toàn quốc trên trang ngày 26/12/2026, đã gồm VAT, chưa gồm phí hòa mạng.
+
+Nếu chỉ mua gói FPT Play, hãy xem kỹ số thiết bị của từng gói. Bài [bình luận tiếng Việt](tin-binh-luan-tieng-viet-ngoai-hang-anh-fpt-play.html) có nói về hai gói V.VIP.
+
+Xem [các combo tại khu vực của bạn](./#combo) hoặc [gửi đăng ký](./#dang-ky).
+
+**Nguồn:** [Xem Ngoại Hạng Anh song song trên 2 thiết bị](https://fpt.vn/tin-tuc/xem-ngoai-hang-anh-song-song-tren-2-thiet-bi-voi-fpt-play-13711.html), fpt.vn, đăng ngày 15/01/2026. Giá theo bảng giá của trang. Ảnh: fpt.vn.
