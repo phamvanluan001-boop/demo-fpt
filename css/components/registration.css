@@ -274,3 +274,8 @@ dialog.ftm-registration {
 :root {
   --ftm-loaded-ftm-registration: 1;
 }
+
+/* Nút liên hệ dưới câu báo lỗi của form */
+.form-help { display: flex; gap: 10px; margin-top: 10px; }
+.form-help a { flex: 1; padding: 12px 16px; border-radius: 10px; background: #c2410c; color: #fff; font-weight: 600; text-align: center; text-decoration: none; }
+.form-help a + a { background: #1d4ed8; }

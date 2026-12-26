@@ -134,7 +134,21 @@ Dùng tiện ích Live Server trong VS Code. Không nên mở thẳng `index.htm
 
 ## Form đăng ký
 
-Hiện tại form gửi thẳng về email trong `js/config/forms.js` qua dịch vụ FormSubmit. Lần gửi đầu tiên phải mở hộp thư đó và bấm xác nhận. Khi bật được Google Sheet thì làm như sau, form sẽ tự chuyển sang Sheet. Bảng tính có cột trạng thái và ngày gọi lại, mỗi sáng có email nhắc khách cần gọi. Làm theo `google-apps-script/HUONG-DAN.md`, rồi dán URL vào `endpoint` trong `js/config/forms.js`. Khi `endpoint` và `email` đều trống, form không gửi dữ liệu đi đâu.
+Mỗi đơn gửi cùng lúc tới hai nơi, cấu hình trong `js/config/forms.js`. Một nơi nhận được là khách thấy báo thành công.
+
+| Nơi nhận | Dùng để | Cấu hình |
+|---|---|---|
+| Web3Forms | Báo khách mới qua email | `web3formsKey`. Hộp thư nhận do key quyết định: muốn đổi email thì tạo key mới bằng email đó. Key này được phép để công khai |
+| Google Sheet | Lưu danh sách khách, có cột trạng thái và ngày gọi lại, mỗi sáng gửi email nhắc khách cần gọi | `endpoint`. Cách cài: `google-apps-script/HUONG-DAN.md` |
+
+- Mỗi khách có 2 email, một từ Web3Forms và một từ Google Sheet, để một nơi hỏng vẫn còn nơi kia. Đừng gọi khách hai lần.
+- Quá 8 giây chưa có trả lời thì form gửi thêm một lượt. Hai email Web3Forms có cùng **Mã đơn** là một khách.
+- Cả hai nơi đều không nhận được: khách thấy số điện thoại cùng hai nút Gọi ngay, Nhắn Zalo.
+- Web3Forms bản miễn phí nhận 250 đơn mỗi tháng, hết thì ngừng nhận, chỉ còn Google Sheet. Nâng gói trước khi chạy quảng cáo.
+- Thời gian lưu đơn trên Web3Forms phải đặt tối đa 12 tháng, đúng cam kết trong `chinh-sach-bao-mat.html`. Mặc định là 3 năm, và chỉ áp dụng cho đơn gửi sau khi đổi.
+- Các dòng trong email Web3Forms dính vào nhau thì đổi `tachTungO` thành `true`.
+- Chạy thử trên máy hay trên bản demo cũng gửi đơn thật. Khi thử, ghi tên là "Test".
+- Khi `web3formsKey` và `endpoint` đều trống, form không gửi dữ liệu đi đâu.
 
 ## Đo lường (Google Tag Manager)
 
@@ -146,7 +160,7 @@ Trang gửi 3 sự kiện, xử lý trong `js/tracking.js`. Mở rồi đóng fo
 |---|---|
 | `goi_dien` | Khách bấm số điện thoại hoặc nút gọi, không tính số 1800, 1900 |
 | `nhan_zalo` | Khách bấm Zalo |
-| `gui_form` | Google Sheet (hoặc FormSubmit) xác nhận đã nhận đăng ký |
+| `gui_form` | Web3Forms hoặc Google Sheet xác nhận đã nhận đăng ký. Khách gửi lại cùng một yêu cầu thì chỉ tính một lần |
 
 `gui_form` kèm `vi_tri`, cho biết khách gửi từ đâu:
 
@@ -190,7 +204,7 @@ Mỗi lần Push lên nhánh `main`, GitHub chạy `.github/workflows/dua-len-we
 
 ## Kết nối bên ngoài
 
-Khi đã dán mã Tag Manager, trang tải công cụ đo lường của Google và các công cụ đó có thể đặt cookie. Nội dung này đã ghi ở mục 5 của `chinh-sach-bao-mat.html`; thêm công cụ khác (Facebook Pixel, TikTok...) thì phải cập nhật mục đó. Khu vực khách chọn và nguồn quảng cáo được nhớ trong thẻ trình duyệt đang mở (`sessionStorage`). Lựa chọn giao diện sáng/tối được nhớ trong `localStorage`. Form gửi dữ liệu tới FormSubmit, hoặc Google Apps Script khi đã bật Sheet. Liên kết Zalo và nút chia sẻ Facebook chỉ mở khi khách bấm vào.
+Khi đã dán mã Tag Manager, trang tải công cụ đo lường của Google và các công cụ đó có thể đặt cookie. Nội dung này đã ghi ở mục 5 của `chinh-sach-bao-mat.html`; thêm công cụ khác (Facebook Pixel, TikTok...) thì phải cập nhật mục đó. Khu vực khách chọn và nguồn quảng cáo được nhớ trong thẻ trình duyệt đang mở (`sessionStorage`). Lựa chọn giao diện sáng/tối được nhớ trong `localStorage`. Form gửi dữ liệu tới Web3Forms (`api.web3forms.com`) và Google Apps Script (`script.google.com`). Liên kết Zalo và nút chia sẻ Facebook chỉ mở khi khách bấm vào.
 
 ## Ảnh khi chia sẻ link
 

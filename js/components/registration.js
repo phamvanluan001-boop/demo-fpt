@@ -120,7 +120,8 @@
         form.replaceWith(done);
         done.focus({ preventScroll: true });
       } catch (error) {
-        message(error.name === 'AbortError' ? 'Chưa xác nhận được kết quả. Vui lòng chờ một phút hoặc gọi số điện thoại ở cuối trang.' : error.message);
+        message(error.message);
+        window.showFormHelp?.(status);
         submit.disabled = false;
         submit.textContent = action;
       } finally {
