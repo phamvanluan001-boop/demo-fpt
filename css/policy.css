@@ -1,48 +1,372 @@
-body {
-  margin: 0;
-  background: #f4f4f5;
-  color: #28313d;
-  font: 17px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+/* Trang chính sách bảo mật và trang báo lỗi 404. Phông chữ, đầu trang, đường dẫn dùng chung ở css/news-page.css. */
+/* Đường dẫn thẳng lề với nội dung */
+.duong-dan .khung {
+  max-width: 1080px;
 }
 
-.policy {
-  max-width: 760px;
-  margin: 0 auto;
-  padding: 32px 20px 64px;
+.chinh-sach {
+  max-width: 1080px;
+  padding-top: 40px;
+  padding-bottom: 72px;
+  font-size: 17px;
+  line-height: 1.65;
 }
 
-.policy a {
-  color: #b34d00;
+:is(.chinh-sach, .khong-thay) :is(h1, h2) {
+  color: #14275c;
+  text-wrap: balance;
 }
 
-.policy h1 {
-  margin: 24px 0 8px;
-  font-size: 32px;
-  line-height: 1.25;
+:is(.chinh-sach, .khong-thay) h1 {
+  margin: 0 0 6px;
+  font-size: 38px;
+  line-height: 1.2;
+  letter-spacing: -.015em;
 }
 
-.policy h2 {
-  margin: 36px 0 8px;
+.chinh-sach :is(p, dd, li) a {
+  color: #1f4fd8;
+  text-underline-offset: 3px;
+}
+
+.chinh-sach__dau {
+  max-width: 720px;
+}
+
+.chinh-sach__dau p {
+  margin: 0 0 8px;
+}
+
+.chinh-sach .chinh-sach__ngay {
+  margin-bottom: 18px;
+  color: #5b6270;
+  font-size: 15px;
+}
+
+/* ---------- Tóm tắt ---------- */
+.tom-tat {
+  margin: 28px 0 52px;
+  padding: 24px 28px 10px;
+  border-radius: 14px;
+  background: #f1f5ff;
+}
+
+.tom-tat h2 {
+  margin: 0 0 6px;
   font-size: 21px;
-  line-height: 1.35;
 }
 
-.policy p,
-.policy ul {
+.chinh-sach dl,
+.chinh-sach dd {
+  margin: 0;
+}
+
+.chinh-sach dl > div {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 20px;
+  padding: 12px 0;
+  border-top: 1px solid #d5def3;
+}
+
+.tom-tat dl > div:first-child {
+  border-top: 0;
+}
+
+.chinh-sach dt {
+  color: #14275c;
+  font-weight: 600;
+}
+
+/* ---------- Mục lục và nội dung ---------- */
+.muc-luc summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 50px;
+  padding: 0 16px;
+  color: #14275c;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+
+.muc-luc summary::-webkit-details-marker {
+  display: none;
+}
+
+.muc-luc summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border: solid #1f4fd8;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.muc-luc[open] summary::after {
+  transform: translateY(2px) rotate(225deg);
+}
+
+.muc-luc summary:focus-visible {
+  outline: 3px solid #1f4fd8;
+  outline-offset: 2px;
+}
+
+.muc-luc ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: muc;
+}
+
+.muc-luc li a {
+  display: flex;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  color: #454b57;
+  font-size: 15px;
+  line-height: 1.4;
+  text-decoration: none;
+  counter-increment: muc;
+}
+
+.muc-luc li a::before {
+  content: counter(muc) ".";
+  min-width: 20px;
+}
+
+.muc-luc li a:hover {
+  background: #f1f5ff;
+  color: #1f4fd8;
+}
+
+.muc-luc li a[aria-current] {
+  background: #e7eeff;
+  color: #1f4fd8;
+  font-weight: 600;
+}
+
+.chinh-sach__noi-dung {
+  min-width: 0;
+  max-width: 720px;
+}
+
+.chinh-sach__noi-dung section + section {
+  margin-top: 40px;
+}
+
+.chinh-sach__noi-dung h2 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+.chinh-sach :is(h2[id], section[id]) {
+  scroll-margin-top: 84px;
+}
+
+.chinh-sach__noi-dung :is(p, ul, table) {
   margin: 0 0 14px;
 }
 
-.policy ul {
+.chinh-sach__noi-dung ul {
   padding-left: 22px;
 }
 
-.policy li {
-  margin-bottom: 6px;
+.chinh-sach__noi-dung li {
+  margin-bottom: 7px;
 }
 
-.todo {
-  padding: 0 4px;
-  border-radius: 3px;
-  background: #ffe58a;
-  color: #3d2f00;
+.chinh-sach__noi-dung li::marker {
+  color: #1f4fd8;
+}
+
+.chinh-sach table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.chinh-sach :is(th, td) {
+  padding: 11px 0;
+  border-bottom: 1px solid #dfe3ea;
+  text-align: left;
+  vertical-align: top;
+}
+
+.chinh-sach tbody th {
+  padding-right: 20px;
+  font-weight: 400;
+}
+
+.chinh-sach thead th {
+  color: #14275c;
+  font-weight: 600;
+}
+
+.chinh-sach td {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.chinh-sach .lien-he > div {
+  border-color: #dfe3ea;
+}
+
+.lien-he dd {
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Nút ---------- */
+.hai-nut-lien-he {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.hai-nut-lien-he a {
+  min-width: 150px;
+  padding: 13px 24px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+}
+
+/* Cam đậm hơn nút chính để chữ trắng dễ đọc, giống nút Gọi ngay trong form */
+.nut-goi {
+  background: #c2410c;
+  color: #fff;
+}
+
+.nut-goi:hover {
+  background: #a5360a;
+}
+
+.nut-phu {
+  background: #1d4ed8;
+  color: #fff;
+}
+
+.nut-phu:hover {
+  background: #183fae;
+}
+
+/* ---------- Trang 404 ---------- */
+.khong-thay {
+  max-width: 760px;
+  padding-top: clamp(48px, 11vh, 120px);
+  padding-bottom: 96px;
+  font-size: 18px;
+}
+
+.khong-thay p {
+  margin: 0 0 6px;
+}
+
+.khong-thay h2 {
+  margin: 48px 0 6px;
+  font-size: 20px;
+}
+
+.khong-thay ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.khong-thay li {
+  border-bottom: 1px solid #dfe3ea;
+}
+
+.khong-thay li a {
+  display: block;
+  padding: 13px 0;
+  color: #1f4fd8;
+  text-decoration: none;
+}
+
+.khong-thay li a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (min-width: 960px) {
+  .chinh-sach__cot {
+    display: grid;
+    grid-template-columns: 270px minmax(0, 1fr);
+    gap: 64px;
+    align-items: start;
+  }
+
+  .muc-luc {
+    position: sticky;
+    top: 84px;
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+  }
+
+  .muc-luc summary {
+    min-height: 0;
+    padding: 0 12px 10px;
+    pointer-events: none;
+  }
+
+  .muc-luc summary::after {
+    content: none;
+  }
+}
+
+@media (max-width: 959px) {
+  .muc-luc {
+    margin-bottom: 40px;
+    border: 1px solid #d5def3;
+    border-radius: 12px;
+  }
+
+  .muc-luc nav {
+    padding: 0 6px 8px;
+  }
+}
+
+@media (max-width: 549px) {
+  .chinh-sach {
+    padding-top: 28px;
+    padding-bottom: 56px;
+    font-size: 16px;
+  }
+
+  :is(.chinh-sach, .khong-thay) h1 {
+    font-size: 30px;
+  }
+
+  .chinh-sach__noi-dung h2 {
+    font-size: 21px;
+  }
+
+  .tom-tat {
+    margin: 24px 0 28px;
+    padding: 18px 18px 6px;
+  }
+
+  .chinh-sach dl > div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .hai-nut-lien-he a {
+    flex: 1;
+    min-width: 0;
+    padding-inline: 12px;
+  }
+}
+
+@media print {
+  :is(.dau-trang, .duong-dan, .muc-luc, .ftm-cta, .site-footer, .hai-nut-lien-he) {
+    display: none !important;
+  }
 }

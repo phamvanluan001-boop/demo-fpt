@@ -19,92 +19,315 @@
   <meta property="og:image:height" content="675"/>
   <meta property="og:image:alt" content="Đội kỹ thuật viên FPT Telecom"/>
   <meta name="twitter:card" content="summary_large_image"/>
+  <link rel="stylesheet" href="css/components/location.css"/>
+  <link rel="stylesheet" href="css/header.css"/>
+  <link rel="stylesheet" href="css/news-page.css"/>
   <link rel="stylesheet" href="css/policy.css"/>
+  <link rel="stylesheet" href="css/footer.css"/>
+  <link rel="stylesheet" href="css/components/engagement.css"/>
+  <link rel="stylesheet" href="css/components/cta-basic.css"/>
+  <link rel="stylesheet" href="css/buttons.css"/>
+  <link rel="stylesheet" href="css/effects.css"/>
   <link rel="stylesheet" href="css/dark.css"/>
+  <link rel="icon" href="assets/images/cropped-FPT-Telecom-32x32.png" sizes="32x32"/>
   <script src="js/config/tracking.js" defer></script>
   <script src="js/tracking.js" defer></script>
+  <script src="js/config/forms.js" defer></script>
+  <script src="js/config/runtime.js" defer></script>
+  <script src="js/vendor/module-loader.js" defer></script>
+  <script src="js/components/region-state.js" defer></script>
+  <script src="js/policy.js" defer></script>
 </head>
 <body>
-  <main class="policy">
-    <p><a href="./">Về trang chủ</a></p>
+  <header id="masthead" class="dau-trang">
+    <div class="header-inner">
+      <a id="logo" href="./" aria-label="Về trang chủ"><img src="assets/images/logo-ftel.svg" width="109" height="36" alt="FPT Telecom"></a>
+      <div class="dau-trang__nut">
+        <div class="ftm-location is-enhanced" data-ftm-location-wrap>
+          <select data-ftm-location aria-label="Chọn khu vực giá"></select>
+          <button type="button" class="ftm-location-trigger" aria-haspopup="dialog" aria-expanded="false">Toàn quốc</button>
+        </div>
+        <button type="button" class="doi-mau" data-doi-mau aria-label="Giao diện tối" aria-pressed="false"><svg class="mat-trang" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg><svg class="mat-troi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <a class="header-dang-ky" href="./#dang-ky" data-fpt-lead-action="quick-register" data-fpt-lead-source="header" aria-haspopup="dialog">Đăng ký ngay</a>
+      </div>
+    </div>
+  </header>
 
-    <h1>Chính sách bảo mật</h1>
-    <p>Có hiệu lực từ 26/12/2026</p>
+  <nav class="duong-dan" aria-label="Đường dẫn">
+    <ol class="khung">
+      <li><a href="./">Trang chủ</a></li>
+      <li><span aria-current="page">Chính sách bảo mật</span></li>
+    </ol>
+  </nav>
 
-    <p>Trang web này do nhân viên kinh doanh được FPT Telecom ủy quyền ("chúng tôi") phụ trách, để tư vấn và nhận đăng ký dịch vụ.</p>
-    <p>Chính sách này cho biết chúng tôi thu thập thông tin gì, dùng vào việc gì, chia sẻ với ai và bạn có quyền gì.</p>
+  <main class="chinh-sach khung">
+    <header class="chinh-sach__dau">
+      <h1>Chính sách bảo mật</h1>
+      <p class="chinh-sach__ngay">Có hiệu lực từ <time datetime="2026-12-26">26/12/2026</time></p>
+      <p>Trang web này do nhân viên kinh doanh được FPT Telecom ủy quyền ("chúng tôi") phụ trách, để tư vấn và nhận đăng ký dịch vụ.</p>
+      <p>Chính sách này cho biết chúng tôi thu thập thông tin gì, dùng vào việc gì, chia sẻ với ai và bạn có quyền gì.</p>
+    </header>
 
-    <h2>1. Thông tin chúng tôi thu thập</h2>
-    <p>Chúng tôi chỉ nhận thông tin cá nhân khi bạn gửi form trên trang hoặc chủ động liên hệ. Tùy form, thông tin gồm:</p>
-    <ul>
-      <li>Họ tên và số điện thoại.</li>
-      <li>Địa chỉ sử dụng dịch vụ: tỉnh/thành phố, phường/xã, số nhà và tên đường nếu bạn điền.</li>
-      <li>Dịch vụ hoặc gói cước bạn quan tâm, khu vực giá bạn đang xem.</li>
-      <li>Địa chỉ của trang bạn đang mở khi gửi form, và quảng cáo đã đưa bạn tới trang (nếu có).</li>
-    </ul>
-    <p>Chúng tôi không yêu cầu số thẻ, mật khẩu hay mã OTP qua trang web này.</p>
+    <section class="tom-tat" aria-labelledby="tom-tat">
+      <h2 id="tom-tat">Tóm tắt</h2>
+      <dl>
+        <div><dt>Thu thập</dt><dd>Họ tên, số điện thoại, địa chỉ và dịch vụ bạn quan tâm, khi bạn gửi form hoặc chủ động liên hệ.</dd></div>
+        <div><dt>Dùng để</dt><dd>Gọi lại tư vấn và chuyển yêu cầu đăng ký tới FPT Telecom.</dd></div>
+        <div><dt>Lưu trong</dt><dd>12 tháng kể từ lần liên hệ gần nhất, trừ khi pháp luật yêu cầu lâu hơn.</dd></div>
+        <div><dt>Không làm</dt><dd>Không bán thông tin của bạn. Không hỏi số thẻ, mật khẩu hay mã OTP qua trang web.</dd></div>
+        <div><dt>Sửa, xóa</dt><dd>Bạn có thể yêu cầu xem, sửa hoặc xóa thông tin. <a href="#quyen-cua-ban">Xem cách yêu cầu</a></dd></div>
+      </dl>
+    </section>
 
-    <h2>2. Mục đích sử dụng</h2>
-    <ul>
-      <li>Gọi lại để tư vấn gói cước theo yêu cầu của bạn.</li>
-      <li>Liên hệ lại về yêu cầu đó khi bạn chưa chọn được gói hoặc hẹn dịp khác. Bạn có thể yêu cầu ngừng liên hệ bất cứ lúc nào.</li>
-      <li>Kiểm tra địa chỉ của bạn đã có hạ tầng FPT Telecom chưa.</li>
-      <li>Chuyển yêu cầu đăng ký tới FPT Telecom để hẹn lịch với bạn.</li>
-    </ul>
-    <p>Chúng tôi chỉ xử lý thông tin khi có sự đồng ý của bạn, trừ trường hợp pháp luật quy định khác. Chúng tôi không dùng thông tin của bạn cho mục đích khác khi chưa hỏi lại bạn.</p>
+    <div class="chinh-sach__cot">
+      <details class="muc-luc">
+        <summary>Mục lục</summary>
+        <nav aria-label="Mục lục">
+          <ol>
+            <li><a href="#thu-thap">Thông tin chúng tôi thu thập</a></li>
+            <li><a href="#muc-dich">Mục đích sử dụng</a></li>
+            <li><a href="#chia-se">Chia sẻ thông tin</a></li>
+            <li><a href="#luu-tru">Thời gian lưu trữ</a></li>
+            <li><a href="#cookie">Cookie và công cụ đo lường</a></li>
+            <li><a href="#lien-ket-ngoai">Liên kết bên ngoài</a></li>
+            <li><a href="#bao-ve">Bảo vệ thông tin</a></li>
+            <li><a href="#quyen-cua-ban">Quyền của bạn</a></li>
+            <li><a href="#thay-doi">Thay đổi chính sách</a></li>
+            <li><a href="#lien-he">Liên hệ</a></li>
+          </ol>
+        </nav>
+      </details>
 
-    <h2>3. Chia sẻ thông tin</h2>
-    <p>Chúng tôi chia sẻ thông tin cần thiết với:</p>
-    <ul>
-      <li>FPT Telecom, để khảo sát, triển khai dịch vụ và ký hợp đồng.</li>
-      <li>Web3Forms (web3forms.com), dịch vụ chuyển nội dung form thành email và lưu lại nội dung đó, có thể kèm địa chỉ IP, loại trình duyệt và thời gian bạn gửi. Dữ liệu có thể được lưu trên máy chủ ngoài Việt Nam.</li>
-      <li>Google, đơn vị cung cấp hộp thư và công cụ lưu thông tin (Gmail, Google Sheets). Dữ liệu có thể được lưu trên máy chủ ngoài Việt Nam.</li>
-      <li>Cơ quan nhà nước có thẩm quyền, khi pháp luật yêu cầu.</li>
-    </ul>
-    <p>Chúng tôi không bán thông tin cá nhân của bạn.</p>
-
-    <h2>4. Thời gian lưu trữ</h2>
-    <p>Chúng tôi lưu thông tin trong 12 tháng kể từ lần liên hệ gần nhất, sau đó xóa. Thông tin có thể được lưu lâu hơn nếu pháp luật yêu cầu.</p>
-
-    <h2>5. Cookie và công cụ đo lường</h2>
-    <p>Trang web dùng các công cụ sau của Google để biết trang có hữu ích không và đo hiệu quả quảng cáo:</p>
-    <ul>
-      <li>Google Tag Manager và Google Analytics: thống kê lượt xem trang, lượt bấm gọi điện, nhắn Zalo và gửi form.</li>
-      <li>Google Ads: ghi nhận khi khách từ quảng cáo liên hệ hoặc gửi form, và có thể hiển thị lại quảng cáo cho người đã xem trang.</li>
-    </ul>
-    <p>Các công cụ này có thể đặt cookie và gửi cho Google địa chỉ IP, loại thiết bị, trang bạn xem. Chúng tôi không gửi họ tên, số điện thoại hay địa chỉ của bạn vào các công cụ này. Xem <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">cách Google sử dụng thông tin</a>.</p>
-    <p>Bạn có thể chặn hoặc xóa cookie trong cài đặt trình duyệt, tắt quảng cáo được cá nhân hóa tại <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Trung tâm quảng cáo của tôi</a>. Trang vẫn dùng được bình thường.</p>
-    <p>Khu vực bạn chọn và nguồn quảng cáo chỉ được ghi nhớ trong thẻ trình duyệt đang mở, mất khi bạn đóng thẻ. Lựa chọn giao diện sáng hay tối được lưu trên trình duyệt của bạn và không gửi đi đâu.</p>
-    <p>Đơn vị lưu trữ trang web có thể tự ghi lại địa chỉ IP và thông tin kỹ thuật của lượt truy cập để vận hành và bảo mật hệ thống, theo chính sách riêng của họ.</p>
-
-    <h2>6. Liên kết bên ngoài</h2>
-    <p>Khi bạn mở Zalo hoặc một trang khác từ trang web này, việc xử lý thông tin tại đó theo chính sách của bên cung cấp.</p>
-
-    <h2>7. Bảo vệ thông tin</h2>
-    <p>Chỉ người phụ trách tư vấn và bộ phận triển khai của FPT Telecom được xem thông tin của bạn. Dữ liệu nằm trong tài khoản Google và Web3Forms của người phụ trách và không được chia sẻ công khai.</p>
-    <p>Nếu xảy ra sự cố ảnh hưởng tới thông tin của bạn, chúng tôi sẽ thông báo cho bạn và cơ quan có thẩm quyền theo quy định của pháp luật.</p>
-
-    <h2>8. Quyền của bạn</h2>
-    <p>Bạn có quyền:</p>
-    <ul>
-      <li>Được biết thông tin của mình đang được xử lý thế nào.</li>
-      <li>Đồng ý, không đồng ý hoặc rút lại sự đồng ý.</li>
-      <li>Xem, chỉnh sửa hoặc nhận bản sao thông tin của mình.</li>
-      <li>Yêu cầu xóa, hạn chế xử lý hoặc phản đối việc xử lý thông tin.</li>
-      <li>Khiếu nại, tố cáo, khởi kiện và yêu cầu bồi thường theo quy định của pháp luật.</li>
-    </ul>
-    <p>Để thực hiện các quyền này, hãy liên hệ theo thông tin ở mục 10. Chúng tôi phản hồi trong 2 ngày làm việc. Việc xem, chỉnh sửa hoặc nhận bản sao được thực hiện trong 10 ngày; rút lại đồng ý, hạn chế hoặc phản đối xử lý trong 15 ngày; xóa trong 20 ngày. Khi cần bên khác cùng xử lý hoặc phải gia hạn theo quy định của pháp luật, chúng tôi sẽ báo cho bạn.</p>
-
-    <h2>9. Thay đổi chính sách</h2>
-    <p>Khi thay đổi chính sách, chúng tôi cập nhật nội dung và ngày hiệu lực trên trang này. Nếu thay đổi mục đích sử dụng thông tin đã thu thập, chúng tôi sẽ hỏi lại sự đồng ý của bạn.</p>
-
-    <h2>10. Liên hệ</h2>
-    <ul>
-      <li>Trang tư vấn dịch vụ FPT Telecom, do nhân viên kinh doanh phụ trách</li>
-      <li>Địa chỉ: Tầng 9, Block A, FPT Tower, 10 Phạm Văn Bạch, Cầu Giấy, Hà Nội</li>
-      <li>Người phụ trách: Nguyễn Việt Thuận</li><li>Điện thoại, Zalo: <a href="tel:0908047460">0908 047 460</a></li>
-      <li>Email: <a href="mailto:thuannguyenfpt89@gmail.com">thuannguyenfpt89@gmail.com</a></li>
-    </ul>
+      <div class="chinh-sach__noi-dung">
+        <section aria-labelledby="thu-thap">
+          <h2 id="thu-thap">1. Thông tin chúng tôi thu thập</h2>
+          <p>Chúng tôi chỉ nhận thông tin cá nhân khi bạn gửi form trên trang hoặc chủ động liên hệ. Tùy form, thông tin gồm:</p>
+          <ul>
+            <li>Họ tên và số điện thoại.</li>
+            <li>Địa chỉ sử dụng dịch vụ: tỉnh/thành phố, phường/xã, số nhà và tên đường nếu bạn điền.</li>
+            <li>Dịch vụ hoặc gói cước bạn quan tâm, khu vực giá bạn đang xem.</li>
+            <li>Địa chỉ của trang bạn đang mở khi gửi form, và quảng cáo đã đưa bạn tới trang (nếu có).</li>
+          </ul>
+          <p>Chúng tôi không yêu cầu số thẻ, mật khẩu hay mã OTP qua trang web này.</p>
+        </section>
+        <section aria-labelledby="muc-dich">
+          <h2 id="muc-dich">2. Mục đích sử dụng</h2>
+          <ul>
+            <li>Gọi lại để tư vấn gói cước theo yêu cầu của bạn.</li>
+            <li>Liên hệ lại về yêu cầu đó khi bạn chưa chọn được gói hoặc hẹn dịp khác. Bạn có thể yêu cầu ngừng liên hệ bất cứ lúc nào.</li>
+            <li>Kiểm tra địa chỉ của bạn đã có hạ tầng FPT Telecom chưa.</li>
+            <li>Chuyển yêu cầu đăng ký tới FPT Telecom để hẹn lịch với bạn.</li>
+          </ul>
+          <p>Chúng tôi chỉ xử lý thông tin khi có sự đồng ý của bạn, trừ trường hợp pháp luật quy định khác. Chúng tôi không dùng thông tin của bạn cho mục đích khác khi chưa hỏi lại bạn.</p>
+        </section>
+        <section aria-labelledby="chia-se">
+          <h2 id="chia-se">3. Chia sẻ thông tin</h2>
+          <p>Chúng tôi chia sẻ thông tin cần thiết với:</p>
+          <ul>
+            <li>FPT Telecom, để khảo sát, triển khai dịch vụ và ký hợp đồng.</li>
+            <li>Web3Forms (web3forms.com), dịch vụ chuyển nội dung form thành email và lưu lại nội dung đó, có thể kèm địa chỉ IP, loại trình duyệt và thời gian bạn gửi. Dữ liệu có thể được lưu trên máy chủ ngoài Việt Nam.</li>
+            <li>Google, đơn vị cung cấp hộp thư và công cụ lưu thông tin (Gmail, Google Sheets). Dữ liệu có thể được lưu trên máy chủ ngoài Việt Nam.</li>
+            <li>Cơ quan nhà nước có thẩm quyền, khi pháp luật yêu cầu.</li>
+          </ul>
+          <p>Chúng tôi không bán thông tin cá nhân của bạn.</p>
+        </section>
+        <section aria-labelledby="luu-tru">
+          <h2 id="luu-tru">4. Thời gian lưu trữ</h2>
+          <p>Chúng tôi lưu thông tin trong 12 tháng kể từ lần liên hệ gần nhất, sau đó xóa. Thông tin có thể được lưu lâu hơn nếu pháp luật yêu cầu.</p>
+        </section>
+        <section aria-labelledby="cookie">
+          <h2 id="cookie">5. Cookie và công cụ đo lường</h2>
+          <p>Trang web dùng các công cụ sau của Google để biết trang có hữu ích không và đo hiệu quả quảng cáo:</p>
+          <ul>
+            <li>Google Tag Manager và Google Analytics: thống kê lượt xem trang, lượt bấm gọi điện, nhắn Zalo và gửi form.</li>
+            <li>Google Ads: ghi nhận khi khách từ quảng cáo liên hệ hoặc gửi form, và có thể hiển thị lại quảng cáo cho người đã xem trang.</li>
+          </ul>
+          <p>Các công cụ này có thể đặt cookie và gửi cho Google địa chỉ IP, loại thiết bị, trang bạn xem. Chúng tôi không gửi họ tên, số điện thoại hay địa chỉ của bạn vào các công cụ này. Xem <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">cách Google sử dụng thông tin</a>.</p>
+          <p>Bạn có thể chặn hoặc xóa cookie trong cài đặt trình duyệt, tắt quảng cáo được cá nhân hóa tại <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Trung tâm quảng cáo của tôi</a>. Trang vẫn dùng được bình thường.</p>
+          <p>Khu vực bạn chọn và nguồn quảng cáo chỉ được ghi nhớ trong thẻ trình duyệt đang mở, mất khi bạn đóng thẻ. Lựa chọn giao diện sáng hay tối được lưu trên trình duyệt của bạn và không gửi đi đâu.</p>
+          <p>Đơn vị lưu trữ trang web có thể tự ghi lại địa chỉ IP và thông tin kỹ thuật của lượt truy cập để vận hành và bảo mật hệ thống, theo chính sách riêng của họ.</p>
+        </section>
+        <section aria-labelledby="lien-ket-ngoai">
+          <h2 id="lien-ket-ngoai">6. Liên kết bên ngoài</h2>
+          <p>Khi bạn mở Zalo hoặc một trang khác từ trang web này, việc xử lý thông tin tại đó theo chính sách của bên cung cấp.</p>
+        </section>
+        <section aria-labelledby="bao-ve">
+          <h2 id="bao-ve">7. Bảo vệ thông tin</h2>
+          <p>Chỉ người phụ trách tư vấn và bộ phận triển khai của FPT Telecom được xem thông tin của bạn. Dữ liệu nằm trong tài khoản Google và Web3Forms của người phụ trách và không được chia sẻ công khai.</p>
+          <p>Nếu xảy ra sự cố ảnh hưởng tới thông tin của bạn, chúng tôi sẽ thông báo cho bạn và cơ quan có thẩm quyền theo quy định của pháp luật.</p>
+        </section>
+        <section aria-labelledby="quyen-cua-ban">
+          <h2 id="quyen-cua-ban">8. Quyền của bạn</h2>
+          <p>Bạn có quyền:</p>
+          <ul>
+            <li>Được biết thông tin của mình đang được xử lý thế nào.</li>
+            <li>Đồng ý, không đồng ý hoặc rút lại sự đồng ý.</li>
+            <li>Xem, chỉnh sửa hoặc nhận bản sao thông tin của mình.</li>
+            <li>Yêu cầu xóa, hạn chế xử lý hoặc phản đối việc xử lý thông tin.</li>
+            <li>Khiếu nại, tố cáo, khởi kiện và yêu cầu bồi thường theo quy định của pháp luật.</li>
+          </ul>
+          <p>Để thực hiện các quyền này, hãy liên hệ theo thông tin ở <a href="#lien-he">mục 10</a>. Thời hạn của chúng tôi:</p>
+          <table>
+            <thead><tr><th scope="col">Yêu cầu</th><th scope="col">Thời hạn</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Phản hồi yêu cầu</th><td>2 ngày làm việc</td></tr>
+              <tr><th scope="row">Xem, chỉnh sửa hoặc nhận bản sao</th><td>10 ngày</td></tr>
+              <tr><th scope="row">Rút lại đồng ý, hạn chế hoặc phản đối xử lý</th><td>15 ngày</td></tr>
+              <tr><th scope="row">Xóa</th><td>20 ngày</td></tr>
+            </tbody>
+          </table>
+          <p>Khi cần bên khác cùng xử lý hoặc phải gia hạn theo quy định của pháp luật, chúng tôi sẽ báo cho bạn.</p>
+        </section>
+        <section aria-labelledby="thay-doi">
+          <h2 id="thay-doi">9. Thay đổi chính sách</h2>
+          <p>Khi thay đổi chính sách, chúng tôi cập nhật nội dung và ngày hiệu lực trên trang này. Nếu thay đổi mục đích sử dụng thông tin đã thu thập, chúng tôi sẽ hỏi lại sự đồng ý của bạn.</p>
+        </section>
+        <section aria-labelledby="lien-he">
+          <h2 id="lien-he">10. Liên hệ</h2>
+          <p>Trang tư vấn dịch vụ FPT Telecom, do nhân viên kinh doanh phụ trách.</p>
+          <dl class="lien-he">
+            <div><dt>Người phụ trách</dt><dd>Nguyễn Việt Thuận</dd></div>
+            <div><dt>Điện thoại, Zalo</dt><dd><a href="tel:0908047460">0908 047 460</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:thuannv18@fpt.com">thuannv18@fpt.com</a></dd></div>
+            <div><dt>Địa chỉ</dt><dd>Tầng 9, Block A, FPT Tower, 10 Phạm Văn Bạch, Cầu Giấy, Hà Nội</dd></div>
+          </dl>
+          <div class="hai-nut-lien-he">
+            <a class="nut-goi" href="tel:0908047460">Gọi ngay</a>
+            <a class="nut-phu" href="https://zalo.me/0908047460" target="_blank" rel="noopener noreferrer">Nhắn Zalo</a>
+          </div>
+        </section>
+      </div>
+    </div>
   </main>
+
+  <footer id="footer" class="footer-wrapper site-footer">
+      <div class="site-footer__inner">
+          <div class="site-footer__dau">
+              <a class="site-footer__logo" href="./" aria-label="Về trang chủ"><img src="assets/images/logo-ftel.svg" width="133" height="44" alt="FPT Telecom" loading="lazy"></a>
+              <ul class="site-footer__chinh">
+                  <li><a href="./#km">Ưu đãi</a></li>
+                  <li><a href="./#bang-gia-internet-fpt">Bảng giá</a></li>
+                  <li><a href="./#dang-ky">Đăng ký</a></li>
+                  <li><a href="tin-tuc">Tin tức</a></li>
+                  <li><a href="chinh-sach-bao-mat">Bảo mật</a></li>
+              </ul>
+          </div>
+          <div class="site-footer__cot">
+              <div>
+                  <h2 class="site-footer__title">Gói cước</h2>
+                  <ul>
+                      <li><a href="./#combo">Combo truyền hình</a></li>
+                      <li><a href="./#net">Internet cá nhân</a></li>
+                      <li><a href="./#game">Internet game thủ</a></li>
+                      <li><a href="./#wifi7">WiFi 7</a></li>
+                      <li><a href="./#dn">Internet doanh nghiệp</a></li>
+                      <li><a href="./#camera">Camera FPT</a></li>
+                  </ul>
+              </div>
+              <div>
+                  <h2 class="site-footer__title">Tìm hiểu</h2>
+                  <ul>
+                      <li><a href="./#chon-goi-wifi-fpt">Chọn gói theo căn nhà</a></li>
+                      <li><a href="./#chi-phi-mang-fpt">Trả sau, trả trước</a></li>
+                      <li><a href="./#phi-hoa-mang-fpt">Phí hòa mạng</a></li>
+                      <li><a href="./#thu-tuc-dang-ky-mang-fpt">Giấy tờ cần có</a></li>
+                      <li><a href="./#quy-trinh-dang-ky-wifi-fpt">Các bước đăng ký</a></li>
+                      <li><a href="./#hoi-dap">Câu hỏi thường gặp</a></li>
+                  </ul>
+              </div>
+              <div>
+                  <h2 class="site-footer__title">Liên hệ</h2>
+                  <ul>
+                      <li>Tư vấn đăng ký (Nguyễn Việt Thuận): <a href="tel:0908047460">0908 047 460</a></li>
+                      <li>Zalo: <a href="https://zalo.me/0908047460" target="_blank" rel="noopener noreferrer">0908 047 460</a></li>
+                      <li>Email: <a href="mailto:thuannv18@fpt.com">thuannv18@fpt.com</a></li>
+                      <li>Trang này chỉ nhận đăng ký và tư vấn gói mới. Khách đang dùng mạng cần hỗ trợ, vui lòng liên hệ FPT Telecom tại <a href="https://fpt.vn" target="_blank" rel="noopener noreferrer">fpt.vn</a>.</li>
+                  </ul>
+              </div>
+              <div>
+                  <h2 class="site-footer__title">Văn phòng FPT Telecom</h2>
+                  <ul class="site-footer__dia-chi">
+                      <li>Tầng 9, Block A, FPT Tower 10 Phạm Văn Bạch, Cầu Giấy, Hà Nội</li>
+                      <li>182 – 184 Đường 2 tháng 9, Phường Hải Châu, TP.&nbsp;Đà&nbsp;Nẵng</li>
+                      <li>37-39A, đường 19, KCX Tân Thuận, P.Tân Thuận Đông, Q.&nbsp;7, TP.&nbsp;HCM</li>
+                  </ul>
+              </div>
+          </div>
+          <div class="site-footer__thanh-toan">
+              <h2 class="site-footer__title">Thông tin thanh toán FPT Telecom</h2>
+              <p>Khi thanh toán sản phẩm/dịch vụ, Quý khách có thể thực hiện thanh toán qua ứng dụng Hi FPT hoặc QR Code (đơn vị nhận: FPT Telecom hoặc Công ty Cổ phần Viễn thông FPT).</p>
+              <p class="site-footer__luu-y">Quý khách vui lòng không thanh toán sản phẩm/dịch vụ qua số tài khoản cá nhân.</p>
+          </div>
+      </div>
+      <div class="site-footer__bottom">
+          <div class="site-footer__phap-ly">
+              <p class="site-footer__cua-fpt">Thông tin pháp lý của Công ty Cổ phần Viễn thông FPT (FPT Telecom)</p>
+              <p>Người đại diện: Ông Hoàng Việt Anh</p>
+              <p>Giấy chứng nhận ĐKDN số 0101778163 do Sở Kế hoạch Đầu tư Thành phố Hà Nội cấp ngày 28/07/2005</p>
+              <p>Giấy phép cung cấp dịch vụ viễn thông số 255/GP-CVT do Cục Viễn Thông cấp ngày 07/11/2022</p>
+              <p class="site-footer__chu-trang">Trang tư vấn dịch vụ FPT Telecom, do nhân viên kinh doanh phụ trách, nhận thông tin và tư vấn gói cước. FPT Telecom trực tiếp khảo sát, triển khai, ký hợp đồng và thu phí.</p>
+              <p>© 2026 Trang tư vấn WiFi FPT · <a href="chinh-sach-bao-mat">Chính sách bảo mật</a></p>
+          </div>
+      </div>
+  </footer>
+
+  <nav class="ftm-cta ftm-basic-cta" data-ftm-cta="desktop" data-mode="basic" data-count="2" data-position="right" data-reveal="always" data-compact="0" style="--ftm-basic-size:48px;--ftm-basic-gap:18px;--ftm-cta-bottom:51px;--ftm-cta-edge:15px;--ftm-basic-border:2px;--ftm-basic-alpha:0.35;--ftm-basic-spread:1.47;--ftm-basic-cycle:2s;--ftm-basic-shake:15deg;" aria-label="Liên hệ FPT" inert aria-hidden="true">
+    <a class="ftm-basic-button" data-ftm-cta-action="zalo" data-ftm-cta-direct="zalo" data-ring="1" data-pulse="1" data-shake="0" style="--ftm-cta-icon:#0073ff;--ftm-basic-bg:#0073ff;--ftm-basic-ink:#ffffff" aria-label="Chat Zalo" title="Chat Zalo" href="https://zalo.me/0908047460" target="_blank" rel="noopener noreferrer">
+        <span class="ftm-basic-halo" aria-hidden="true"></span>
+        <span class="ftm-basic-ring" aria-hidden="true"></span>
+        <span class="ftm-basic-face">
+            <span data-basic-icon="zalo">
+                <svg class="ftm-cta-icon ftm-cta-zalo" viewBox="0 0 48 24" aria-hidden="true" focusable="false">
+                    <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M2 5h12L2 19h12M27 9v10M32 4v15"/>
+                        <circle cx="22" cy="14" r="5"/>
+                        <circle cx="41" cy="14" r="5"/>
+                    </g>
+                </svg>
+            </span>
+        </span>
+    </a>
+    <button class="ftm-basic-button" data-ftm-cta-action="register" data-ftm-cta-direct="register" data-ring="1" data-pulse="1" data-shake="0" style="--ftm-cta-icon:#ff6600;--ftm-basic-bg:#ff6600;--ftm-basic-ink:#ffffff" aria-label="Đăng ký" title="Đăng ký" type="button" aria-haspopup="dialog">
+        <span class="ftm-basic-halo" aria-hidden="true"></span>
+        <span class="ftm-basic-ring" aria-hidden="true"></span>
+        <span class="ftm-basic-face">
+            <span data-basic-icon="register">
+                <svg class="ftm-cta-icon" viewBox="0 0 64 64" aria-hidden="true">
+                    <path fill="currentColor" opacity=".65" d="m15 44-4 7c-.7 1.3.2 2.7 1.7 2.6l5.6-.5 5.8 3.4c1.2.7 2.5.1 2.9-1.2l1.4-5.1-6.6-2.4zm34 0 4 7c.7 1.3-.2 2.7-1.7 2.6l-5.6-.5-5.8 3.4c-1.2.7-2.5.1-2.9-1.2l-1.4-5.1 6.6-2.4z"/>
+                    <path fill="currentColor" d="M29.3 7.5a5 5 0 0 1 5.4 0l4.4 2.8 5.1 1.2a5 5 0 0 1 3.8 3.8l1.2 5.1 2.8 4.4a5 5 0 0 1 0 5.4l-2.8 4.4-1.2 5.1a5 5 0 0 1-3.8 3.8l-5.1 1.2-4.4 2.8a5 5 0 0 1-5.4 0l-4.4-2.8-5.1-1.2a5 5 0 0 1-3.8-3.8l-1.2-5.1-2.8-4.4a5 5 0 0 1 0-5.4l2.8-4.4 1.2-5.1a5 5 0 0 1 3.8-3.8l5.1-1.2z"/>
+                    <path class="ftm-cta-check" d="m24 30 5 5 10-13" pathLength="1"/>
+                </svg>
+            </span>
+        </span>
+    </button>
+</nav>
+  <nav class="ftm-cta ftm-basic-cta" data-ftm-cta="mobile" data-mode="basic" data-count="2" data-position="right" data-reveal="always" data-compact="0" style="--ftm-basic-size:48px;--ftm-basic-gap:18px;--ftm-cta-bottom:16px;--ftm-cta-edge:12px;--ftm-basic-border:2px;--ftm-basic-alpha:0.35;--ftm-basic-spread:1.47;--ftm-basic-cycle:2s;--ftm-basic-shake:15deg;" aria-label="Liên hệ FPT" inert aria-hidden="true">
+    <a class="ftm-basic-button" data-ftm-cta-action="zalo" data-ftm-cta-direct="zalo" data-ring="1" data-pulse="1" data-shake="0" style="--ftm-cta-icon:#0073ff;--ftm-basic-bg:#0073ff;--ftm-basic-ink:#ffffff" aria-label="Chat Zalo" title="Chat Zalo" href="https://zalo.me/0908047460" target="_blank" rel="noopener noreferrer">
+        <span class="ftm-basic-halo" aria-hidden="true"></span>
+        <span class="ftm-basic-ring" aria-hidden="true"></span>
+        <span class="ftm-basic-face">
+            <span data-basic-icon="zalo">
+                <svg class="ftm-cta-icon ftm-cta-zalo" viewBox="0 0 48 24" aria-hidden="true" focusable="false">
+                    <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M2 5h12L2 19h12M27 9v10M32 4v15"/>
+                        <circle cx="22" cy="14" r="5"/>
+                        <circle cx="41" cy="14" r="5"/>
+                    </g>
+                </svg>
+            </span>
+        </span>
+    </a>
+    <a class="ftm-basic-button" data-ftm-cta-action="call" data-ftm-cta-direct="call" data-ring="1" data-pulse="1" data-shake="1" style="--ftm-cta-icon:#ff6600;--ftm-basic-bg:#ff6600;--ftm-basic-ink:#ffffff" aria-label="Gọi ngay" title="Gọi ngay" href="tel:0908047460">
+        <span class="ftm-basic-halo" aria-hidden="true"></span>
+        <span class="ftm-basic-ring" aria-hidden="true"></span>
+        <span class="ftm-basic-face">
+            <span data-basic-icon="call-solid">
+                <svg class="ftm-cta-icon" data-phone="solid" viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M6.6 2.8c.7-.3 1.5 0 1.8.7l1.5 3.3c.3.6.2 1.2-.3 1.7l-1.5 1.4c1.2 2.6 3.4 4.8 6 6l1.5-1.5c.4-.5 1.1-.6 1.7-.3l3.2 1.5c.8.3 1.1 1.1.8 1.9l-.9 2.4c-.3.8-1.1 1.3-2 1.2C10.5 20.5 3.5 13.5 2.9 5.5c-.1-.9.4-1.7 1.2-2z"/>
+                </svg>
+            </span>
+        </span>
+    </a>
+</nav>
 </body>
 </html>

@@ -270,5 +270,12 @@
 /* Chân trang, trang chính sách */
 :root[data-mau="toi"] .site-footer { background: #0b1020; }
 :root[data-mau="toi"] .site-footer__bottom { background: #080c18; }
-:root[data-mau="toi"] .policy a { color: #ffb074; }
-:root[data-mau="toi"] .todo { background: #ffe58a; color: #3d2f00; }
+:root[data-mau="toi"] :is(.chinh-sach :is(h1, h2, dt, thead th), .khong-thay :is(h1, h2), .muc-luc summary) { color: var(--t-chu); }
+:root[data-mau="toi"] :is(.chinh-sach :is(p, dd, .chinh-sach__noi-dung li) a, .khong-thay li a) { color: var(--t-xanh); }
+:root[data-mau="toi"] .tom-tat { background: var(--t-khoi); }
+:root[data-mau="toi"] .chinh-sach .chinh-sach__ngay { color: var(--t-phu); }
+:root[data-mau="toi"] :is(.chinh-sach dl > div, .chinh-sach :is(th, td), .muc-luc, .khong-thay li) { border-color: var(--t-vien); }
+:root[data-mau="toi"] .muc-luc li a { color: var(--t-phu); }
+:root[data-mau="toi"] .muc-luc li a:is(:hover, [aria-current]) { background: var(--t-noi); color: var(--t-xanh); }
+:root[data-mau="toi"] .muc-luc summary::after { border-color: var(--t-xanh); }
+:root[data-mau="toi"] .chinh-sach__noi-dung li::marker { color: var(--t-xanh); }

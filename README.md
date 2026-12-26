@@ -18,7 +18,8 @@ tao-bai-viet.cmd         Công cụ viết bài: tạo bài mới, cập nhật 
 bai-viet/                Nội dung và ảnh của từng bài
 cong-cu/                 Mã của công cụ và khuôn trang bài viết
 css/
-  footer.css, policy.css Style chân trang và trang chính sách
+  footer.css             Style chân trang
+  policy.css             Style trang chính sách bảo mật và trang 404
   main.css               Style nền: lưới, menu, slider, tab
   ui-controls.css        Biến màu, tab, slider
   page.css               Style riêng cho từng khối trên trang
@@ -42,6 +43,7 @@ js/
   cards.js               Mũi tên lướt thẻ sản phẩm (giao diện thẻ ở css/cards.css)
   bottom-nav.js          Thanh điều hướng dưới cùng trên điện thoại (style ở css/bottom-nav.css)
   promo.js               Popup ưu đãi, hiện sau 25 giây hoặc khi cuộn 35% trang (style ở css/promo.css)
+  policy.js              Mục lục của trang chính sách bảo mật
   tracking.js            Đo lượt gọi, nhắn Zalo, gửi form
   config/tracking.js     Mã Google Tag Manager
   news.js                Thẻ tin, bài liên quan, chuyên mục, nút chia sẻ
@@ -141,6 +143,7 @@ Mỗi đơn gửi cùng lúc tới hai nơi, cấu hình trong `js/config/forms.
 | Web3Forms | Báo khách mới qua email | `web3formsKey`. Hộp thư nhận do key quyết định: muốn đổi email thì tạo key mới bằng email đó. Key này được phép để công khai |
 | Google Sheet | Lưu danh sách khách, có cột trạng thái và ngày gọi lại, mỗi sáng gửi email nhắc khách cần gọi | `endpoint`. Cách cài: `google-apps-script/HUONG-DAN.md` |
 
+- Email hiện trên web là email công ty `thuannv18@fpt.com`. Đơn của khách vẫn về `thuannguyenfpt89@gmail.com`, đừng đổi hộp thư nhận đơn khi sửa email hiển thị.
 - Mỗi khách có 2 email, một từ Web3Forms và một từ Google Sheet, để một nơi hỏng vẫn còn nơi kia. Đừng gọi khách hai lần.
 - Quá 8 giây chưa có trả lời thì form gửi thêm một lượt. Hai email Web3Forms có cùng **Mã đơn** là một khách.
 - Cả hai nơi đều không nhận được: khách thấy số điện thoại cùng hai nút Gọi ngay, Nhắn Zalo.
@@ -170,7 +173,7 @@ Trang gửi 3 sự kiện, xử lý trong `js/tracking.js`. Mở rồi đóng fo
 | `tu-van-goi` | Nút "Tư vấn gói" trên điện thoại |
 | `form-tu-van` | Form nhận tư vấn ở trang chủ |
 | `pricecard` | Nút trên thẻ gói cước, camera |
-| `header`, `header-tin-tuc` | Nút đăng ký ở đầu trang chủ, đầu trang tin |
+| `header`, `header-tin-tuc` | Nút đăng ký ở đầu trang chủ và trang chính sách, đầu trang tin |
 | `bai-viet` | Bài viết và bảng tính |
 | `signup-block`, `floating_cta`, `promo`, `banner` | Khối đăng ký dưới banner, nút nổi, popup ưu đãi, banner |
 
